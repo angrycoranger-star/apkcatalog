@@ -123,6 +123,62 @@
     "updated": "2026-11-24T15:18:46.000Z"
   },
   {
+    "slug": "tailscale",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "com.tailscale.ipn",
+    "category": "TOOLS",
+    "developer": "tailscale",
+    "version": "1.106.4-t88274021a-g4c5748e93",
+    "size": "102.9 MB",
+    "min_android": "8.0",
+    "license": "BSD-3-Clause",
+    "source_code": "https://github.com/tailscale/tailscale-android",
+    "icon_url": "/img/github/tailscale.webp",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.ACCESS_WIFI_STATE",
+      "android.permission.INTERNET",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.CHANGE_NETWORK_STATE",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED",
+      "android.permission.QUERY_ALL_PACKAGES",
+      "android.permission.WAKE_LOCK",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "com.tailscale.ipn.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "translations": {
+      "ru": {
+        "name": "Tailscale",
+        "summary": "Tailscale Android Client"
+      },
+      "en": {
+        "name": "Tailscale",
+        "summary": "Tailscale Android Client"
+      },
+      "tr": {
+        "name": "Tailscale",
+        "summary": "Tailscale Android Client"
+      },
+      "uz": {
+        "name": "Tailscale",
+        "summary": "Tailscale Android Client"
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.4-t88274021a-g546ee14c9/tailscale-android-universal-1.106.4.apk",
+      "checksum_sha256": "2e74591e1f7ddee4d1070ebe3b1cd7a5786dd882759d0d9a7ca25552147ca7e1",
+      "updated": "2026-12-07"
+    },
+    "added_at": "2026-12-07T16:07:43.000Z",
+    "updated": "2026-12-07T16:07:43.000Z"
+  },
+  {
     "slug": "rethink-dns-firewall-2",
     "custom": true,
     "source": "github",
@@ -186,62 +242,6 @@
     },
     "added_at": "2026-10-13T20:51:16.000Z",
     "updated": "2026-10-13T20:51:16.000Z"
-  },
-  {
-    "slug": "tailscale",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "com.tailscale.ipn",
-    "category": "TOOLS",
-    "developer": "tailscale",
-    "version": "1.104.7-tfb3b9b296-g226f029a3",
-    "size": "100.8 MB",
-    "min_android": "8.0",
-    "license": "BSD-3-Clause",
-    "source_code": "https://github.com/tailscale/tailscale-android",
-    "icon_url": "/img/github/tailscale.webp",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.ACCESS_WIFI_STATE",
-      "android.permission.INTERNET",
-      "android.permission.WRITE_EXTERNAL_STORAGE",
-      "android.permission.CHANGE_NETWORK_STATE",
-      "android.permission.POST_NOTIFICATIONS",
-      "android.permission.FOREGROUND_SERVICE",
-      "android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED",
-      "android.permission.QUERY_ALL_PACKAGES",
-      "android.permission.WAKE_LOCK",
-      "android.permission.RECEIVE_BOOT_COMPLETED",
-      "com.tailscale.ipn.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-    ],
-    "translations": {
-      "ru": {
-        "name": "Tailscale",
-        "summary": "Tailscale Android Client"
-      },
-      "en": {
-        "name": "Tailscale",
-        "summary": "Tailscale Android Client"
-      },
-      "tr": {
-        "name": "Tailscale",
-        "summary": "Tailscale Android Client"
-      },
-      "uz": {
-        "name": "Tailscale",
-        "summary": "Tailscale Android Client"
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/tailscale/tailscale-android/releases/download/1.104.7-tfb3b9b296-g226f029a3/tailscale-android-universal-1.104.7.apk",
-      "checksum_sha256": "5a620e118c36a203bdde43ddd93ef4122ce2d8ab2f7ad59ec30b6bbf391e01d9",
-      "updated": "2026-11-17"
-    },
-    "added_at": "2026-11-17T17:51:52.000Z",
-    "updated": "2026-11-17T17:51:52.000Z"
   },
   {
     "slug": "home-assistant",
@@ -342,8 +342,8 @@
     "package_id": "com.zaneschepke.wireguardautotunnel",
     "category": "TOOLS",
     "developer": "zaneschepke",
-    "version": "5.9.1",
-    "size": "18.0 MB",
+    "version": "5.12.0",
+    "size": "18.9 MB",
     "min_android": "8.0",
     "license": "MIT",
     "source_code": "https://github.com/wgtunnel/android",
@@ -365,8 +365,6 @@
       "android.permission.ACCESS_BACKGROUND_LOCATION",
       "android.permission.ACCESS_NETWORK_STATE",
       "android.permission.ACCESS_LOCAL_NETWORK",
-      "android.permission.SCHEDULE_EXACT_ALARM",
-      "android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED",
       "android.permission.CAMERA",
       "android.permission.WAKE_LOCK",
       "com.zaneschepke.wireguardautotunnel.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
@@ -392,12 +390,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/wgtunnel/android/releases/download/5.9.1/wgtunnel-fdroid-v5.9.1-arm64.apk",
-      "checksum_sha256": "67b71b8d5e86936991db9ef583ee3c15fc9768a6771cb6af76286f7af81fd024",
-      "updated": "2026-11-22"
+      "url": "https://github.com/wgtunnel/android/releases/download/5.12.0/wgtunnel-fdroid-v5.12.0-arm64.apk",
+      "checksum_sha256": "396fe30f25d17bb12e1de94bf1b7c372ded23731280d10ce067842500823c81f",
+      "updated": "2026-12-07"
     },
-    "added_at": "2026-11-22T18:38:58.000Z",
-    "updated": "2026-11-22T18:38:58.000Z"
+    "added_at": "2026-12-07T08:44:22.000Z",
+    "updated": "2026-12-07T08:44:22.000Z"
   },
   {
     "slug": "omn-go",
@@ -569,24 +567,23 @@
     "package_id": "com.foxdebug.acode",
     "category": "TOOLS",
     "developer": "Acode-Foundation",
-    "version": "1.13.5",
-    "size": "33.4 MB",
+    "version": "1.13.8",
+    "size": "35.9 MB",
     "min_android": "8.0",
     "license": "MIT",
     "source_code": "https://github.com/Acode-Foundation/Acode",
     "icon_url": "",
     "screenshots": [],
     "permissions": [
-      "android.permission.INTERNET",
-      "android.permission.READ_EXTERNAL_STORAGE",
-      "android.permission.WRITE_EXTERNAL_STORAGE",
-      "android.permission.WRITE_MEDIA_STORAGE",
-      "android.permission.VIBRATE",
+      "com.android.vending.BILLING",
       "android.permission.WAKE_LOCK",
       "android.permission.FOREGROUND_SERVICE",
       "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
       "android.permission.POST_NOTIFICATIONS",
-      "com.android.vending.BILLING",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.VIBRATE",
+      "android.permission.INTERNET",
       "android.permission.ACCESS_NETWORK_STATE",
       "com.foxdebug.acode.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
     ],
@@ -610,12 +607,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/Acode-Foundation/Acode/releases/download/v1.13.5/app-normal.apk",
-      "checksum_sha256": "456d93226b6ada802d717ad0bf84db77d278198febc0507ccfe042c1170fd3f0",
-      "updated": "2026-09-13"
+      "url": "https://github.com/Acode-Foundation/Acode/releases/download/v1.13.8/app-normal.apk",
+      "checksum_sha256": "9dc3ef0d37d6b8b1364c3cee33e6c46fc20861e0eb69b80ddf8740bf17419677",
+      "updated": "2026-12-04"
     },
-    "added_at": "2026-09-13T00:16:49.000Z",
-    "updated": "2026-09-13T00:16:49.000Z"
+    "added_at": "2026-12-04T17:31:36.000Z",
+    "updated": "2026-12-04T17:31:36.000Z"
   },
   {
     "slug": "godot-editor-4",
@@ -681,8 +678,8 @@
     "package_id": "com.activitymanager",
     "category": "TOOLS",
     "developer": "sdex",
-    "version": "5.5.4",
-    "size": "5.0 MB",
+    "version": "5.5.5",
+    "size": "5.1 MB",
     "min_android": "6.0",
     "license": "Apache-2.0",
     "source_code": "https://github.com/sdex/ActivityManager",
@@ -717,12 +714,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/sdex/ActivityManager/releases/download/5.5.4/ActivityManager-5.5.4.apk",
-      "checksum_sha256": "8d31afcfe667f36071446e915fd6995a777bf93462dbc5b6ff4d195c4542f247",
-      "updated": "2026-11-11"
+      "url": "https://github.com/sdex/ActivityManager/releases/download/5.5.5/ActivityManager-5.5.5.apk",
+      "checksum_sha256": "7d7126614d836002a5b225d76e2cbb7ffbcc1ff40dd9146c7cca98a31c5459e5",
+      "updated": "2026-12-02"
     },
-    "added_at": "2026-11-11T09:09:33.000Z",
-    "updated": "2026-11-11T09:09:33.000Z"
+    "added_at": "2026-12-02T13:25:11.000Z",
+    "updated": "2026-12-02T13:25:11.000Z"
   },
   {
     "slug": "anlinux",
@@ -940,7 +937,7 @@
     "package_id": "com.grappim.taigamobile",
     "category": "TOOLS",
     "developer": "Grigoriym",
-    "version": "2.3.0",
+    "version": "2.4.0",
     "size": "10.0 MB",
     "min_android": "7.0",
     "license": "Apache-2.0",
@@ -973,12 +970,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/Grigoriym/TaigaMobileNova/releases/download/v2.3.0/app-gplay-release.apk",
-      "checksum_sha256": "452e7c17228cd072edbbf52b25fa225a720849e3f862f429f0263c402c59cac6",
-      "updated": "2026-11-21"
+      "url": "https://github.com/Grigoriym/TaigaMobileNova/releases/download/v2.4.0/app-gplay-release.apk",
+      "checksum_sha256": "e19d68be85759418f9497329b59c6fb309dd864f2410ed849378751fa21e3695",
+      "updated": "2026-12-04"
     },
-    "added_at": "2026-11-21T20:45:34.000Z",
-    "updated": "2026-11-21T20:45:34.000Z"
+    "added_at": "2026-12-04T16:11:16.000Z",
+    "updated": "2026-12-04T16:11:16.000Z"
   },
   {
     "slug": "specifically-clementines",
@@ -1280,7 +1277,7 @@
     "package_id": "com.unciv.app",
     "category": "GAME_ARCADE",
     "developer": "yairm210",
-    "version": "5.0.4",
+    "version": "5.0.6",
     "size": "26.4 MB",
     "min_android": "5.0",
     "license": "MPL-2.0",
@@ -1316,12 +1313,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/yairm210/Unciv/releases/download/5.0.4/Unciv-signed.apk",
-      "checksum_sha256": "36f0202f0522954f3fc524c6e8980706ac221854ec579f34f94dd79f34516907",
-      "updated": "2026-11-30"
+      "url": "https://github.com/yairm210/Unciv/releases/download/5.0.6/Unciv-signed.apk",
+      "checksum_sha256": "69d88b09cb8a13bb182697d2e11b452a7536c62076c70de462409d1ae5cf0659",
+      "updated": "2026-12-06"
     },
-    "added_at": "2026-11-30T12:54:24.000Z",
-    "updated": "2026-11-30T12:54:24.000Z"
+    "added_at": "2026-12-06T12:39:29.000Z",
+    "updated": "2026-12-06T12:39:29.000Z"
   },
   {
     "slug": "easter-eggs",
@@ -1518,7 +1515,7 @@
     "package_id": "com.tailgunnerx.piccollage",
     "category": "ART_AND_DESIGN",
     "developer": "tailgunnerx",
-    "version": "1.2",
+    "version": "1.3",
     "size": "6.4 MB",
     "min_android": "7.0",
     "license": "Apache-2.0",
@@ -1551,12 +1548,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/tailgunnerx/PicCollage-Android/releases/download/v1.2/PicCollage-v1.2.apk",
-      "checksum_sha256": "1662882ef60933f0cb8c0def2bbfaaca3d308904b8e583754618088f4e4d50f0",
-      "updated": "2026-11-24"
+      "url": "https://github.com/tailgunnerx/PicCollage-Android/releases/download/v1.3/PicCollage-v1.3.apk",
+      "checksum_sha256": "be3ad521bbe228d91a5aaf652967289502eee3cff6403643e8931d414f1239a0",
+      "updated": "2026-12-05"
     },
-    "added_at": "2026-11-24T03:57:17.000Z",
-    "updated": "2026-11-24T03:57:17.000Z"
+    "added_at": "2026-12-05T17:30:34.000Z",
+    "updated": "2026-12-05T17:30:34.000Z"
   },
   {
     "slug": "tessella",
@@ -1704,7 +1701,7 @@
     "package_id": "deckers.thibault.aves",
     "category": "ART_AND_DESIGN",
     "developer": "deckerst",
-    "version": "1.15.13",
+    "version": "1.15.14",
     "size": "37.3 MB",
     "min_android": "7.0",
     "license": "BSD-3-Clause",
@@ -1754,12 +1751,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/deckerst/aves/releases/download/v1.15.13/app-izzy-arm64-v8a-release.apk",
-      "checksum_sha256": "7140a89480f6b6a1e68f4b3839a907a8b49557e255856ea8439df451adf63fac",
-      "updated": "2026-11-28"
+      "url": "https://github.com/deckerst/aves/releases/download/v1.15.14/app-izzy-arm64-v8a-release.apk",
+      "checksum_sha256": "0601f64d95e5ad2f7bc7c0a4ffa4ca7bbbcded45948be6ef2a5ec5679fb8df3f",
+      "updated": "2026-12-05"
     },
-    "added_at": "2026-11-28T12:18:17.000Z",
-    "updated": "2026-11-28T12:18:17.000Z"
+    "added_at": "2026-12-05T12:00:16.000Z",
+    "updated": "2026-12-05T12:00:16.000Z"
   },
   {
     "slug": "gallery-3",
@@ -1944,20 +1941,20 @@
     "package_id": "com.perol.asdpl.play.pixivez",
     "category": "ART_AND_DESIGN",
     "developer": "ultranity",
-    "version": "2.3.0",
-    "size": "14.6 MB",
-    "min_android": "5.0",
+    "version": "2.4.1",
+    "size": "20.7 MB",
+    "min_android": "6.0",
     "license": "MIT",
     "source_code": "https://github.com/ultranity/Pix-EzViewer",
     "icon_url": "",
     "screenshots": [],
     "permissions": [
+      "android.permission.MANAGE_EXTERNAL_STORAGE",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
       "android.permission.INTERNET",
       "android.permission.ACCESS_NETWORK_STATE",
       "android.permission.ACCESS_WIFI_STATE",
-      "android.permission.MANAGE_EXTERNAL_STORAGE",
-      "android.permission.WRITE_EXTERNAL_STORAGE",
-      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.POST_NOTIFICATIONS",
       "android.permission.WAKE_LOCK",
       "android.permission.RECEIVE_BOOT_COMPLETED",
       "android.permission.FOREGROUND_SERVICE",
@@ -1983,12 +1980,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/ultranity/Pix-EzViewer/releases/download/v2.3.0/PixEzViewer-2.3.0-git-release.apk",
-      "checksum_sha256": "ec7779fada70961d045ddfe706cfca5f83ef63d2807b547391e898aafe3cd8a3",
-      "updated": "2026-09-27"
+      "url": "https://github.com/ultranity/Pix-EzViewer/releases/download/v2.4.1/PixEzViewer-2.4.1-git-release.apk",
+      "checksum_sha256": "fbe713fe2013f3124d8d6cbd9e1cca4170943b29a73f362dfba2b14534431114",
+      "updated": "2026-12-01"
     },
-    "added_at": "2026-09-27T08:46:30.000Z",
-    "updated": "2026-09-27T08:46:30.000Z"
+    "added_at": "2026-12-01T17:28:04.000Z",
+    "updated": "2026-12-01T17:28:04.000Z"
   },
   {
     "slug": "les-pas-photo-album-for-nextcloud",
@@ -1998,7 +1995,7 @@
     "package_id": "site.leos.apps.lespas",
     "category": "ART_AND_DESIGN",
     "developer": "scubajeff",
-    "version": "2.11.7",
+    "version": "2.11.8",
     "size": "47.9 MB",
     "min_android": "8.0",
     "license": "Apache-2.0",
@@ -2047,12 +2044,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/scubajeff/lespas/releases/download/2.11.7/LesPas-v2.11.7-release.apk",
-      "checksum_sha256": "193afa674d5a40e223fa9c17ae06ea4fcb056718261232d30c1a60f4060852d6",
-      "updated": "2026-11-18"
+      "url": "https://github.com/scubajeff/lespas/releases/download/2.11.8/LesPas-v2.11.8-release.apk",
+      "checksum_sha256": "32896b885dcdfbd406fb89cb54b6e26a89788270ee0003b1fd59f2e266520fc2",
+      "updated": "2026-12-01"
     },
-    "added_at": "2026-11-18T03:34:50.000Z",
-    "updated": "2026-11-18T03:34:50.000Z"
+    "added_at": "2026-12-01T13:27:03.000Z",
+    "updated": "2026-12-01T13:27:03.000Z"
   },
   {
     "slug": "screenrecorder",
@@ -2062,7 +2059,7 @@
     "package_id": "com.haseeb.recorder",
     "category": "ART_AND_DESIGN",
     "developer": "muhammadhaseebiqbal-dev",
-    "version": "5.2",
+    "version": "5.3",
     "size": "6.3 MB",
     "min_android": "8.0",
     "license": "MIT",
@@ -2073,6 +2070,7 @@
       "android.permission.INTERNET",
       "android.permission.WAKE_LOCK",
       "android.permission.WRITE_SETTINGS",
+      "android.permission.WRITE_SECURE_SETTINGS",
       "android.permission.FOREGROUND_SERVICE",
       "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
       "android.permission.FOREGROUND_SERVICE_MICROPHONE",
@@ -2087,7 +2085,8 @@
       "android.permission.PROJECT_MEDIA",
       "android.permission.MODIFY_AUDIO_ROUTING",
       "moe.shizuku.manager.permission.API_V23",
-      "com.haseeb.recorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      "com.haseeb.recorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "com.rosan.dhizuku.permission.API"
     ],
     "translations": {
       "ru": {
@@ -2109,72 +2108,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/muhammadhaseebiqbal-dev/Screen-Recorder/releases/download/v5.2/app-release.apk",
-      "checksum_sha256": "f1b4ca369245dc8a09a7d6c7bef1057c94e212403c41832d9208a1fd6f2edd5d",
-      "updated": "2026-11-27"
+      "url": "https://github.com/muhammadhaseebiqbal-dev/Screen-Recorder/releases/download/v5.3/app-release.apk",
+      "checksum_sha256": "3f6391a74f2f1dbfdd51befe3f2b73bf39385c7735810fb6ebdabc8eeb9e41c5",
+      "updated": "2026-12-06"
     },
-    "added_at": "2026-11-27T19:00:43.000Z",
-    "updated": "2026-11-27T19:00:43.000Z"
-  },
-  {
-    "slug": "gallery-go-photos-videos",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "com.googol.android.apps.photos",
-    "category": "ART_AND_DESIGN",
-    "developer": "iZakirSheikh",
-    "version": "1.1.0",
-    "size": "7.2 MB",
-    "min_android": "10",
-    "license": "Apache-2.0",
-    "source_code": "https://github.com/googol-apps/Gallery",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.USE_BIOMETRIC",
-      "android.permission.USE_FINGERPRINT",
-      "android.permission.WRITE_EXTERNAL_STORAGE",
-      "android.permission.READ_EXTERNAL_STORAGE",
-      "android.permission.READ_MEDIA_IMAGES",
-      "android.permission.READ_MEDIA_VIDEO",
-      "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
-      "com.android.vending.BILLING",
-      "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.WAKE_LOCK",
-      "android.permission.INTERNET",
-      "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
-      "com.google.android.gms.permission.AD_ID",
-      "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
-      "android.permission.ACCESS_ADSERVICES_AD_ID",
-      "com.googol.android.apps.photos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-    ],
-    "translations": {
-      "ru": {
-        "name": "Gallery Go - Photos & Videos",
-        "summary": "Light, Smart and fast photo and video gallery app for Andorid Built using Jetpack Compose."
-      },
-      "en": {
-        "name": "Gallery Go - Photos & Videos",
-        "summary": "Light, Smart and fast photo and video gallery app for Andorid Built using Jetpack Compose."
-      },
-      "tr": {
-        "name": "Gallery Go - Photos & Videos",
-        "summary": "Light, Smart and fast photo and video gallery app for Andorid Built using Jetpack Compose."
-      },
-      "uz": {
-        "name": "Gallery Go - Photos & Videos",
-        "summary": "Light, Smart and fast photo and video gallery app for Andorid Built using Jetpack Compose."
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/googol-apps/Gallery/releases/download/v1.1.0/app-standard-release-unsigned-signed.apk",
-      "checksum_sha256": "2152920dd5ee5d25d53647c37912cce01e84438d8dadeb37801e30ee50df8fc1",
-      "updated": "2026-11-20"
-    },
-    "added_at": "2026-11-20T08:00:35.000Z",
-    "updated": "2026-11-20T08:00:35.000Z"
+    "added_at": "2026-12-06T07:29:08.000Z",
+    "updated": "2026-12-06T07:29:08.000Z"
   },
   {
     "slug": "weathergrid-2",
@@ -2292,6 +2231,69 @@
     "updated": "2026-07-13T19:57:09.000Z"
   },
   {
+    "slug": "wikipedia",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "org.wikipedia.alpha",
+    "category": "TOOLS",
+    "developer": "wikimedia",
+    "version": "50622-alpha-2026-12-07",
+    "size": "108.2 MB",
+    "min_android": "7.0",
+    "license": "Apache-2.0",
+    "source_code": "https://github.com/wikimedia/apps-android-wikipedia",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.GET_ACCOUNTS",
+      "android.permission.AUTHENTICATE_ACCOUNTS",
+      "android.permission.MANAGE_ACCOUNTS",
+      "android.permission.VIBRATE",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.WAKE_LOCK",
+      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.ACCESS_FINE_LOCATION",
+      "com.google.android.c2dm.permission.RECEIVE",
+      "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+      "android.permission.READ_PHONE_STATE",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.ACCESS_WIFI_STATE",
+      "org.wikipedia.alpha.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "translations": {
+      "ru": {
+        "name": "Wikipedia",
+        "summary": "📱The official Wikipedia app for Android!"
+      },
+      "en": {
+        "name": "Wikipedia",
+        "summary": "📱The official Wikipedia app for Android!"
+      },
+      "tr": {
+        "name": "Wikipedia",
+        "summary": "📱The official Wikipedia app for Android!"
+      },
+      "uz": {
+        "name": "Wikipedia",
+        "summary": "📱The official Wikipedia app for Android!"
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/wikimedia/apps-android-wikipedia/releases/download/latest/app-alpha-universal-release.apk",
+      "checksum_sha256": "2c7081742bc8fce4b4de078b3f1b31b4177f02a6172d23decb1ee6cf8ee2873a",
+      "updated": "2026-12-07"
+    },
+    "added_at": "2026-12-07T13:16:53.000Z",
+    "updated": "2026-12-07T13:16:53.000Z"
+  },
+  {
     "slug": "primal",
     "custom": true,
     "source": "github",
@@ -2356,7 +2358,7 @@
     "package_id": "dev.zwander.mastodonredirect",
     "category": "COMMUNICATION",
     "developer": "zacharee",
-    "version": "1.16.4",
+    "version": "1.16.5",
     "size": "19.2 MB",
     "min_android": "7.0",
     "license": "MIT",
@@ -2390,12 +2392,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/zacharee/MastodonRedirect/releases/download/1.16.4/MastodonRedirect_1.16.4-release-signed.apk",
-      "checksum_sha256": "eee3b5364b3eaaad833a982c734ac646e56e08e02930971ce737fcfe4b6150dc",
-      "updated": "2026-11-30"
+      "url": "https://github.com/zacharee/MastodonRedirect/releases/download/1.16.5/MastodonRedirect_1.16.5-release-signed.apk",
+      "checksum_sha256": "364b520b8593a5dba4787fd66165a46849c849bb15744a59770ada64f8a2295e",
+      "updated": "2026-12-07"
     },
-    "added_at": "2026-11-30T13:02:50.000Z",
-    "updated": "2026-11-30T13:02:50.000Z"
+    "added_at": "2026-12-07T12:46:30.000Z",
+    "updated": "2026-12-07T12:46:30.000Z"
   },
   {
     "slug": "s2msp",
@@ -2453,7 +2455,7 @@
     "package_id": "in.rahulja.groupingmessages",
     "category": "COMMUNICATION",
     "developer": "xRahul",
-    "version": "1.8.0",
+    "version": "1.8.2",
     "size": "1.4 MB",
     "min_android": "7.0",
     "license": "Apache-2.0",
@@ -2486,12 +2488,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/xRahul/GroupingMessages/releases/download/v1.8.0/in.rahulja.groupingmessages-1.8.0.apk",
-      "checksum_sha256": "e098663594689211bf85dbba165c7cbfccdc902c8e8717df0ac6ce4643a8afdd",
-      "updated": "2026-11-21"
+      "url": "https://github.com/xRahul/GroupingMessages/releases/download/v1.8.2/in.rahulja.groupingmessages-1.8.2.apk",
+      "checksum_sha256": "16a30f5923ba7c454dfc536e81fce4d2ed22cb5f4b714f3e89b74ecfc7ab38ff",
+      "updated": "2026-12-05"
     },
-    "added_at": "2026-11-21T03:02:01.000Z",
-    "updated": "2026-11-21T03:02:01.000Z"
+    "added_at": "2026-12-05T05:23:04.000Z",
+    "updated": "2026-12-05T05:23:04.000Z"
   },
   {
     "slug": "cheese-btc-widget",
@@ -2992,8 +2994,8 @@
     "package_id": "io.horizontalsystems.bankwallet",
     "category": "FINANCE",
     "developer": "horizontalsystems",
-    "version": "0.53.0",
-    "size": "93.6 MB",
+    "version": "0.53.2",
+    "size": "96.6 MB",
     "min_android": "9",
     "license": "MIT",
     "source_code": "https://github.com/horizontalsystems/unstoppable-wallet-android",
@@ -3034,12 +3036,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/horizontalsystems/unstoppable-wallet-android/releases/download/0.53.0/unstoppable_wallet_google_play_0.53.0.apk",
-      "checksum_sha256": "6d14b1229cb832d0f8a2f3c54b9469dcb435fc6baf19ecc05edc8ef094d95474",
-      "updated": "2026-10-26"
+      "url": "https://github.com/horizontalsystems/unstoppable-wallet-android/releases/download/0.53.2/unstoppable_wallet_google_play_0.53.2.apk",
+      "checksum_sha256": "435689752fcb0a9797a602e69a088d6e1944ac1316a584261bd600d877e8b1e0",
+      "updated": "2026-12-03"
     },
-    "added_at": "2026-10-26T05:53:54.000Z",
-    "updated": "2026-10-26T05:53:54.000Z"
+    "added_at": "2026-12-03T10:49:15.000Z",
+    "updated": "2026-12-03T10:49:15.000Z"
   },
   {
     "slug": "simple-crypto-widget",
@@ -3146,66 +3148,6 @@
     "updated": "2026-10-25T21:39:25.000Z"
   },
   {
-    "slug": "zashi-zcash-wallet",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "co.electriccoin.zcash",
-    "category": "FINANCE",
-    "developer": "Electric-Coin-Company",
-    "version": "3.21.2",
-    "size": "129.0 MB",
-    "min_android": "8.1",
-    "license": "MIT",
-    "source_code": "https://github.com/zodl-inc/zodl-android",
-    "icon_url": "/img/github/zashi-zcash-wallet.webp",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.BLUETOOTH_SCAN",
-      "android.permission.BLUETOOTH_CONNECT",
-      "android.permission.BLUETOOTH",
-      "android.permission.BLUETOOTH_ADMIN",
-      "android.permission.ACCESS_FINE_LOCATION",
-      "android.permission.CAMERA",
-      "android.permission.POST_NOTIFICATIONS",
-      "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
-      "android.permission.USE_BIOMETRIC",
-      "android.permission.USE_FINGERPRINT",
-      "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.INTERNET",
-      "android.permission.WAKE_LOCK",
-      "android.permission.RECEIVE_BOOT_COMPLETED",
-      "android.permission.FOREGROUND_SERVICE",
-      "co.electriccoin.zcash.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-    ],
-    "translations": {
-      "ru": {
-        "name": "Zashi: Zcash Wallet",
-        "summary": "The Zodl Zcash Wallet, Android Edition"
-      },
-      "en": {
-        "name": "Zashi: Zcash Wallet",
-        "summary": "The Zodl Zcash Wallet, Android Edition"
-      },
-      "tr": {
-        "name": "Zashi: Zcash Wallet",
-        "summary": "The Zodl Zcash Wallet, Android Edition"
-      },
-      "uz": {
-        "name": "Zashi: Zcash Wallet",
-        "summary": "The Zodl Zcash Wallet, Android Edition"
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/zodl-inc/zodl-android/releases/download/3.21.2-3921/app-zcashmainnet-google-play-store-release-universal.apk",
-      "checksum_sha256": "a91a76e9f033933a9cc627c16cb63b23aa5f126919e01b2d88351aa95c38b708",
-      "updated": "2026-11-27"
-    },
-    "added_at": "2026-11-27T07:29:56.000Z",
-    "updated": "2026-11-27T07:29:56.000Z"
-  },
-  {
     "slug": "cardabase",
     "custom": true,
     "source": "github",
@@ -3213,8 +3155,8 @@
     "package_id": "com.georgeyt9769.cardabase",
     "category": "FINANCE",
     "developer": "GeorgeYT9769",
-    "version": "1.10.3",
-    "size": "65.2 MB",
+    "version": "1.10.5",
+    "size": "66.7 MB",
     "min_android": "7.1",
     "license": "MIT",
     "source_code": "https://github.com/GeorgeYT9769/cardabase-app",
@@ -3256,12 +3198,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/GeorgeYT9769/cardabase-app/releases/download/v1.10.3/cardabase-release-universal.apk",
-      "checksum_sha256": "c9cdf1be267d95e829be2af48f4ce056e7885973976d2dbf68b419c73c8416b4",
-      "updated": "2026-11-26"
+      "url": "https://github.com/GeorgeYT9769/cardabase-app/releases/download/v1.10.5/cardabase-release-universal.apk",
+      "checksum_sha256": "ee260e0394ddcf4e3f54893d53b4f91264b0c8df1de54ddeb6910078f7928990",
+      "updated": "2026-12-06"
     },
-    "added_at": "2026-11-26T19:48:55.000Z",
-    "updated": "2026-11-26T19:48:55.000Z"
+    "added_at": "2026-12-06T21:33:34.000Z",
+    "updated": "2026-12-06T21:33:34.000Z"
   },
   {
     "slug": "bitbanana",
@@ -3322,58 +3264,69 @@
     "updated": "2026-11-17T16:55:29.000Z"
   },
   {
-    "slug": "ergo-wallet",
+    "slug": "aerofiles",
     "custom": true,
     "source": "github",
     "open_source": true,
-    "package_id": "org.ergoplatform.android",
-    "category": "FINANCE",
-    "developer": "ergoplatform",
-    "version": "2.5.0",
-    "size": "7.8 MB",
-    "min_android": "7.0",
-    "license": "Apache-2.0",
-    "source_code": "https://github.com/ergoplatform/ergo-wallet-app",
+    "package_id": "com.expressive.files",
+    "category": "PRODUCTIVITY",
+    "developer": "abhinaykuma",
+    "version": "2.6",
+    "size": "33.0 MB",
+    "min_android": "8.0",
+    "license": "MIT",
+    "source_code": "https://github.com/abhinaykuma/aerofiles",
     "icon_url": "",
     "screenshots": [],
     "permissions": [
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.READ_MEDIA_IMAGES",
+      "android.permission.READ_MEDIA_VIDEO",
+      "android.permission.READ_MEDIA_AUDIO",
+      "android.permission.MANAGE_EXTERNAL_STORAGE",
+      "android.permission.REQUEST_INSTALL_PACKAGES",
+      "android.permission.QUERY_ALL_PACKAGES",
       "android.permission.INTERNET",
-      "android.permission.USE_BIOMETRIC",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.ACCESS_WIFI_STATE",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+      "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
       "android.permission.POST_NOTIFICATIONS",
+      "android.permission.USE_BIOMETRIC",
       "android.permission.USE_FINGERPRINT",
       "android.permission.WAKE_LOCK",
-      "android.permission.ACCESS_NETWORK_STATE",
       "android.permission.RECEIVE_BOOT_COMPLETED",
-      "android.permission.FOREGROUND_SERVICE",
-      "org.ergoplatform.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-      "android.permission.CAMERA"
+      "com.expressive.files.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "moe.shizuku.manager.permission.API_V23"
     ],
     "translations": {
       "ru": {
-        "name": "Ergo Wallet",
-        "summary": "Ergo Wallet App"
+        "name": "AeroFiles",
+        "summary": "Material You 3 Expressive Android file manager with AES-256 Vault, built-in OCR scanner, Photo Editor, Office/PDF viewers, synced lyrics music player & opt-in automation."
       },
       "en": {
-        "name": "Ergo Wallet",
-        "summary": "Ergo Wallet App"
+        "name": "AeroFiles",
+        "summary": "Material You 3 Expressive Android file manager with AES-256 Vault, built-in OCR scanner, Photo Editor, Office/PDF viewers, synced lyrics music player & opt-in automation."
       },
       "tr": {
-        "name": "Ergo Wallet",
-        "summary": "Ergo Wallet App"
+        "name": "AeroFiles",
+        "summary": "Material You 3 Expressive Android file manager with AES-256 Vault, built-in OCR scanner, Photo Editor, Office/PDF viewers, synced lyrics music player & opt-in automation."
       },
       "uz": {
-        "name": "Ergo Wallet",
-        "summary": "Ergo Wallet App"
+        "name": "AeroFiles",
+        "summary": "Material You 3 Expressive Android file manager with AES-256 Vault, built-in OCR scanner, Photo Editor, Office/PDF viewers, synced lyrics music player & opt-in automation."
       }
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/ergoplatform/ergo-wallet-app/releases/download/v2.5.0/android-ergomainnet-release.apk",
-      "checksum_sha256": "47066e0333476ed8d4a85fe267d73c747efa50fe6fa081ebd992516372f5ca55",
-      "updated": "2026-11-16"
+      "url": "https://github.com/abhinaykuma/aerofiles/releases/download/v2.6/aerofiles.v2.6.apk",
+      "checksum_sha256": "f3a304dc2432eee487bb5b183d4db66215cc973e34b9a72bcea8349bbc7dca84",
+      "updated": "2026-12-07"
     },
-    "added_at": "2026-11-16T01:25:00.000Z",
-    "updated": "2026-11-16T01:25:00.000Z"
+    "added_at": "2026-12-07T05:42:20.000Z",
+    "updated": "2026-12-07T05:42:20.000Z"
   },
   {
     "slug": "dartpdf-markup-form-filler",
@@ -3383,8 +3336,8 @@
     "package_id": "dev.milanko.dartpdf",
     "category": "PRODUCTIVITY",
     "developer": "ben-milanko",
-    "version": "16.1.1",
-    "size": "124.9 MB",
+    "version": "16.4.0",
+    "size": "126.1 MB",
     "min_android": "7.0",
     "license": "Apache-2.0",
     "source_code": "https://github.com/ben-milanko/dart-pdf",
@@ -3415,12 +3368,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/ben-milanko/dart-pdf/releases/download/app-v16.1.1/app-release.apk",
-      "checksum_sha256": "30211dc7815dc28579e9ed2314092a4c1f5a3f62d2b9997309ac1c911a371c0b",
-      "updated": "2026-11-16"
+      "url": "https://github.com/ben-milanko/dart-pdf/releases/download/app-v16.4.0/app-release.apk",
+      "checksum_sha256": "f7b6147c44042b86c498259ae0f8706123cdae0cc793afa07ed41113cf92e8f6",
+      "updated": "2026-12-06"
     },
-    "added_at": "2026-11-16T10:08:12.000Z",
-    "updated": "2026-11-16T10:08:12.000Z"
+    "added_at": "2026-12-06T07:37:05.000Z",
+    "updated": "2026-12-06T07:37:05.000Z"
   },
   {
     "slug": "matrixtinz",
@@ -3896,6 +3849,126 @@
     "updated": "2026-09-14T18:52:46.000Z"
   },
   {
+    "slug": "gizz-tapes-2",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "gizz.tapes.full",
+    "category": "VIDEO_PLAYERS",
+    "developer": "Ghost-Applications",
+    "version": "Nein",
+    "size": "14.3 MB",
+    "min_android": "10",
+    "license": "Apache-2.0",
+    "source_code": "https://github.com/Ghost-Applications/gizz-tapes",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.ACCESS_LOCAL_NETWORK",
+      "android.permission.INTERNET",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+      "android.permission.WAKE_LOCK",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+      "com.google.android.gms.permission.AD_ID",
+      "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+      "android.permission.ACCESS_ADSERVICES_AD_ID",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "gizz.tapes.full.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "translations": {
+      "ru": {
+        "name": "Gizz Tapes",
+        "summary": "Приложение «Gizz Tapes» относится к разделу «Видеоплееры». Издатель: Ghost-Applications. Дистрибутив занимает примерно 14.3 MB."
+      },
+      "en": {
+        "name": "Gizz Tapes",
+        "summary": "Listed under Video players, Gizz Tapes is an Android app. It is published by Ghost-Applications. The download weighs about 14.3 MB."
+      },
+      "tr": {
+        "name": "Gizz Tapes",
+        "summary": "Gizz Tapes — Android için bir Video oynatıcılar uygulaması. Yayıncı: Ghost-Applications. İndirme boyutu yaklaşık 14.3 MB."
+      },
+      "uz": {
+        "name": "Gizz Tapes",
+        "summary": "Katalogning «Video pleyerlar» bo‘limida: Gizz Tapes. Yozuvni Ghost-Applications yuritadi. Yuklab olish hajmi taxminan 14.3 MB."
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/Ghost-Applications/gizz-tapes/releases/download/Nein/gizz-tapes-Nein-29941986-full-release.apk",
+      "checksum_sha256": "6eece1cdde30c3855fc83bfce61c0e225e74eed6d3e21095cb3410812b921a45",
+      "updated": "2026-12-06"
+    },
+    "added_at": "2026-12-06T01:13:49.000Z",
+    "updated": "2026-12-06T01:13:49.000Z"
+  },
+  {
+    "slug": "pocket-casts",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "au.com.shiftyjelly.pocketcasts",
+    "category": "VIDEO_PLAYERS",
+    "developer": "Automattic",
+    "version": "8.26.3",
+    "size": "39.7 MB",
+    "min_android": "7.0",
+    "license": "MPL-2.0",
+    "source_code": "https://github.com/Automattic/pocket-casts-android",
+    "icon_url": "/img/github/pocket-casts.png",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.WAKE_LOCK",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.VIBRATE",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.BLUETOOTH",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+      "com.android.vending.CHECK_LICENSE",
+      "com.android.vending.BILLING",
+      "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+      "android.permission.DETECT_SCREEN_CAPTURE",
+      "android.permission.USE_BIOMETRIC",
+      "android.permission.USE_FINGERPRINT",
+      "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+      "au.com.shiftyjelly.pocketcasts.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+    ],
+    "translations": {
+      "ru": {
+        "name": "Pocket Casts",
+        "summary": "Pocket Casts Android 🎧"
+      },
+      "en": {
+        "name": "Pocket Casts",
+        "summary": "Pocket Casts Android 🎧"
+      },
+      "tr": {
+        "name": "Pocket Casts",
+        "summary": "Pocket Casts Android 🎧"
+      },
+      "uz": {
+        "name": "Pocket Casts",
+        "summary": "Pocket Casts Android 🎧"
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/Automattic/pocket-casts-android/releases/download/8.26.3/app-8.26.3.apk",
+      "checksum_sha256": "a0159a347ba3a7411b36e08e4869f1c2b9374c07a2f9b8b62a45ec04a705e97a",
+      "updated": "2026-12-05"
+    },
+    "added_at": "2026-12-05T21:58:08.000Z",
+    "updated": "2026-12-05T21:58:08.000Z"
+  },
+  {
     "slug": "trail-sense",
     "custom": true,
     "source": "github",
@@ -3903,7 +3976,7 @@
     "package_id": "com.kylecorry.trail_sense",
     "category": "MAPS_AND_NAVIGATION",
     "developer": "kylecorry31",
-    "version": "8.3.0",
+    "version": "8.3.1",
     "size": "12.8 MB",
     "min_android": "7.0",
     "license": "MIT",
@@ -3949,12 +4022,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/kylecorry31/Trail-Sense/releases/download/8.3.0/Trail-Sense-8.3.0-release.apk",
-      "checksum_sha256": "e89c648b4fb023c31ae53c054b4c5affc3ddf925e5476296ef53e4e8b1c4f212",
-      "updated": "2026-11-25"
+      "url": "https://github.com/kylecorry31/Trail-Sense/releases/download/8.3.1/Trail-Sense-8.3.1-release.apk",
+      "checksum_sha256": "64d7baee1d5ada510f47fd910a143a9a63ba26a2fcfdbbd9a50c3fbdb4e4b367",
+      "updated": "2026-12-05"
     },
-    "added_at": "2026-11-25T15:47:16.000Z",
-    "updated": "2026-11-25T15:47:16.000Z"
+    "added_at": "2026-12-05T11:10:56.000Z",
+    "updated": "2026-12-05T11:10:56.000Z"
   },
   {
     "slug": "evmap-ev-chargers",
@@ -4399,8 +4472,8 @@
     "package_id": "com.tutpro.baresip",
     "category": "COMMUNICATION",
     "developer": "juha-h",
-    "version": "94.1.12",
-    "size": "27.9 MB",
+    "version": "95.0.0",
+    "size": "28.7 MB",
     "min_android": "9",
     "license": "BSD-3-Clause",
     "source_code": "https://github.com/juha-h/baresip-studio",
@@ -4432,6 +4505,7 @@
       "android.permission.READ_PHONE_NUMBERS",
       "android.permission.USE_FULL_SCREEN_INTENT",
       "android.permission.POST_NOTIFICATIONS",
+      "android.permission.ACCESS_LOCAL_NETWORK",
       "android.permission.RECEIVE_BOOT_COMPLETED",
       "android.permission.VIBRATE",
       "android.permission.BROADCAST_STICKY",
@@ -4442,6 +4516,7 @@
       "android.permission.RECEIVE_MMS",
       "android.permission.RECEIVE_WAP_PUSH",
       "android.permission.WRITE_CALL_LOG",
+      "android.permission.READ_CALL_LOG",
       "com.tutpro.baresip.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
     ],
     "translations": {
@@ -4464,12 +4539,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/juha-h/baresip-studio/releases/download/94.1.12/app-release.apk",
-      "checksum_sha256": "31ebd822acf54f743fe523b8cfa572eebc0e77cfce69b2ef3104d1c5aa3fa0fb",
-      "updated": "2026-11-16"
+      "url": "https://github.com/juha-h/baresip-studio/releases/download/95.0.0/app-release.apk",
+      "checksum_sha256": "01c8db6eed31d201cd27056ae6f9b25bd4ea02135eb94866d1c38087c1afa02a",
+      "updated": "2026-12-06"
     },
-    "added_at": "2026-11-16T04:33:51.000Z",
-    "updated": "2026-11-16T04:33:51.000Z"
+    "added_at": "2026-12-06T08:35:37.000Z",
+    "updated": "2026-12-06T08:35:37.000Z"
   },
   {
     "slug": "sms-to-url-forwarder",
@@ -4580,8 +4655,8 @@
     "package_id": "com.chmouel.liseur",
     "category": "BOOKS_AND_REFERENCE",
     "developer": "chmouel",
-    "version": "0.34.0",
-    "size": "15.0 MB",
+    "version": "0.36.0",
+    "size": "14.3 MB",
     "min_android": "8.0",
     "license": "MIT",
     "source_code": "https://github.com/chmouel/liseur",
@@ -4619,65 +4694,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/chmouel/liseur/releases/download/v0.34.0/liseur-v0.34.0.apk",
-      "checksum_sha256": "8400f894e5aea8cde72117c55845248121211f3870b7315cde750475be79decf",
-      "updated": "2026-11-30"
+      "url": "https://github.com/chmouel/liseur/releases/download/v0.36.0/liseur-v0.36.0.apk",
+      "checksum_sha256": "8aed95e5d5df47f4a3e9998cba243b4b9e880cbe128b5568320bb65fb81df2ad",
+      "updated": "2026-12-06"
     },
-    "added_at": "2026-11-30T10:54:26.000Z",
-    "updated": "2026-11-30T10:54:26.000Z"
-  },
-  {
-    "slug": "inkcast",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "dev.inkcast.aos",
-    "category": "BOOKS_AND_REFERENCE",
-    "developer": "andrew-malitchuk",
-    "version": "0.0.1",
-    "size": "9.3 MB",
-    "min_android": "8.1",
-    "license": "Apache-2.0",
-    "source_code": "https://github.com/andrew-malitchuk/inkcast-kmp",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.INTERNET",
-      "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.ACCESS_WIFI_STATE",
-      "android.permission.CHANGE_NETWORK_STATE",
-      "android.permission.CHANGE_WIFI_STATE",
-      "android.permission.ACCESS_FINE_LOCATION",
-      "android.permission.ACCESS_COARSE_LOCATION",
-      "android.permission.NEARBY_WIFI_DEVICES",
-      "dev.inkcast.aos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-    ],
-    "translations": {
-      "ru": {
-        "name": "Inkcast",
-        "summary": "Open-source Kotlin Multiplatform companion app for CrossPoint Reader"
-      },
-      "en": {
-        "name": "Inkcast",
-        "summary": "Open-source Kotlin Multiplatform companion app for CrossPoint Reader"
-      },
-      "tr": {
-        "name": "Inkcast",
-        "summary": "Open-source Kotlin Multiplatform companion app for CrossPoint Reader"
-      },
-      "uz": {
-        "name": "Inkcast",
-        "summary": "Open-source Kotlin Multiplatform companion app for CrossPoint Reader"
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/andrew-malitchuk/inkcast-kmp/releases/download/v0.0.1/0.0.1.apk",
-      "checksum_sha256": "2b37c7221de9e9a99e835e5959524590a66626f40191840519ed0b999823b722",
-      "updated": "2026-04-04"
-    },
-    "added_at": "2026-04-04T10:45:11.000Z",
-    "updated": "2026-04-04T10:45:11.000Z"
+    "added_at": "2026-12-06T21:01:49.000Z",
+    "updated": "2026-12-06T21:01:49.000Z"
   },
   {
     "slug": "komikku",
@@ -4687,8 +4709,8 @@
     "package_id": "app.komikku",
     "category": "BOOKS_AND_REFERENCE",
     "developer": "komikku-app",
-    "version": "1.14.1",
-    "size": "39.0 MB",
+    "version": "1.14.2",
+    "size": "33.7 MB",
     "min_android": "8.0",
     "license": "Apache-2.0",
     "source_code": "https://github.com/komikku-app/komikku",
@@ -4739,12 +4761,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/komikku-app/komikku/releases/download/v1.14.1/Komikku-arm64-v8a-v1.14.1.apk",
-      "checksum_sha256": "5dec6178557c89944bf2ef0b5059a5c36a5ab8ebf74dab92fa9281997879d2e2",
-      "updated": "2026-07-17"
+      "url": "https://github.com/komikku-app/komikku/releases/download/v1.14.2/Komikku-arm64-v8a-v1.14.2.apk",
+      "checksum_sha256": "be6bfc5d79362da5014ff24e3379b21d319c384aa011289abae43aab43446849",
+      "updated": "2026-12-05"
     },
-    "added_at": "2026-07-17T19:21:56.000Z",
-    "updated": "2026-07-17T19:21:56.000Z"
+    "added_at": "2026-12-05T16:21:05.000Z",
+    "updated": "2026-12-05T16:21:05.000Z"
   },
   {
     "slug": "linux-command-library",
@@ -4799,8 +4821,8 @@
     "package_id": "at.tomtasche.reader.foss",
     "category": "BOOKS_AND_REFERENCE",
     "developer": "opendocument-app",
-    "version": "4.26.0",
-    "size": "44.2 MB",
+    "version": "4.27.0",
+    "size": "46.1 MB",
     "min_android": "8.0",
     "license": "MPL-2.0",
     "source_code": "https://github.com/opendocument-app/OpenDocument.droid",
@@ -4830,12 +4852,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/opendocument-app/OpenDocument.droid/releases/download/v4.26.0/app-foss-release.apk",
-      "checksum_sha256": "9e412ed62e7a9ae8fecb1c0969174c8232877381b490228aeb44e153e21b8709",
-      "updated": "2026-11-28"
+      "url": "https://github.com/opendocument-app/OpenDocument.droid/releases/download/v4.27.0/app-foss-release.apk",
+      "checksum_sha256": "a485d8e448cf85b4a897446d4a3ad76fc096ca670bc0e43f175c15a718f51289",
+      "updated": "2026-12-06"
     },
-    "added_at": "2026-11-28T20:01:39.000Z",
-    "updated": "2026-11-28T20:01:39.000Z"
+    "added_at": "2026-12-06T20:05:34.000Z",
+    "updated": "2026-12-06T20:05:34.000Z"
   },
   {
     "slug": "floccus-bookmark-sync",
@@ -5195,8 +5217,8 @@
     "package_id": "com.kaleedtc.privacium",
     "category": "EDUCATION",
     "developer": "kaleedtc",
-    "version": "2.1.3",
-    "size": "4.1 MB",
+    "version": "2.2.0",
+    "size": "4.2 MB",
     "min_android": "11",
     "license": "MIT",
     "source_code": "https://github.com/kaleedtc/Privacium",
@@ -5225,67 +5247,66 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/kaleedtc/Privacium/releases/download/v2.1.3/app-release.apk",
-      "checksum_sha256": "2069c736cfd5fa97f45d7bcfa20173b5cbfc058229bd296825548c2d2b3f8b54",
-      "updated": "2026-10-14"
+      "url": "https://github.com/kaleedtc/Privacium/releases/download/v2.2.0/app-release.apk",
+      "checksum_sha256": "c1b20148e0fe44f65b20e5a7bad522f7c36dab047103f4cf01cce78fbdabccb1",
+      "updated": "2026-12-05"
     },
-    "added_at": "2026-10-14T19:32:20.000Z",
-    "updated": "2026-10-14T19:32:20.000Z"
+    "added_at": "2026-12-05T20:32:00.000Z",
+    "updated": "2026-12-05T20:32:00.000Z"
   },
   {
-    "slug": "i2pd",
+    "slug": "project-asteria-2",
     "custom": true,
     "source": "github",
     "open_source": true,
-    "package_id": "org.purplei2p.i2pd",
-    "category": "TOOLS",
-    "developer": "PurpleI2P",
-    "version": "3.0.0",
-    "size": "19.8 MB",
-    "min_android": "6.0",
-    "license": "BSD-3-Clause",
-    "source_code": "https://github.com/PurpleI2P/i2pd-android",
+    "package_id": "space.o4bit.projectasteria",
+    "category": "EDUCATION",
+    "developer": "O4bit",
+    "version": "5.0.1",
+    "size": "11.3 MB",
+    "min_android": "12",
+    "license": "MIT",
+    "source_code": "https://github.com/O4bit/Project-Asteria",
     "icon_url": "",
     "screenshots": [],
     "permissions": [
       "android.permission.INTERNET",
       "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
-      "android.permission.MANAGE_EXTERNAL_STORAGE",
-      "android.permission.WRITE_EXTERNAL_STORAGE",
-      "android.permission.FOREGROUND_SERVICE",
-      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
       "android.permission.POST_NOTIFICATIONS",
       "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.SET_WALLPAPER",
       "android.permission.WAKE_LOCK",
-      "org.purplei2p.i2pd.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      "com.google.android.c2dm.permission.RECEIVE",
+      "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+      "android.permission.FOREGROUND_SERVICE",
+      "space.o4bit.projectasteria.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
     ],
     "translations": {
       "ru": {
-        "name": "i2pd",
-        "summary": "i2pd for Android"
+        "name": "Project Asteria",
+        "summary": "Discover space right from your phone with Project Asteria."
       },
       "en": {
-        "name": "i2pd",
-        "summary": "i2pd for Android"
+        "name": "Project Asteria",
+        "summary": "Discover space right from your phone with Project Asteria."
       },
       "tr": {
-        "name": "i2pd",
-        "summary": "i2pd for Android"
+        "name": "Project Asteria",
+        "summary": "Discover space right from your phone with Project Asteria."
       },
       "uz": {
-        "name": "i2pd",
-        "summary": "i2pd for Android"
+        "name": "Project Asteria",
+        "summary": "Discover space right from your phone with Project Asteria."
       }
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/PurpleI2P/i2pd-android/releases/download/3.0.0/i2pd-3.0.0-universal-release.apk",
-      "checksum_sha256": "bf49984569cfef974763623d4580c3c87322453fde11db3133c6715d6fbac64d",
-      "updated": "2026-10-24"
+      "url": "https://github.com/O4bit/Project-Asteria/releases/download/5.0.1-Release/app-play-release.apk",
+      "checksum_sha256": "d0a524f088d39245ad64048abe0252268751b39c16e2afdd0761ea4dd873633f",
+      "updated": "2026-12-02"
     },
-    "added_at": "2026-10-24T01:42:52.000Z",
-    "updated": "2026-10-24T01:42:52.000Z"
+    "added_at": "2026-12-02T20:08:26.000Z",
+    "updated": "2026-12-02T20:08:26.000Z"
   },
   {
     "slug": "glucowatch-2",
@@ -5295,8 +5316,8 @@
     "package_id": "io.github.antonkulaga.glucowatch.phone",
     "category": "HEALTH_AND_FITNESS",
     "developer": "GlucoseDAO",
-    "version": "0.1.19",
-    "size": "114.5 MB",
+    "version": "0.1.20.02",
+    "size": "114.6 MB",
     "min_android": "10",
     "license": "Apache-2.0",
     "source_code": "https://github.com/GlucoseDAO/glucowatch",
@@ -5311,6 +5332,7 @@
       "android.permission.FOREGROUND_SERVICE",
       "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
       "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
       "android.permission.POST_NOTIFICATIONS",
       "android.permission.VIBRATE",
       "android.permission.health.READ_HEART_RATE",
@@ -5336,12 +5358,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/GlucoseDAO/glucowatch/releases/download/v0.1.19/glucowatch-phone-0.1.19.apk",
-      "checksum_sha256": "beeee4451d116c7908690c3842fc5516f2f22e71428013b8bc7e4dd858822466",
-      "updated": "2026-11-30"
+      "url": "https://github.com/GlucoseDAO/glucowatch/releases/download/v0.1.20.02/glucowatch-phone-0.1.20.02.apk",
+      "checksum_sha256": "efd24138bd3633898e6a7ffd47ce83635963b28fa55ee266799a6954af3153ec",
+      "updated": "2026-12-07"
     },
-    "added_at": "2026-11-30T15:12:40.000Z",
-    "updated": "2026-11-30T15:12:40.000Z"
+    "added_at": "2026-12-07T15:21:57.000Z",
+    "updated": "2026-12-07T15:21:57.000Z"
   },
   {
     "slug": "opentracks",
@@ -5408,8 +5430,8 @@
     "package_id": "com.futsch1.medtimer",
     "category": "HEALTH_AND_FITNESS",
     "developer": "Futsch1",
-    "version": "1.26.5",
-    "size": "13.1 MB",
+    "version": "1.26.7",
+    "size": "13.4 MB",
     "min_android": "9",
     "license": "MIT",
     "source_code": "https://github.com/Futsch1/medTimer",
@@ -5451,12 +5473,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/Futsch1/medTimer/releases/download/v1.26.5/MedTimer-full-release-signed.apk",
-      "checksum_sha256": "b69b9ca612ec7d9e2db4388f05ee0f1c960ff10d020d62f550e5438871fe4341",
-      "updated": "2026-11-12"
+      "url": "https://github.com/Futsch1/medTimer/releases/download/v1.26.7/MedTimer-full-release-signed.apk",
+      "checksum_sha256": "36601be125241bf4d0de44e8e3aaebf1272d81ec0a3dabb61cce139f58a4905f",
+      "updated": "2026-12-03"
     },
-    "added_at": "2026-11-12T05:58:12.000Z",
-    "updated": "2026-11-12T05:58:12.000Z"
+    "added_at": "2026-12-03T16:37:41.000Z",
+    "updated": "2026-12-03T16:37:41.000Z"
   },
   {
     "slug": "table-habit",
@@ -5518,8 +5540,8 @@
     "package_id": "com.presley.flexify",
     "category": "HEALTH_AND_FITNESS",
     "developer": "brandonp2412",
-    "version": "2.2.49",
-    "size": "25.9 MB",
+    "version": "2.2.50",
+    "size": "25.8 MB",
     "min_android": "7.0",
     "license": "MIT",
     "source_code": "https://github.com/brandonp2412/Flex",
@@ -5556,12 +5578,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/brandonp2412/Flex/releases/download/2.2.49/app-arm64-v8a-release.apk",
-      "checksum_sha256": "1199c02622bb94f9e6b2ee27ef48e94c7e332561fe0d87a0f112963979df76f1",
-      "updated": "2026-11-26"
+      "url": "https://github.com/brandonp2412/Flex/releases/download/2.2.50/app-arm64-v8a-release.apk",
+      "checksum_sha256": "2dd5b1167842958bc05d5ccb8e0bab651a0c040e44d4d7270292fa1ab28aca21",
+      "updated": "2026-12-06"
     },
-    "added_at": "2026-11-26T21:36:52.000Z",
-    "updated": "2026-11-26T21:36:52.000Z"
+    "added_at": "2026-12-06T23:48:22.000Z",
+    "updated": "2026-12-06T23:48:22.000Z"
   },
   {
     "slug": "quitter",
@@ -5670,62 +5692,6 @@
     },
     "added_at": "2026-11-19T00:03:34.000Z",
     "updated": "2026-11-19T00:03:34.000Z"
-  },
-  {
-    "slug": "plees-tracker",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "hu.vmiklos.plees_tracker",
-    "category": "HEALTH_AND_FITNESS",
-    "developer": "vmiklos",
-    "version": "26.8.2",
-    "size": "11.3 MB",
-    "min_android": "7.0",
-    "license": "MIT",
-    "source_code": "https://github.com/vmiklos/plees-tracker",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.INTERNET",
-      "android.permission.FOREGROUND_SERVICE",
-      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
-      "android.permission.POST_NOTIFICATIONS",
-      "android.permission.READ_CALENDAR",
-      "android.permission.WRITE_CALENDAR",
-      "android.permission.ACCESS_NOTIFICATION_POLICY",
-      "android.permission.health.WRITE_SLEEP",
-      "android.permission.WAKE_LOCK",
-      "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.RECEIVE_BOOT_COMPLETED",
-      "hu.vmiklos.plees_tracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-    ],
-    "translations": {
-      "ru": {
-        "name": "plees-tracker",
-        "summary": "Plees Tracker is a simple sleep tracker for your Android phone."
-      },
-      "en": {
-        "name": "plees-tracker",
-        "summary": "Plees Tracker is a simple sleep tracker for your Android phone."
-      },
-      "tr": {
-        "name": "plees-tracker",
-        "summary": "Plees Tracker is a simple sleep tracker for your Android phone."
-      },
-      "uz": {
-        "name": "plees-tracker",
-        "summary": "Plees Tracker is a simple sleep tracker for your Android phone."
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/vmiklos/plees-tracker/releases/download/v26.8.2/app-gplay-release.apk",
-      "checksum_sha256": "ad4df8dea22831d911830efade1a942f3750673312f827eecd3846c63edce9f2",
-      "updated": "2026-11-21"
-    },
-    "added_at": "2026-11-21T14:38:21.000Z",
-    "updated": "2026-11-21T14:38:21.000Z"
   },
   {
     "slug": "glyph-charge",
@@ -5841,7 +5807,7 @@
     "package_id": "com.liferlighdow.iteration",
     "category": "TOOLS",
     "developer": "LiferLighdow",
-    "version": "6.7.3",
+    "version": "6.7.4",
     "size": "5.6 MB",
     "min_android": "6.0",
     "license": "MIT",
@@ -5892,12 +5858,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/LiferLighdow/Iteration/releases/download/v6.7.3/Iteration-v6.7.3-universal.apk",
-      "checksum_sha256": "4ecf720491ed8c1f9a27ddbd329aec03ba86f9681e5462ae092288295af2b746",
-      "updated": "2026-11-27"
+      "url": "https://github.com/LiferLighdow/Iteration/releases/download/v6.7.4/Iteration-v6.7.4-universal.apk",
+      "checksum_sha256": "c677198972cf8d994c08a1751102ae1ee0422a5fcc98b7b476bc24c0e5d91a89",
+      "updated": "2026-12-06"
     },
-    "added_at": "2026-11-27T12:39:31.000Z",
-    "updated": "2026-11-27T12:39:31.000Z"
+    "added_at": "2026-12-06T13:35:33.000Z",
+    "updated": "2026-12-06T13:35:33.000Z"
   },
   {
     "slug": "monocons",
@@ -5907,8 +5873,8 @@
     "package_id": "k4ustu3h.monocons.izzy",
     "category": "PERSONALIZATION",
     "developer": "k4ustu3h",
-    "version": "1.3.0",
-    "size": "7.1 MB",
+    "version": "1.3.1",
+    "size": "7.4 MB",
     "min_android": "8.0",
     "license": "Apache-2.0",
     "source_code": "https://github.com/k4ustu3h/monocons-android",
@@ -5938,12 +5904,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/k4ustu3h/monocons-android/releases/download/v1.3.0/Monocons.1.3.0.release.Izzy.apk",
-      "checksum_sha256": "a12a82be3a90dab7a1f2812fa1185acca9acc531395c7e6abc1d25a280d33e0c",
-      "updated": "2026-11-01"
+      "url": "https://github.com/k4ustu3h/monocons-android/releases/download/v1.3.1/Monocons.1.3.1.release.Izzy.apk",
+      "checksum_sha256": "dd52decfa9caa4e462452c62b3843af5926c7e37478d25e7e850178f187aef84",
+      "updated": "2026-12-03"
     },
-    "added_at": "2026-11-01T18:12:03.000Z",
-    "updated": "2026-11-01T18:12:03.000Z"
+    "added_at": "2026-12-03T07:14:33.000Z",
+    "updated": "2026-12-03T07:14:33.000Z"
   },
   {
     "slug": "literal-launcher",
@@ -6472,7 +6438,7 @@
     "package_id": "org.roto",
     "category": "PRODUCTIVITY",
     "developer": "AnicetusCer",
-    "version": "1.0.9",
+    "version": "1.0.10",
     "size": "5.3 MB",
     "min_android": "7.0",
     "license": "Apache-2.0",
@@ -6507,12 +6473,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/AnicetusCer/roto/releases/download/v1.0.9/roto-v1.0.9.apk",
-      "checksum_sha256": "b7cfa4dd6a1b73954457a7595fc17cf377b2f618badf2d59ad0556f1a1472db2",
-      "updated": "2026-11-29"
+      "url": "https://github.com/AnicetusCer/roto/releases/download/v1.0.10/roto-v1.0.10.apk",
+      "checksum_sha256": "6638635b53167363c33b613c075b1b4cdf0ac81ce683160633782cf30f785783",
+      "updated": "2026-12-07"
     },
-    "added_at": "2026-11-29T08:47:16.000Z",
-    "updated": "2026-11-29T08:47:16.000Z"
+    "added_at": "2026-12-07T00:04:26.000Z",
+    "updated": "2026-12-07T00:04:26.000Z"
   },
   {
     "slug": "quick-timer",
@@ -6610,6 +6576,62 @@
     },
     "added_at": "2026-11-13T23:10:56.000Z",
     "updated": "2026-11-13T23:10:56.000Z"
+  },
+  {
+    "slug": "plees-tracker",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "hu.vmiklos.plees_tracker",
+    "category": "PRODUCTIVITY",
+    "developer": "vmiklos",
+    "version": "26.8.2",
+    "size": "11.3 MB",
+    "min_android": "7.0",
+    "license": "MIT",
+    "source_code": "https://github.com/vmiklos/plees-tracker",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.READ_CALENDAR",
+      "android.permission.WRITE_CALENDAR",
+      "android.permission.ACCESS_NOTIFICATION_POLICY",
+      "android.permission.health.WRITE_SLEEP",
+      "android.permission.WAKE_LOCK",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "hu.vmiklos.plees_tracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "translations": {
+      "ru": {
+        "name": "plees-tracker",
+        "summary": "Plees Tracker is a simple sleep tracker for your Android phone."
+      },
+      "en": {
+        "name": "plees-tracker",
+        "summary": "Plees Tracker is a simple sleep tracker for your Android phone."
+      },
+      "tr": {
+        "name": "plees-tracker",
+        "summary": "Plees Tracker is a simple sleep tracker for your Android phone."
+      },
+      "uz": {
+        "name": "plees-tracker",
+        "summary": "Plees Tracker is a simple sleep tracker for your Android phone."
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/vmiklos/plees-tracker/releases/download/v26.8.2/app-gplay-release.apk",
+      "checksum_sha256": "ad4df8dea22831d911830efade1a942f3750673312f827eecd3846c63edce9f2",
+      "updated": "2026-11-21"
+    },
+    "added_at": "2026-11-21T14:38:21.000Z",
+    "updated": "2026-11-21T14:38:21.000Z"
   },
   {
     "slug": "cuppa-tea-timer",
@@ -6823,8 +6845,8 @@
     "package_id": "rkr.simplekeyboard.inputmethod",
     "category": "PRODUCTIVITY",
     "developer": "rkkr",
-    "version": "6.8",
-    "size": "616 KB",
+    "version": "6.9",
+    "size": "614 KB",
     "min_android": "7.0",
     "license": "Apache-2.0",
     "source_code": "https://github.com/rkkr/simple-keyboard",
@@ -6836,29 +6858,29 @@
     "translations": {
       "ru": {
         "name": "Simple Keyboard",
-        "summary": "«Simple Keyboard» — приложение категории «Продуктивность» от разработчика rkkr. Размер загрузки — около 616 KB."
+        "summary": "«Simple Keyboard» — приложение категории «Продуктивность» от разработчика rkkr. Размер загрузки — около 614 KB."
       },
       "en": {
         "name": "Simple Keyboard",
-        "summary": "In the Productivity section: Simple Keyboard, by rkkr. The download weighs about 616 KB."
+        "summary": "In the Productivity section: Simple Keyboard, by rkkr. The download weighs about 614 KB."
       },
       "tr": {
         "name": "Simple Keyboard",
-        "summary": "Katalogda yer alan Üretkenlik kategorisinde bir Android uygulaması: Simple Keyboard. Geliştirici: rkkr. Dosya boyutu 616 KB civarında."
+        "summary": "Katalogda yer alan Üretkenlik kategorisinde bir Android uygulaması: Simple Keyboard. Geliştirici: rkkr. Dosya boyutu 614 KB civarında."
       },
       "uz": {
         "name": "Simple Keyboard",
-        "summary": "Ilova: Simple Keyboard, Samaradorlik turkumidagi Android ilovasi. Nashriyotchi: rkkr. Fayl hajmi 616 KB atrofida."
+        "summary": "Ilova: Simple Keyboard, Samaradorlik turkumidagi Android ilovasi. Nashriyotchi: rkkr. Fayl hajmi 614 KB atrofida."
       }
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/rkkr/simple-keyboard/releases/download/149/app-release.apk",
-      "checksum_sha256": "7914e9aaac823667c601b1143d2da6f221398c41a8bb63f48a9c9d46dce0d0a2",
-      "updated": "2026-10-22"
+      "url": "https://github.com/rkkr/simple-keyboard/releases/download/150/app-release.apk",
+      "checksum_sha256": "259e9b76be69fb6200342e5d9fdf854cc75a81bf3995c96496849d6ccd15a071",
+      "updated": "2026-12-06"
     },
-    "added_at": "2026-10-22T09:56:20.000Z",
-    "updated": "2026-10-22T09:56:20.000Z"
+    "added_at": "2026-12-06T17:02:02.000Z",
+    "updated": "2026-12-06T17:02:02.000Z"
   },
   {
     "slug": "xnotes",
@@ -6868,8 +6890,8 @@
     "package_id": "com.xnotes",
     "category": "PRODUCTIVITY",
     "developer": "shardulvs",
-    "version": "0.9.11",
-    "size": "34.5 MB",
+    "version": "0.9.13",
+    "size": "34.8 MB",
     "min_android": "8.0",
     "license": "MIT",
     "source_code": "https://github.com/shardulvs/xnotes-android",
@@ -6903,58 +6925,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/shardulvs/xnotes-android/releases/download/v0.9.11/xnotes-0.9.11.apk",
-      "checksum_sha256": "9d604c024a18f452cc6a8e5d90fcdbb5296e9437158cf836375768d8fc6f5f05",
-      "updated": "2026-11-23"
+      "url": "https://github.com/shardulvs/xnotes-android/releases/download/v0.9.13/xnotes-0.9.13.apk",
+      "checksum_sha256": "25075ba0a7945c7699cd7086bfd2d18cb26c30b2cddc62a28ecb3c6242f814d2",
+      "updated": "2026-12-03"
     },
-    "added_at": "2026-11-23T07:05:08.000Z",
-    "updated": "2026-11-23T07:05:08.000Z"
-  },
-  {
-    "slug": "literal-memo",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "fumi.day.literalmemo",
-    "category": "PRODUCTIVITY",
-    "developer": "256x",
-    "version": "1.4.1",
-    "size": "1.9 MB",
-    "min_android": "8.0",
-    "license": "MIT",
-    "source_code": "https://github.com/256x/memo",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.INTERNET",
-      "fumi.day.literalmemo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-    ],
-    "translations": {
-      "ru": {
-        "name": "Literal Memo",
-        "summary": "A simple, file-based Markdown memo app with GitHub sync"
-      },
-      "en": {
-        "name": "Literal Memo",
-        "summary": "A simple, file-based Markdown memo app with GitHub sync"
-      },
-      "tr": {
-        "name": "Literal Memo",
-        "summary": "A simple, file-based Markdown memo app with GitHub sync"
-      },
-      "uz": {
-        "name": "Literal Memo",
-        "summary": "A simple, file-based Markdown memo app with GitHub sync"
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/256x/memo/releases/download/v1.4.1/literalmemo_v1.4.1.apk",
-      "checksum_sha256": "622b0dad8c3987996802fa36b1644718636dde94784941a2cfd284becf40a97b",
-      "updated": "2026-11-21"
-    },
-    "added_at": "2026-11-21T23:22:09.000Z",
-    "updated": "2026-11-21T23:22:09.000Z"
+    "added_at": "2026-12-03T06:40:45.000Z",
+    "updated": "2026-12-03T06:40:45.000Z"
   },
   {
     "slug": "disableaudiofocus",
