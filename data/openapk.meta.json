@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T16:44:28.735Z",
+  "generated_at": "2026-12-14T22:06:05.555Z",
   "source": "openapk-import.js",
   "upstream": "github.com/mobilenetworkltd/openapk (CC0)",
   "files_read": 22,
-  "discovered": 933,
-  "written": 933
+  "discovered": 902,
+  "written": 902
 }
