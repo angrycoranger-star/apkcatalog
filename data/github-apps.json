@@ -1,5 +1,75 @@
 [
   {
+    "slug": "mohnish-island",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "com.mohnish.island",
+    "category": "TOOLS",
+    "developer": "mohnish-ydv",
+    "version": "4.2.40",
+    "size": "8.9 MB",
+    "min_android": "9",
+    "license": "MIT",
+    "source_code": "https://github.com/mohnish-ydv/mohnish-island",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+      "android.permission.FOREGROUND_SERVICE_CAMERA",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+      "android.permission.SCHEDULE_EXACT_ALARM",
+      "android.permission.WRITE_SETTINGS",
+      "android.permission.WRITE_SECURE_SETTINGS",
+      "android.permission.VIBRATE",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.ACCESS_WIFI_STATE",
+      "android.permission.BLUETOOTH",
+      "android.permission.BLUETOOTH_ADMIN",
+      "android.permission.BLUETOOTH_CONNECT",
+      "android.permission.QUERY_ALL_PACKAGES",
+      "moe.shizuku.manager.permission.API_V23",
+      "android.permission.MODIFY_AUDIO_SETTINGS",
+      "android.permission.ANSWER_PHONE_CALLS",
+      "android.permission.CALL_COMPANION_APP",
+      "android.permission.MANAGE_ONGOING_CALLS",
+      "android.permission.RECEIVE_SMS",
+      "com.android.alarm.permission.SET_ALARM",
+      "android.permission.CAMERA",
+      "com.mohnish.island.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "translations": {
+      "ru": {
+        "name": "Mohnish Island",
+        "summary": "Free, open-source Dynamic Island-style live activities pill for Android. No ads, no tracking, no INTERNET permission."
+      },
+      "en": {
+        "name": "Mohnish Island",
+        "summary": "Free, open-source Dynamic Island-style live activities pill for Android. No ads, no tracking, no INTERNET permission."
+      },
+      "tr": {
+        "name": "Mohnish Island",
+        "summary": "Free, open-source Dynamic Island-style live activities pill for Android. No ads, no tracking, no INTERNET permission."
+      },
+      "uz": {
+        "name": "Mohnish Island",
+        "summary": "Free, open-source Dynamic Island-style live activities pill for Android. No ads, no tracking, no INTERNET permission."
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/mohnish-ydv/mohnish-island/releases/download/v4.2.40/Mohnish-Island-v4.2.40.apk",
+      "checksum_sha256": "2a07e2e466445b74524fa3d58ae5b6318d694930d69c4281e6456e1517a069bb",
+      "updated": "2026-12-19"
+    },
+    "added_at": "2026-12-19T01:50:49.000Z",
+    "updated": "2026-12-19T01:50:49.000Z"
+  },
+  {
     "slug": "shutchat",
     "custom": true,
     "source": "github",
@@ -130,8 +200,8 @@
     "package_id": "com.tailscale.ipn",
     "category": "TOOLS",
     "developer": "tailscale",
-    "version": "1.106.5-t051131ddb-ga2299de8f",
-    "size": "103.0 MB",
+    "version": "1.106.7-t6e0a772fa-gcadacfb78",
+    "size": "102.9 MB",
     "min_android": "8.0",
     "license": "BSD-3-Clause",
     "source_code": "https://github.com/tailscale/tailscale-android",
@@ -171,12 +241,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.5-t051131ddb-ga2299de8f/tailscale-android-universal-1.106.5.apk",
-      "checksum_sha256": "ce73d191002a293c4587c6aaf54574f321b37728b6ce491bcee6bfaeb9f98dfe",
-      "updated": "2026-12-14"
+      "url": "https://github.com/tailscale/tailscale-android/releases/download/1.106.7-t6e0a772fa-gcadacfb78/tailscale-android-universal-1.106.7.apk",
+      "checksum_sha256": "de7e58c3c3fbda418580a9048a5d4e12edebf57990ac2c2aa44ddc78f3109463",
+      "updated": "2026-12-17"
     },
-    "added_at": "2026-12-14T15:36:15.000Z",
-    "updated": "2026-12-14T15:36:15.000Z"
+    "added_at": "2026-12-17T14:47:04.000Z",
+    "updated": "2026-12-17T14:47:04.000Z"
   },
   {
     "slug": "rethink-dns-firewall-2",
@@ -244,6 +314,71 @@
     "updated": "2026-10-13T20:51:16.000Z"
   },
   {
+    "slug": "wg-tunnel",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "com.zaneschepke.wireguardautotunnel",
+    "category": "TOOLS",
+    "developer": "zaneschepke",
+    "version": "5.14.0",
+    "size": "18.9 MB",
+    "min_android": "8.0",
+    "license": "MIT",
+    "source_code": "https://github.com/wgtunnel/android",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.POST_PROMOTED_NOTIFICATIONS",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.QUERY_ALL_PACKAGES",
+      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.ACCESS_WIFI_STATE",
+      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.ACCESS_FINE_LOCATION",
+      "android.permission.ACCESS_BACKGROUND_LOCATION",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.ACCESS_LOCAL_NETWORK",
+      "android.permission.USE_BIOMETRIC",
+      "android.permission.USE_FINGERPRINT",
+      "android.permission.CAMERA",
+      "android.permission.WAKE_LOCK",
+      "com.zaneschepke.wireguardautotunnel.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "moe.shizuku.manager.permission.API_V23"
+    ],
+    "translations": {
+      "ru": {
+        "name": "WG Tunnel",
+        "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android."
+      },
+      "en": {
+        "name": "WG Tunnel",
+        "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android."
+      },
+      "tr": {
+        "name": "WG Tunnel",
+        "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android."
+      },
+      "uz": {
+        "name": "WG Tunnel",
+        "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android."
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-fdroid-v5.14.0-arm64.apk",
+      "checksum_sha256": "2744eff06dba002ef1a61eac436c0fdc5ec59e967aa0014b027c40a21cc122ea",
+      "updated": "2026-12-16"
+    },
+    "added_at": "2026-12-16T08:18:59.000Z",
+    "updated": "2026-12-16T08:18:59.000Z"
+  },
+  {
     "slug": "home-assistant",
     "custom": true,
     "source": "github",
@@ -251,8 +386,8 @@
     "package_id": "io.homeassistant.companion.android.minimal",
     "category": "TOOLS",
     "developer": "home-assistant",
-    "version": "2026.11.1-minimal",
-    "size": "117.9 MB",
+    "version": "2026.12.3-minimal",
+    "size": "170.3 MB",
     "min_android": "10",
     "license": "Apache-2.0",
     "source_code": "https://github.com/home-assistant/android",
@@ -327,75 +462,78 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/home-assistant/android/releases/download/2026.11.1/automotive-minimal-release.apk",
-      "checksum_sha256": "c819df2617f69db1fac17b5f1a0c4d595e4d5cc334e17c105da278b7684d46e6",
-      "updated": "2026-11-02"
+      "url": "https://github.com/home-assistant/android/releases/download/2026.12.3/automotive-minimal-release.apk",
+      "checksum_sha256": "66a0b0c0e2fb216c55a22b50eb977b35fd078379f74d068bacdf5258ac3dc2b1",
+      "updated": "2026-12-15"
     },
-    "added_at": "2026-11-02T07:53:42.000Z",
-    "updated": "2026-11-02T07:53:42.000Z"
+    "added_at": "2026-12-15T08:10:38.000Z",
+    "updated": "2026-12-15T08:10:38.000Z"
   },
   {
-    "slug": "wg-tunnel",
+    "slug": "neostumbler-2",
     "custom": true,
     "source": "github",
     "open_source": true,
-    "package_id": "com.zaneschepke.wireguardautotunnel",
+    "package_id": "xyz.malkki.neostumbler",
     "category": "TOOLS",
-    "developer": "zaneschepke",
-    "version": "5.13.0",
-    "size": "18.8 MB",
-    "min_android": "8.0",
+    "developer": "mjaakko",
+    "version": "2.5.1",
+    "size": "53.9 MB",
+    "min_android": "10",
     "license": "MIT",
-    "source_code": "https://github.com/wgtunnel/android",
+    "source_code": "https://github.com/mjaakko/NeoStumbler",
     "icon_url": "",
     "screenshots": [],
     "permissions": [
-      "android.permission.INTERNET",
-      "android.permission.POST_NOTIFICATIONS",
-      "android.permission.POST_PROMOTED_NOTIFICATIONS",
-      "android.permission.WRITE_EXTERNAL_STORAGE",
-      "android.permission.QUERY_ALL_PACKAGES",
-      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
-      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.ACTIVITY_RECOGNITION",
       "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
-      "android.permission.RECEIVE_BOOT_COMPLETED",
-      "android.permission.ACCESS_WIFI_STATE",
-      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.ACCESS_LOCAL_NETWORK",
       "android.permission.ACCESS_FINE_LOCATION",
+      "android.permission.ACCESS_COARSE_LOCATION",
       "android.permission.ACCESS_BACKGROUND_LOCATION",
       "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.ACCESS_LOCAL_NETWORK",
-      "android.permission.CAMERA",
+      "android.permission.ACCESS_WIFI_STATE",
+      "android.permission.CHANGE_WIFI_STATE",
+      "android.permission.NEARBY_WIFI_DEVICES",
+      "android.permission.INTERNET",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_LOCATION",
+      "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.READ_PHONE_STATE",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
       "android.permission.WAKE_LOCK",
-      "com.zaneschepke.wireguardautotunnel.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-      "moe.shizuku.manager.permission.API_V23"
+      "android.permission.BLUETOOTH_SCAN",
+      "android.permission.BLUETOOTH",
+      "android.permission.BLUETOOTH_ADMIN",
+      "xyz.malkki.neostumbler.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
     ],
     "translations": {
       "ru": {
-        "name": "WG Tunnel",
-        "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android."
+        "name": "NeoStumbler",
+        "summary": "New stumbler application for contributing data to geolocation services"
       },
       "en": {
-        "name": "WG Tunnel",
-        "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android."
+        "name": "NeoStumbler",
+        "summary": "New stumbler application for contributing data to geolocation services"
       },
       "tr": {
-        "name": "WG Tunnel",
-        "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android."
+        "name": "NeoStumbler",
+        "summary": "New stumbler application for contributing data to geolocation services"
       },
       "uz": {
-        "name": "WG Tunnel",
-        "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android."
+        "name": "NeoStumbler",
+        "summary": "New stumbler application for contributing data to geolocation services"
       }
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/wgtunnel/android/releases/download/5.13.0/wgtunnel-fdroid-v5.13.0-arm64.apk",
-      "checksum_sha256": "64a02a89d199919fa1d2a07eccb8c16a931c48855080067407e94e349af7dd10",
-      "updated": "2026-12-12"
+      "url": "https://github.com/mjaakko/NeoStumbler/releases/download/2.5.1/app-full-default-universal-release.apk",
+      "checksum_sha256": "ca3a8c2594346c9fb271fd03ceb85578422085bc26d62fd06fdc9bc308bc06b1",
+      "updated": "2026-12-17"
     },
-    "added_at": "2026-12-12T04:43:04.000Z",
-    "updated": "2026-12-12T04:43:04.000Z"
+    "added_at": "2026-12-17T20:15:38.000Z",
+    "updated": "2026-12-17T20:15:38.000Z"
   },
   {
     "slug": "edge-gallery",
@@ -405,8 +543,8 @@
     "package_id": "com.google.ai.edge.gallery",
     "category": "TOOLS",
     "developer": "google-ai-edge",
-    "version": "1.0.24",
-    "size": "118.0 MB",
+    "version": "1.0.25",
+    "size": "119.5 MB",
     "min_android": "12",
     "license": "Apache-2.0",
     "source_code": "https://github.com/google-ai-edge/gallery",
@@ -453,12 +591,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/google-ai-edge/gallery/releases/download/1.0.24/ai_edge_gallery_app_sm8850.apk",
-      "checksum_sha256": "30231946ae1bbb19081123697210227b1fcb3893c1d767a2d135bf0d5c7bb681",
-      "updated": "2026-12-08"
+      "url": "https://github.com/google-ai-edge/gallery/releases/download/1.0.25/ai_edge_gallery_app_sm8850.apk",
+      "checksum_sha256": "64f62e77d30d9cda0bcb303af19af990c023bdaa1e86965ce1baea19833b3d3a",
+      "updated": "2026-12-17"
     },
-    "added_at": "2026-12-08T19:24:27.000Z",
-    "updated": "2026-12-08T19:24:27.000Z"
+    "added_at": "2026-12-17T18:11:29.000Z",
+    "updated": "2026-12-17T18:11:29.000Z"
   },
   {
     "slug": "acode",
@@ -468,8 +606,8 @@
     "package_id": "com.foxdebug.acode",
     "category": "TOOLS",
     "developer": "Acode-Foundation",
-    "version": "1.13.8",
-    "size": "35.9 MB",
+    "version": "1.13.11",
+    "size": "38.2 MB",
     "min_android": "8.0",
     "license": "MIT",
     "source_code": "https://github.com/Acode-Foundation/Acode",
@@ -508,12 +646,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/Acode-Foundation/Acode/releases/download/v1.13.8/app-normal.apk",
-      "checksum_sha256": "9dc3ef0d37d6b8b1364c3cee33e6c46fc20861e0eb69b80ddf8740bf17419677",
-      "updated": "2026-12-04"
+      "url": "https://github.com/Acode-Foundation/Acode/releases/download/v1.13.11/app-normal.apk",
+      "checksum_sha256": "176ae967c037c9a7ef23867e0c1ee1c5458b2532c8bab101b2696ddb0340d009",
+      "updated": "2026-12-18"
     },
-    "added_at": "2026-12-04T17:31:36.000Z",
-    "updated": "2026-12-04T17:31:36.000Z"
+    "added_at": "2026-12-18T17:06:33.000Z",
+    "updated": "2026-12-18T17:06:33.000Z"
   },
   {
     "slug": "godot-editor-4",
@@ -624,63 +762,6 @@
     },
     "added_at": "2026-12-11T13:41:47.000Z",
     "updated": "2026-12-11T13:41:47.000Z"
-  },
-  {
-    "slug": "accrescent",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "app.accrescent.client",
-    "category": "TOOLS",
-    "developer": "accrescent",
-    "version": "0.30.0",
-    "size": "7.3 MB",
-    "min_android": "10",
-    "license": "Apache-2.0",
-    "source_code": "https://github.com/accrescent/accrescent",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.ENFORCE_UPDATE_OWNERSHIP",
-      "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
-      "android.permission.INTERNET",
-      "android.permission.POST_NOTIFICATIONS",
-      "android.permission.QUERY_ALL_PACKAGES",
-      "android.permission.REQUEST_DELETE_PACKAGES",
-      "android.permission.REQUEST_INSTALL_PACKAGES",
-      "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
-      "android.permission.WAKE_LOCK",
-      "android.permission.RECEIVE_BOOT_COMPLETED",
-      "android.permission.FOREGROUND_SERVICE",
-      "app.accrescent.client.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-    ],
-    "translations": {
-      "ru": {
-        "name": "Accrescent",
-        "summary": "A novel Android app store focused on security, privacy, and usability"
-      },
-      "en": {
-        "name": "Accrescent",
-        "summary": "A novel Android app store focused on security, privacy, and usability"
-      },
-      "tr": {
-        "name": "Accrescent",
-        "summary": "A novel Android app store focused on security, privacy, and usability"
-      },
-      "uz": {
-        "name": "Accrescent",
-        "summary": "A novel Android app store focused on security, privacy, and usability"
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/accrescent/accrescent/releases/download/0.30.0/accrescent-0.30.0.apk",
-      "checksum_sha256": "e7754c962c223b3126f06304c41d942742e68093fc86e47a96ad8a6cc7f5f507",
-      "updated": "2026-12-08"
-    },
-    "added_at": "2026-12-08T04:09:51.000Z",
-    "updated": "2026-12-08T04:09:51.000Z"
   },
   {
     "slug": "anlinux",
@@ -832,6 +913,60 @@
     },
     "added_at": "2026-11-01T14:50:07.000Z",
     "updated": "2026-11-01T14:50:07.000Z"
+  },
+  {
+    "slug": "omn-go",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "net.basov.omngo",
+    "category": "TOOLS",
+    "developer": "mvbasov",
+    "version": "26.12.4",
+    "size": "66.4 MB",
+    "min_android": "6.0",
+    "license": "MIT",
+    "source_code": "https://github.com/mvbasov/OMN-Go",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.WAKE_LOCK",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+      "com.android.launcher.permission.INSTALL_SHORTCUT",
+      "com.termux.permission.RUN_COMMAND"
+    ],
+    "translations": {
+      "ru": {
+        "name": "OMN-Go",
+        "summary": "OMN-Go is offline-first, cross-platform Markdown note-taking application built with Go, HTML, and JavaScript."
+      },
+      "en": {
+        "name": "OMN-Go",
+        "summary": "OMN-Go is offline-first, cross-platform Markdown note-taking application built with Go, HTML, and JavaScript."
+      },
+      "tr": {
+        "name": "OMN-Go",
+        "summary": "OMN-Go is offline-first, cross-platform Markdown note-taking application built with Go, HTML, and JavaScript."
+      },
+      "uz": {
+        "name": "OMN-Go",
+        "summary": "OMN-Go is offline-first, cross-platform Markdown note-taking application built with Go, HTML, and JavaScript."
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/mvbasov/OMN-Go/releases/download/v26.12.4f/omn-go-v26.12.4-standard-universal-release.apk",
+      "checksum_sha256": "c7afa4fc6bd11609eb088967aab7bf6e7d0277f9c5eb12f1032ba632a478673c",
+      "updated": "2026-12-19"
+    },
+    "added_at": "2026-12-19T22:13:09.000Z",
+    "updated": "2026-12-19T22:13:09.000Z"
   },
   {
     "slug": "taiga-mobile-nova",
@@ -1181,7 +1316,7 @@
     "package_id": "com.unciv.app",
     "category": "GAME_ARCADE",
     "developer": "yairm210",
-    "version": "5.0.7",
+    "version": "5.0.8",
     "size": "26.4 MB",
     "min_android": "5.0",
     "license": "MPL-2.0",
@@ -1217,12 +1352,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/yairm210/Unciv/releases/download/5.0.7/Unciv-signed.apk",
-      "checksum_sha256": "4e68042b1a16a478535e5e5fc9043be0199c885290e60c547ba1db0e35070ae0",
-      "updated": "2026-12-13"
+      "url": "https://github.com/yairm210/Unciv/releases/download/5.0.8/Unciv-signed.apk",
+      "checksum_sha256": "56cd0a6eda599b8870aeb70e1873f9a0891e05b2ada9eca73c94ccd951321038",
+      "updated": "2026-12-19"
     },
-    "added_at": "2026-12-13T15:42:28.000Z",
-    "updated": "2026-12-13T15:42:28.000Z"
+    "added_at": "2026-12-19T22:43:46.000Z",
+    "updated": "2026-12-19T22:43:46.000Z"
   },
   {
     "slug": "easter-eggs",
@@ -1451,7 +1586,7 @@
     "download": {
       "type": "direct",
       "url": "https://github.com/tailgunnerx/PicCollage-Android/releases/download/v1.4/PicCollage-v1.4.apk",
-      "checksum_sha256": "71733c40141dad21d56512454a62060fd8749a9bbbf405d13818bfa93c535d52",
+      "checksum_sha256": "4b24a24fdad873eb80d0d93e01828ae334527e873eff7483f82c609a3541c41b",
       "updated": "2026-12-13"
     },
     "added_at": "2026-12-13T01:27:48.000Z",
@@ -1621,8 +1756,8 @@
     "package_id": "com.dot.gallery",
     "category": "ART_AND_DESIGN",
     "developer": "IacobIonut01",
-    "version": "5.2.2",
-    "size": "375.5 MB",
+    "version": "6.0.0",
+    "size": "567.4 MB",
     "min_android": "10",
     "license": "Apache-2.0",
     "source_code": "https://github.com/IacobIonut01/ReFra",
@@ -1640,6 +1775,7 @@
       "android.permission.ACCESS_WIFI_STATE",
       "android.permission.ACCESS_NETWORK_STATE",
       "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+      "android.permission.ACCESS_COARSE_LOCATION",
       "android.permission.ACCESS_FINE_LOCATION",
       "android.permission.READ_EXTERNAL_STORAGE",
       "android.permission.WRITE_EXTERNAL_STORAGE",
@@ -1647,11 +1783,12 @@
       "android.permission.MANAGE_EXTERNAL_STORAGE",
       "android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING",
       "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+      "android.permission.RECORD_AUDIO",
       "android.permission.USE_BIOMETRIC",
       "android.permission.USE_FINGERPRINT",
-      "android.permission.ACCESS_COARSE_LOCATION",
       "android.permission.WAKE_LOCK",
       "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.SCHEDULE_EXACT_ALARM",
       "android.permission.FOREGROUND_SERVICE",
       "com.dot.gallery.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
     ],
@@ -1675,12 +1812,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/IacobIonut01/ReFra/releases/download/5.2.2/ReFra-5.2.2-522010-NoML-universal-release.apk",
-      "checksum_sha256": "6ad7dc5eee7a4a02b4de34b7cafcf73e55f79e17e7d1f9a412b1e1c839d6228c",
-      "updated": "2026-10-04"
+      "url": "https://github.com/IacobIonut01/ReFra/releases/download/6.0.0/ReFra-6.0.0-600090-NoML-universal-release.apk",
+      "checksum_sha256": "2772f16cb4f350941cbded6d61053570a774567cfbc1ab472d7b4d8a796edc5c",
+      "updated": "2026-12-19"
     },
-    "added_at": "2026-10-04T16:54:56.000Z",
-    "updated": "2026-10-04T16:54:56.000Z"
+    "added_at": "2026-12-19T07:39:45.000Z",
+    "updated": "2026-12-19T07:39:45.000Z"
   },
   {
     "slug": "image-toolbox",
@@ -1749,7 +1886,7 @@
     "package_id": "de.schliweb.makeacopy.light",
     "category": "ART_AND_DESIGN",
     "developer": "egdels",
-    "version": "4.11.0-light",
+    "version": "4.11.1-light",
     "size": "38.0 MB",
     "min_android": "10",
     "license": "Apache-2.0",
@@ -1781,12 +1918,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/egdels/makeacopy/releases/download/v4.11.0/MakeACopy-Light-v4.11.0-arm64-v8a-release.apk",
-      "checksum_sha256": "0dd68e286a134e8f264c17811d8ae802659660e256298bdabfaf727b3ccefff3",
-      "updated": "2026-12-13"
+      "url": "https://github.com/egdels/makeacopy/releases/download/v4.11.1/MakeACopy-Light-v4.11.1-arm64-v8a-release.apk",
+      "checksum_sha256": "bac6c094be6ecfe4d9f052f111df3d824917b4068117199b25baa4c1bb1b54f8",
+      "updated": "2026-12-18"
     },
-    "added_at": "2026-12-13T15:20:46.000Z",
-    "updated": "2026-12-13T15:20:46.000Z"
+    "added_at": "2026-12-18T06:44:34.000Z",
+    "updated": "2026-12-18T06:44:34.000Z"
   },
   {
     "slug": "pix-ezviewer",
@@ -1850,7 +1987,7 @@
     "package_id": "site.leos.apps.lespas",
     "category": "ART_AND_DESIGN",
     "developer": "scubajeff",
-    "version": "2.11.8",
+    "version": "2.12.0",
     "size": "47.9 MB",
     "min_android": "8.0",
     "license": "Apache-2.0",
@@ -1899,12 +2036,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/scubajeff/lespas/releases/download/2.11.8/LesPas-v2.11.8-release.apk",
-      "checksum_sha256": "32896b885dcdfbd406fb89cb54b6e26a89788270ee0003b1fd59f2e266520fc2",
-      "updated": "2026-12-01"
+      "url": "https://github.com/scubajeff/lespas/releases/download/2.12.0/LesPas-v2.12.0-release.apk",
+      "checksum_sha256": "8ae2fb23f10ba907a2dd0d6d3165de6caad746c1d68f81be8efd439520d096e0",
+      "updated": "2026-12-18"
     },
-    "added_at": "2026-12-01T13:27:03.000Z",
-    "updated": "2026-12-01T13:27:03.000Z"
+    "added_at": "2026-12-18T03:14:28.000Z",
+    "updated": "2026-12-18T03:14:28.000Z"
   },
   {
     "slug": "screenrecorder",
@@ -2035,6 +2172,171 @@
     "updated": "2026-07-13T19:57:09.000Z"
   },
   {
+    "slug": "baresip",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "com.tutpro.baresip",
+    "category": "TOOLS",
+    "developer": "juha-h",
+    "version": "96.1.3",
+    "size": "28.6 MB",
+    "min_android": "9",
+    "license": "BSD-3-Clause",
+    "source_code": "https://github.com/juha-h/baresip-studio",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.BLUETOOTH",
+      "android.permission.BLUETOOTH_CONNECT",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_PHONE_CALL",
+      "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+      "android.permission.MANAGE_OWN_CALLS",
+      "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+      "android.permission.INTERNET",
+      "android.permission.RECORD_AUDIO",
+      "android.permission.MODIFY_AUDIO_SETTINGS",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.CHANGE_NETWORK_STATE",
+      "android.permission.ACCESS_WIFI_STATE",
+      "android.permission.WAKE_LOCK",
+      "android.permission.DISABLE_KEYGUARD",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.READ_CONTACTS",
+      "android.permission.WRITE_CONTACTS",
+      "android.permission.CALL_PHONE",
+      "android.permission.READ_PHONE_STATE",
+      "android.permission.READ_PHONE_NUMBERS",
+      "android.permission.USE_FULL_SCREEN_INTENT",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.ACCESS_LOCAL_NETWORK",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.VIBRATE",
+      "android.permission.BROADCAST_STICKY",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.SEND_SMS",
+      "android.permission.RECEIVE_SMS",
+      "android.permission.READ_SMS",
+      "android.permission.RECEIVE_MMS",
+      "android.permission.RECEIVE_WAP_PUSH",
+      "android.permission.WRITE_CALL_LOG",
+      "android.permission.READ_CALL_LOG",
+      "com.tutpro.baresip.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "translations": {
+      "ru": {
+        "name": "baresip+",
+        "summary": "baresip library based SIP client for Android"
+      },
+      "en": {
+        "name": "baresip+",
+        "summary": "baresip library based SIP client for Android"
+      },
+      "tr": {
+        "name": "baresip+",
+        "summary": "baresip library based SIP client for Android"
+      },
+      "uz": {
+        "name": "baresip+",
+        "summary": "baresip library based SIP client for Android"
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/juha-h/baresip-studio/releases/download/96.1.3/app-release.apk",
+      "checksum_sha256": "9d42f524b669180a5cfc5c869cc50327fb06769d5b821ada18d544cc69c79975",
+      "updated": "2026-12-20"
+    },
+    "added_at": "2026-12-20T22:42:12.000Z",
+    "updated": "2026-12-20T22:42:12.000Z"
+  },
+  {
+    "slug": "bluesky",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "xyz.blueskyweb.app",
+    "category": "TOOLS",
+    "developer": "bluesky-social",
+    "version": "1.139.1",
+    "size": "265.6 MB",
+    "min_android": "7.0",
+    "license": "MIT",
+    "source_code": "https://github.com/bluesky-social/social-app",
+    "icon_url": "/img/github/bluesky.png",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.CAMERA",
+      "android.permission.INTERNET",
+      "android.permission.READ_CONTACTS",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.READ_MEDIA_AUDIO",
+      "android.permission.READ_MEDIA_IMAGES",
+      "android.permission.READ_MEDIA_VIDEO",
+      "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.VIBRATE",
+      "android.permission.WRITE_CONTACTS",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.READ_PHONE_STATE",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.WAKE_LOCK",
+      "com.google.android.c2dm.permission.RECEIVE",
+      "xyz.blueskyweb.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+      "com.sec.android.provider.badge.permission.READ",
+      "com.sec.android.provider.badge.permission.WRITE",
+      "com.htc.launcher.permission.READ_SETTINGS",
+      "com.htc.launcher.permission.UPDATE_SHORTCUT",
+      "com.sonyericsson.home.permission.BROADCAST_BADGE",
+      "com.sonymobile.home.permission.PROVIDER_INSERT_BADGE",
+      "com.anddoes.launcher.permission.UPDATE_COUNT",
+      "com.majeur.launcher.permission.UPDATE_BADGE",
+      "com.huawei.android.launcher.permission.CHANGE_BADGE",
+      "com.huawei.android.launcher.permission.READ_SETTINGS",
+      "com.huawei.android.launcher.permission.WRITE_SETTINGS",
+      "android.permission.READ_APP_BADGE",
+      "com.oppo.launcher.permission.READ_SETTINGS",
+      "com.oppo.launcher.permission.WRITE_SETTINGS",
+      "me.everything.badger.permission.BADGE_COUNT_READ",
+      "me.everything.badger.permission.BADGE_COUNT_WRITE"
+    ],
+    "translations": {
+      "ru": {
+        "name": "Bluesky",
+        "summary": "The Bluesky Social application for Web, iOS, and Android"
+      },
+      "en": {
+        "name": "Bluesky",
+        "summary": "The Bluesky Social application for Web, iOS, and Android"
+      },
+      "tr": {
+        "name": "Bluesky",
+        "summary": "The Bluesky Social application for Web, iOS, and Android"
+      },
+      "uz": {
+        "name": "Bluesky",
+        "summary": "The Bluesky Social application for Web, iOS, and Android"
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/bluesky-social/social-app/releases/download/1.139.1/Bluesky-1.139.1.apk",
+      "checksum_sha256": "4bf4915454feb1123116792728515c170327f7a91d40bfbe0364392f735355ec",
+      "updated": "2026-12-18"
+    },
+    "added_at": "2026-12-18T22:10:46.000Z",
+    "updated": "2026-12-18T22:10:46.000Z"
+  },
+  {
     "slug": "wikipedia",
     "custom": true,
     "source": "github",
@@ -2042,7 +2344,7 @@
     "package_id": "org.wikipedia.alpha",
     "category": "TOOLS",
     "developer": "wikimedia",
-    "version": "50624-alpha-2026-12-14",
+    "version": "50626-alpha-2026-12-18",
     "size": "104.5 MB",
     "min_android": "7.0",
     "license": "Apache-2.0",
@@ -2089,11 +2391,66 @@
     "download": {
       "type": "direct",
       "url": "https://github.com/wikimedia/apps-android-wikipedia/releases/download/latest/app-alpha-universal-release.apk",
-      "checksum_sha256": "157b9ba59d1904c1b917969390a3a40898cd23c8c5657e84fbbd17fa94feb4df",
-      "updated": "2026-12-14"
+      "checksum_sha256": "83e65af52d01e07ebcd70e10e774564fb8716c1ae087022a457b699afffdf9c7",
+      "updated": "2026-12-18"
     },
-    "added_at": "2026-12-14T16:05:04.000Z",
-    "updated": "2026-12-14T16:05:04.000Z"
+    "added_at": "2026-12-18T19:11:21.000Z",
+    "updated": "2026-12-18T19:11:21.000Z"
+  },
+  {
+    "slug": "floccus-bookmark-sync",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "org.handmadeideas.floccus",
+    "category": "TOOLS",
+    "developer": "floccusaddon",
+    "version": "5.15.0",
+    "size": "12.2 MB",
+    "min_android": "7.0",
+    "license": "MPL-2.0",
+    "source_code": "https://github.com/floccusaddon/floccus",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.WAKE_LOCK",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.SCHEDULE_EXACT_ALARM",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.USE_BIOMETRIC",
+      "android.permission.USE_FINGERPRINT",
+      "org.handmadeideas.floccus.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "translations": {
+      "ru": {
+        "name": "floccus bookmark sync",
+        "summary": ":cloud: Sync your bookmarks privately across browsers and devices"
+      },
+      "en": {
+        "name": "floccus bookmark sync",
+        "summary": ":cloud: Sync your bookmarks privately across browsers and devices"
+      },
+      "tr": {
+        "name": "floccus bookmark sync",
+        "summary": ":cloud: Sync your bookmarks privately across browsers and devices"
+      },
+      "uz": {
+        "name": "floccus bookmark sync",
+        "summary": ":cloud: Sync your bookmarks privately across browsers and devices"
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/floccusaddon/floccus/releases/download/v5.15.0/floccus-build-v5.15.0.apk",
+      "checksum_sha256": "af103ad5abd29ccf458ea6a93632e5072e343d28f41a8abc08d69b79e80ca7a0",
+      "updated": "2026-12-18"
+    },
+    "added_at": "2026-12-18T15:32:59.000Z",
+    "updated": "2026-12-18T15:32:59.000Z"
   },
   {
     "slug": "bitchat",
@@ -2172,6 +2529,55 @@
     "updated": "2026-10-28T00:15:57.000Z"
   },
   {
+    "slug": "lemmy-redirect",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "dev.zwander.mastodonredirect",
+    "category": "COMMUNICATION",
+    "developer": "zacharee",
+    "version": "1.16.7",
+    "size": "19.2 MB",
+    "min_android": "7.0",
+    "license": "MIT",
+    "source_code": "https://github.com/zacharee/MastodonRedirect",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.QUERY_ALL_PACKAGES",
+      "dev.zwander.mastodonredirect.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "moe.shizuku.manager.permission.API_V23"
+    ],
+    "translations": {
+      "ru": {
+        "name": "Lemmy Redirect",
+        "summary": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically."
+      },
+      "en": {
+        "name": "Lemmy Redirect",
+        "summary": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically."
+      },
+      "tr": {
+        "name": "Lemmy Redirect",
+        "summary": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically."
+      },
+      "uz": {
+        "name": "Lemmy Redirect",
+        "summary": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically."
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/zacharee/MastodonRedirect/releases/download/1.16.7/MastodonRedirect_1.16.7-release-signed.apk",
+      "checksum_sha256": "525a6b70e5a70e0774c38da04bd7e762a6639a785fe8eeae2b8d947721e262ab",
+      "updated": "2026-12-21"
+    },
+    "added_at": "2026-12-21T10:11:38.000Z",
+    "updated": "2026-12-21T10:11:38.000Z"
+  },
+  {
     "slug": "primal",
     "custom": true,
     "source": "github",
@@ -2229,55 +2635,6 @@
     "updated": "2026-11-23T16:32:20.000Z"
   },
   {
-    "slug": "lemmy-redirect",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "dev.zwander.mastodonredirect",
-    "category": "COMMUNICATION",
-    "developer": "zacharee",
-    "version": "1.16.6",
-    "size": "19.2 MB",
-    "min_android": "7.0",
-    "license": "MIT",
-    "source_code": "https://github.com/zacharee/MastodonRedirect",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.INTERNET",
-      "android.permission.QUERY_ALL_PACKAGES",
-      "dev.zwander.mastodonredirect.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-      "android.permission.ACCESS_NETWORK_STATE",
-      "moe.shizuku.manager.permission.API_V23"
-    ],
-    "translations": {
-      "ru": {
-        "name": "Lemmy Redirect",
-        "summary": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically."
-      },
-      "en": {
-        "name": "Lemmy Redirect",
-        "summary": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically."
-      },
-      "tr": {
-        "name": "Lemmy Redirect",
-        "summary": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically."
-      },
-      "uz": {
-        "name": "Lemmy Redirect",
-        "summary": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically."
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/zacharee/MastodonRedirect/releases/download/1.16.6/MastodonRedirect_1.16.6-release-signed.apk",
-      "checksum_sha256": "0eb7d334b7a16cc942a2c670d47385fcf3abb21c9e36847298e9d701a5bcd707",
-      "updated": "2026-12-14"
-    },
-    "added_at": "2026-12-14T18:37:23.000Z",
-    "updated": "2026-12-14T18:37:23.000Z"
-  },
-  {
     "slug": "s2msp",
     "custom": true,
     "source": "github",
@@ -2324,6 +2681,54 @@
     },
     "added_at": "2026-08-16T08:16:14.000Z",
     "updated": "2026-08-16T08:16:14.000Z"
+  },
+  {
+    "slug": "grouping-messages",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "in.rahulja.groupingmessages",
+    "category": "COMMUNICATION",
+    "developer": "xRahul",
+    "version": "1.8.4",
+    "size": "1.5 MB",
+    "min_android": "7.0",
+    "license": "Apache-2.0",
+    "source_code": "https://github.com/xRahul/GroupingMessages",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.READ_SMS",
+      "android.permission.READ_CONTACTS",
+      "android.permission.INTERNET",
+      "in.rahulja.groupingmessages.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "translations": {
+      "ru": {
+        "name": "Grouping Messages",
+        "summary": "Auto categorization of your SMS into your own custom categories"
+      },
+      "en": {
+        "name": "Grouping Messages",
+        "summary": "Auto categorization of your SMS into your own custom categories"
+      },
+      "tr": {
+        "name": "Grouping Messages",
+        "summary": "Auto categorization of your SMS into your own custom categories"
+      },
+      "uz": {
+        "name": "Grouping Messages",
+        "summary": "Auto categorization of your SMS into your own custom categories"
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/xRahul/GroupingMessages/releases/download/v1.8.4/in.rahulja.groupingmessages-1.8.4.apk",
+      "checksum_sha256": "67ae1257d927f44e97b058d88d09d459e000eda6c1c344a09bba0f9f7dfa1359",
+      "updated": "2026-12-17"
+    },
+    "added_at": "2026-12-17T02:37:12.000Z",
+    "updated": "2026-12-17T02:37:12.000Z"
   },
   {
     "slug": "cheese-btc-widget",
@@ -2425,7 +2830,7 @@
     "package_id": "com.serranoie.app.minus",
     "category": "FINANCE",
     "developer": "isaacsa51",
-    "version": "2.2.1",
+    "version": "2.3.0",
     "size": "48.5 MB",
     "min_android": "11",
     "license": "Apache-2.0",
@@ -2460,12 +2865,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/isaacsa51/Minus/releases/download/v2.2.1/Minus-Watch-v2.2.1.apk",
-      "checksum_sha256": "59095fcde98567a09d171f86d503d11ad2a019756105da89579f6b2264d5e4b1",
-      "updated": "2026-12-09"
+      "url": "https://github.com/isaacsa51/Minus/releases/download/v2.3.0/Minus-WatchApp-v2.3.0.apk",
+      "checksum_sha256": "b81141b8e611db5e3447eb2532ba1b84dc679a388780cd2cde7022abba5d07cd",
+      "updated": "2026-12-21"
     },
-    "added_at": "2026-12-09T06:12:58.000Z",
-    "updated": "2026-12-09T06:12:58.000Z"
+    "added_at": "2026-12-21T00:38:07.000Z",
+    "updated": "2026-12-21T00:38:07.000Z"
   },
   {
     "slug": "duenot",
@@ -2824,8 +3229,8 @@
     "package_id": "io.horizontalsystems.bankwallet",
     "category": "FINANCE",
     "developer": "horizontalsystems",
-    "version": "0.53.2",
-    "size": "96.6 MB",
+    "version": "0.53.4",
+    "size": "102.3 MB",
     "min_android": "9",
     "license": "MIT",
     "source_code": "https://github.com/horizontalsystems/unstoppable-wallet-android",
@@ -2866,12 +3271,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/horizontalsystems/unstoppable-wallet-android/releases/download/0.53.2/unstoppable_wallet_google_play_0.53.2.apk",
-      "checksum_sha256": "435689752fcb0a9797a602e69a088d6e1944ac1316a584261bd600d877e8b1e0",
-      "updated": "2026-12-03"
+      "url": "https://github.com/horizontalsystems/unstoppable-wallet-android/releases/download/0.53.4/unstoppable_wallet_google_play_0.53.4.apk",
+      "checksum_sha256": "a0ec9a00292b74fb604cf6d4018b7e7fc085d5852afff066b215ff89c87ea0d7",
+      "updated": "2026-12-17"
     },
-    "added_at": "2026-12-03T10:49:15.000Z",
-    "updated": "2026-12-03T10:49:15.000Z"
+    "added_at": "2026-12-17T11:25:48.000Z",
+    "updated": "2026-12-17T11:25:48.000Z"
   },
   {
     "slug": "simple-crypto-widget",
@@ -2985,8 +3390,8 @@
     "package_id": "co.electriccoin.zcash",
     "category": "FINANCE",
     "developer": "Electric-Coin-Company",
-    "version": "3.22.0",
-    "size": "129.5 MB",
+    "version": "3.23.0",
+    "size": "141.3 MB",
     "min_android": "8.1",
     "license": "MIT",
     "source_code": "https://github.com/zodl-inc/zodl-android",
@@ -3030,12 +3435,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/zodl-inc/zodl-android/releases/download/3.22.0-4021/app-zcashmainnet-google-play-store-release-universal.apk",
-      "checksum_sha256": "5645423256d4e8cef5cefd7cbc3c92f0bcc8e7283cdd07ae67f6171dd7a33eeb",
-      "updated": "2026-12-01"
+      "url": "https://github.com/zodl-inc/zodl-android/releases/download/3.23.0-4446/app-zcashmainnet-google-play-store-release-universal.apk",
+      "checksum_sha256": "4aefba3a496970432e413d2318a99f11c82e3ece9c08cdc6f0b61cec038ac657",
+      "updated": "2026-12-18"
     },
-    "added_at": "2026-12-01T12:11:32.000Z",
-    "updated": "2026-12-01T12:11:32.000Z"
+    "added_at": "2026-12-18T21:56:01.000Z",
+    "updated": "2026-12-18T21:56:01.000Z"
   },
   {
     "slug": "cardabase",
@@ -3161,8 +3566,8 @@
     "package_id": "com.expressive.files",
     "category": "PRODUCTIVITY",
     "developer": "abhinaykuma",
-    "version": "2.9",
-    "size": "33.6 MB",
+    "version": "3.1",
+    "size": "36.4 MB",
     "min_android": "8.0",
     "license": "MIT",
     "source_code": "https://github.com/abhinaykuma/aerofiles",
@@ -3171,6 +3576,7 @@
     "permissions": [
       "android.permission.READ_EXTERNAL_STORAGE",
       "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
       "android.permission.READ_MEDIA_IMAGES",
       "android.permission.READ_MEDIA_VIDEO",
       "android.permission.READ_MEDIA_AUDIO",
@@ -3179,6 +3585,7 @@
       "android.permission.QUERY_ALL_PACKAGES",
       "android.permission.INTERNET",
       "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.ACCESS_LOCAL_NETWORK",
       "android.permission.ACCESS_WIFI_STATE",
       "android.permission.FOREGROUND_SERVICE",
       "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
@@ -3210,12 +3617,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/abhinaykuma/aerofiles/releases/download/v2.9/aerofiles.v2.9.apk",
-      "checksum_sha256": "94e74145a4a36518ec8ded2366f3d5def60f4261b84aba03395ab58d9d312c0e",
-      "updated": "2026-12-14"
+      "url": "https://github.com/abhinaykuma/aerofiles/releases/download/v3.1/aerofiles.v3.1.apk",
+      "checksum_sha256": "9e96549759fd25f6f4c1bd20784b8abab982304ee61b2c9128b2da6ee5fd6864",
+      "updated": "2026-12-21"
     },
-    "added_at": "2026-12-14T10:06:51.000Z",
-    "updated": "2026-12-14T10:06:51.000Z"
+    "added_at": "2026-12-21T06:52:44.000Z",
+    "updated": "2026-12-21T06:52:44.000Z"
   },
   {
     "slug": "dartpdf-markup-form-filler",
@@ -3799,6 +4206,57 @@
     "updated": "2026-12-05T11:10:56.000Z"
   },
   {
+    "slug": "opentopomap-viewer",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "org.nitri.opentopo",
+    "category": "MAPS_AND_NAVIGATION",
+    "developer": "Pygmalion69",
+    "version": "1.44",
+    "size": "3.7 MB",
+    "min_android": "7.0",
+    "license": "Apache-2.0",
+    "source_code": "https://github.com/Pygmalion69/OpenTopoMapViewer",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.ACCESS_WIFI_STATE",
+      "android.permission.INTERNET",
+      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.ACCESS_FINE_LOCATION",
+      "org.nitri.opentopo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "android.permission.REORDER_TASKS"
+    ],
+    "translations": {
+      "ru": {
+        "name": "OpenTopoMap Viewer",
+        "summary": "OpenTopoMap viewer for Android"
+      },
+      "en": {
+        "name": "OpenTopoMap Viewer",
+        "summary": "OpenTopoMap viewer for Android"
+      },
+      "tr": {
+        "name": "OpenTopoMap Viewer",
+        "summary": "OpenTopoMap viewer for Android"
+      },
+      "uz": {
+        "name": "OpenTopoMap Viewer",
+        "summary": "OpenTopoMap viewer for Android"
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/Pygmalion69/OpenTopoMapViewer/releases/download/1.44/app-foss-release.apk",
+      "checksum_sha256": "e9b4bb1e1f227eec44a827f5631f4d54c7277d49bbf3a3f58f2b74e32ce335c6",
+      "updated": "2026-12-18"
+    },
+    "added_at": "2026-12-18T09:48:21.000Z",
+    "updated": "2026-12-18T09:48:21.000Z"
+  },
+  {
     "slug": "evmap-ev-chargers",
     "custom": true,
     "source": "github",
@@ -3862,57 +4320,6 @@
     },
     "added_at": "2026-11-17T18:31:06.000Z",
     "updated": "2026-11-17T18:31:06.000Z"
-  },
-  {
-    "slug": "opentopomap-viewer",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "org.nitri.opentopo",
-    "category": "MAPS_AND_NAVIGATION",
-    "developer": "Pygmalion69",
-    "version": "1.43.1",
-    "size": "3.6 MB",
-    "min_android": "7.0",
-    "license": "Apache-2.0",
-    "source_code": "https://github.com/Pygmalion69/OpenTopoMapViewer",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.ACCESS_WIFI_STATE",
-      "android.permission.INTERNET",
-      "android.permission.ACCESS_COARSE_LOCATION",
-      "android.permission.ACCESS_FINE_LOCATION",
-      "org.nitri.opentopo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-      "android.permission.REORDER_TASKS"
-    ],
-    "translations": {
-      "ru": {
-        "name": "OpenTopoMap Viewer",
-        "summary": "OpenTopoMap viewer for Android"
-      },
-      "en": {
-        "name": "OpenTopoMap Viewer",
-        "summary": "OpenTopoMap viewer for Android"
-      },
-      "tr": {
-        "name": "OpenTopoMap Viewer",
-        "summary": "OpenTopoMap viewer for Android"
-      },
-      "uz": {
-        "name": "OpenTopoMap Viewer",
-        "summary": "OpenTopoMap viewer for Android"
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/Pygmalion69/OpenTopoMapViewer/releases/download/1.43.1/app-foss-release.apk",
-      "checksum_sha256": "d9daf7b17270669019469e07ff43a0d5735582ec20a7629dee84a182458544ce",
-      "updated": "2026-11-29"
-    },
-    "added_at": "2026-11-29T10:36:25.000Z",
-    "updated": "2026-11-29T10:36:25.000Z"
   },
   {
     "slug": "gpstest-2",
@@ -4168,88 +4575,6 @@
     "updated": "2026-11-18T07:58:36.000Z"
   },
   {
-    "slug": "baresip",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "com.tutpro.baresip",
-    "category": "COMMUNICATION",
-    "developer": "juha-h",
-    "version": "96.0.2",
-    "size": "28.5 MB",
-    "min_android": "9",
-    "license": "BSD-3-Clause",
-    "source_code": "https://github.com/juha-h/baresip-studio",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.BLUETOOTH",
-      "android.permission.BLUETOOTH_CONNECT",
-      "android.permission.FOREGROUND_SERVICE",
-      "android.permission.FOREGROUND_SERVICE_PHONE_CALL",
-      "android.permission.FOREGROUND_SERVICE_MICROPHONE",
-      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
-      "android.permission.MANAGE_OWN_CALLS",
-      "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
-      "android.permission.INTERNET",
-      "android.permission.RECORD_AUDIO",
-      "android.permission.MODIFY_AUDIO_SETTINGS",
-      "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.CHANGE_NETWORK_STATE",
-      "android.permission.ACCESS_WIFI_STATE",
-      "android.permission.WAKE_LOCK",
-      "android.permission.DISABLE_KEYGUARD",
-      "android.permission.READ_EXTERNAL_STORAGE",
-      "android.permission.WRITE_EXTERNAL_STORAGE",
-      "android.permission.READ_CONTACTS",
-      "android.permission.WRITE_CONTACTS",
-      "android.permission.CALL_PHONE",
-      "android.permission.READ_PHONE_STATE",
-      "android.permission.READ_PHONE_NUMBERS",
-      "android.permission.USE_FULL_SCREEN_INTENT",
-      "android.permission.POST_NOTIFICATIONS",
-      "android.permission.ACCESS_LOCAL_NETWORK",
-      "android.permission.RECEIVE_BOOT_COMPLETED",
-      "android.permission.VIBRATE",
-      "android.permission.BROADCAST_STICKY",
-      "android.permission.SYSTEM_ALERT_WINDOW",
-      "android.permission.SEND_SMS",
-      "android.permission.RECEIVE_SMS",
-      "android.permission.READ_SMS",
-      "android.permission.RECEIVE_MMS",
-      "android.permission.RECEIVE_WAP_PUSH",
-      "android.permission.WRITE_CALL_LOG",
-      "android.permission.READ_CALL_LOG",
-      "com.tutpro.baresip.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-    ],
-    "translations": {
-      "ru": {
-        "name": "baresip",
-        "summary": "baresip library based SIP client for Android"
-      },
-      "en": {
-        "name": "baresip",
-        "summary": "baresip library based SIP client for Android"
-      },
-      "tr": {
-        "name": "baresip",
-        "summary": "baresip library based SIP client for Android"
-      },
-      "uz": {
-        "name": "baresip",
-        "summary": "baresip library based SIP client for Android"
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/juha-h/baresip-studio/releases/download/96.0.2/app-release.apk",
-      "checksum_sha256": "013ce7f4839099755e7209418ac47a18821b9bef2a6d9404ec5fe49d31c93ff9",
-      "updated": "2026-12-12"
-    },
-    "added_at": "2026-12-12T05:33:44.000Z",
-    "updated": "2026-12-12T05:33:44.000Z"
-  },
-  {
     "slug": "komikku",
     "custom": true,
     "source": "github",
@@ -4317,6 +4642,52 @@
     "updated": "2026-12-05T16:21:05.000Z"
   },
   {
+    "slug": "libreoffice-openoffice-document-reader-odf",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "at.tomtasche.reader.foss",
+    "category": "BOOKS_AND_REFERENCE",
+    "developer": "opendocument-app",
+    "version": "4.30.0",
+    "size": "53.8 MB",
+    "min_android": "8.0",
+    "license": "MPL-2.0",
+    "source_code": "https://github.com/opendocument-app/OpenDocument.droid",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.INTERNET",
+      "at.tomtasche.reader.foss.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "translations": {
+      "ru": {
+        "name": "LibreOffice & OpenOffice document reader  ODF",
+        "summary": "OpenDocument Reader for Android: open and edit OpenDocument, Microsoft Office, PDF and iWork files. On Google Play and F-Droid."
+      },
+      "en": {
+        "name": "LibreOffice & OpenOffice document reader  ODF",
+        "summary": "OpenDocument Reader for Android: open and edit OpenDocument, Microsoft Office, PDF and iWork files. On Google Play and F-Droid."
+      },
+      "tr": {
+        "name": "LibreOffice & OpenOffice document reader  ODF",
+        "summary": "OpenDocument Reader for Android: open and edit OpenDocument, Microsoft Office, PDF and iWork files. On Google Play and F-Droid."
+      },
+      "uz": {
+        "name": "LibreOffice & OpenOffice document reader  ODF",
+        "summary": "OpenDocument Reader for Android: open and edit OpenDocument, Microsoft Office, PDF and iWork files. On Google Play and F-Droid."
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/opendocument-app/OpenDocument.droid/releases/download/v4.30.0/app-foss-release.apk",
+      "checksum_sha256": "37e831b76d1c52f7b8dc6e95f12c06dc4a55c03e902119cc729f0875e4b751b5",
+      "updated": "2026-12-19"
+    },
+    "added_at": "2026-12-19T22:44:58.000Z",
+    "updated": "2026-12-19T22:44:58.000Z"
+  },
+  {
     "slug": "linux-command-library",
     "custom": true,
     "source": "github",
@@ -4362,157 +4733,6 @@
     "updated": "2026-11-09T18:05:43.000Z"
   },
   {
-    "slug": "libreoffice-openoffice-document-reader-odf",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "at.tomtasche.reader.foss",
-    "category": "BOOKS_AND_REFERENCE",
-    "developer": "opendocument-app",
-    "version": "4.28.0",
-    "size": "50.0 MB",
-    "min_android": "8.0",
-    "license": "MPL-2.0",
-    "source_code": "https://github.com/opendocument-app/OpenDocument.droid",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.INTERNET",
-      "at.tomtasche.reader.foss.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-    ],
-    "translations": {
-      "ru": {
-        "name": "LibreOffice & OpenOffice document reader  ODF",
-        "summary": "OpenDocument Reader for Android: open and edit OpenDocument, Microsoft Office, PDF and iWork files. On Google Play and F-Droid."
-      },
-      "en": {
-        "name": "LibreOffice & OpenOffice document reader  ODF",
-        "summary": "OpenDocument Reader for Android: open and edit OpenDocument, Microsoft Office, PDF and iWork files. On Google Play and F-Droid."
-      },
-      "tr": {
-        "name": "LibreOffice & OpenOffice document reader  ODF",
-        "summary": "OpenDocument Reader for Android: open and edit OpenDocument, Microsoft Office, PDF and iWork files. On Google Play and F-Droid."
-      },
-      "uz": {
-        "name": "LibreOffice & OpenOffice document reader  ODF",
-        "summary": "OpenDocument Reader for Android: open and edit OpenDocument, Microsoft Office, PDF and iWork files. On Google Play and F-Droid."
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/opendocument-app/OpenDocument.droid/releases/download/v4.28.0/app-foss-release.apk",
-      "checksum_sha256": "7041d8cca207cf49651334d75e3bb16da0d331e0106b2d9b1282fd7623f1d4d9",
-      "updated": "2026-12-12"
-    },
-    "added_at": "2026-12-12T14:12:18.000Z",
-    "updated": "2026-12-12T14:12:18.000Z"
-  },
-  {
-    "slug": "floccus-bookmark-sync",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "org.handmadeideas.floccus",
-    "category": "BOOKS_AND_REFERENCE",
-    "developer": "floccusaddon",
-    "version": "5.14.0",
-    "size": "12.2 MB",
-    "min_android": "7.0",
-    "license": "MPL-2.0",
-    "source_code": "https://github.com/floccusaddon/floccus",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.INTERNET",
-      "android.permission.READ_EXTERNAL_STORAGE",
-      "android.permission.WRITE_EXTERNAL_STORAGE",
-      "android.permission.RECEIVE_BOOT_COMPLETED",
-      "android.permission.WAKE_LOCK",
-      "android.permission.POST_NOTIFICATIONS",
-      "android.permission.SCHEDULE_EXACT_ALARM",
-      "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.USE_BIOMETRIC",
-      "android.permission.USE_FINGERPRINT",
-      "org.handmadeideas.floccus.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-    ],
-    "translations": {
-      "ru": {
-        "name": "floccus bookmark sync",
-        "summary": ":cloud: Sync your bookmarks privately across browsers and devices"
-      },
-      "en": {
-        "name": "floccus bookmark sync",
-        "summary": ":cloud: Sync your bookmarks privately across browsers and devices"
-      },
-      "tr": {
-        "name": "floccus bookmark sync",
-        "summary": ":cloud: Sync your bookmarks privately across browsers and devices"
-      },
-      "uz": {
-        "name": "floccus bookmark sync",
-        "summary": ":cloud: Sync your bookmarks privately across browsers and devices"
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/floccusaddon/floccus/releases/download/v5.14.0/floccus-build-v5.14.0.apk",
-      "checksum_sha256": "49b5132aad62e1953b99f837a6a494a7ccc1f16506d38099943a263c2064f43c",
-      "updated": "2026-11-21"
-    },
-    "added_at": "2026-11-21T08:31:07.000Z",
-    "updated": "2026-11-21T08:31:07.000Z"
-  },
-  {
-    "slug": "pdf-toolkit",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "com.yourname.pdftoolkit",
-    "category": "BOOKS_AND_REFERENCE",
-    "developer": "Karna14314",
-    "version": "1.3.229",
-    "size": "54.4 MB",
-    "min_android": "8.0",
-    "license": "Apache-2.0",
-    "source_code": "https://github.com/Karna14314/Pdf_Tools",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.READ_EXTERNAL_STORAGE",
-      "android.permission.WRITE_EXTERNAL_STORAGE",
-      "android.permission.CAMERA",
-      "com.yourname.pdftoolkit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-      "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.INTERNET"
-    ],
-    "translations": {
-      "ru": {
-        "name": "PDF Toolkit",
-        "summary": "Privacy-first, offline PDF editor for Android. Merge, split, compress, convert and annotate PDFs — 100% on-device, no internet required."
-      },
-      "en": {
-        "name": "PDF Toolkit",
-        "summary": "Privacy-first, offline PDF editor for Android. Merge, split, compress, convert and annotate PDFs — 100% on-device, no internet required."
-      },
-      "tr": {
-        "name": "PDF Toolkit",
-        "summary": "Privacy-first, offline PDF editor for Android. Merge, split, compress, convert and annotate PDFs — 100% on-device, no internet required."
-      },
-      "uz": {
-        "name": "PDF Toolkit",
-        "summary": "Privacy-first, offline PDF editor for Android. Merge, split, compress, convert and annotate PDFs — 100% on-device, no internet required."
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/Karna14314/Pdf_Tools/releases/download/v1.3.229/pdftoolkit-playstore-v1.3.229.apk",
-      "checksum_sha256": "eb17c96eee82e5a9f376505b47cc64b0cc2cd34b76d663ba74f40932fb3f05c7",
-      "updated": "2026-12-11"
-    },
-    "added_at": "2026-12-11T05:07:12.000Z",
-    "updated": "2026-12-11T05:07:12.000Z"
-  },
-  {
     "slug": "liseur",
     "custom": true,
     "source": "github",
@@ -4520,8 +4740,8 @@
     "package_id": "com.chmouel.liseur",
     "category": "BOOKS_AND_REFERENCE",
     "developer": "chmouel",
-    "version": "0.38.0",
-    "size": "15.3 MB",
+    "version": "0.39.0",
+    "size": "15.2 MB",
     "min_android": "8.0",
     "license": "MIT",
     "source_code": "https://github.com/chmouel/liseur",
@@ -4542,29 +4762,29 @@
     "translations": {
       "ru": {
         "name": "Liseur",
-        "summary": "Open-source EPUB reader and remote library client for Android, with a Kindle-inspired reading experience"
+        "summary": "Open-source EPUB reader and remote library client for Android, with audiobooks and a Kindle-inspired reading experience"
       },
       "en": {
         "name": "Liseur",
-        "summary": "Open-source EPUB reader and remote library client for Android, with a Kindle-inspired reading experience"
+        "summary": "Open-source EPUB reader and remote library client for Android, with audiobooks and a Kindle-inspired reading experience"
       },
       "tr": {
         "name": "Liseur",
-        "summary": "Open-source EPUB reader and remote library client for Android, with a Kindle-inspired reading experience"
+        "summary": "Open-source EPUB reader and remote library client for Android, with audiobooks and a Kindle-inspired reading experience"
       },
       "uz": {
         "name": "Liseur",
-        "summary": "Open-source EPUB reader and remote library client for Android, with a Kindle-inspired reading experience"
+        "summary": "Open-source EPUB reader and remote library client for Android, with audiobooks and a Kindle-inspired reading experience"
       }
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/chmouel/liseur/releases/download/v0.38.0/liseur-v0.38.0.apk",
-      "checksum_sha256": "aa080eeddf20c35c75145136d72e2698d73c6514239a2cd201808fe39c827944",
-      "updated": "2026-12-12"
+      "url": "https://github.com/chmouel/liseur/releases/download/v0.39.0/liseur-v0.39.0.apk",
+      "checksum_sha256": "1ce8e4194a093a81f410002b52b8f84404a6e645c8e048d7ec5b8fa6f71c5025",
+      "updated": "2026-12-16"
     },
-    "added_at": "2026-12-12T00:56:20.000Z",
-    "updated": "2026-12-12T00:56:20.000Z"
+    "added_at": "2026-12-16T23:18:52.000Z",
+    "updated": "2026-12-16T23:18:52.000Z"
   },
   {
     "slug": "bible-lock-screen",
@@ -4574,8 +4794,8 @@
     "package_id": "com.daklok.biblelockscreen",
     "category": "LIFESTYLE",
     "developer": "DaKlok",
-    "version": "2.4",
-    "size": "13.0 MB",
+    "version": "2.5",
+    "size": "13.7 MB",
     "min_android": "7.0",
     "license": "Apache-2.0",
     "source_code": "https://github.com/DaKlok/BibleLockScreen",
@@ -4611,12 +4831,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/DaKlok/BibleLockScreen/releases/download/2.4/app-release.apk",
-      "checksum_sha256": "c1a61109bfc9a65c43d6c1e26ee2e37dec65603cf40308c5dacded91f39fbdbd",
-      "updated": "2026-11-23"
+      "url": "https://github.com/DaKlok/BibleLockScreen/releases/download/2.5/app-release.apk",
+      "checksum_sha256": "e861662f560ce92bc1934c70da2bbc18cbfbe95754084eabf4ce851e40258919",
+      "updated": "2026-12-20"
     },
-    "added_at": "2026-11-23T16:23:35.000Z",
-    "updated": "2026-11-23T16:23:35.000Z"
+    "added_at": "2026-12-20T23:52:00.000Z",
+    "updated": "2026-12-20T23:52:00.000Z"
   },
   {
     "slug": "openbible",
@@ -4869,8 +5089,8 @@
     "package_id": "io.github.antonkulaga.glucowatch.phone",
     "category": "HEALTH_AND_FITNESS",
     "developer": "GlucoseDAO",
-    "version": "0.1.38",
-    "size": "129.6 MB",
+    "version": "0.1.42",
+    "size": "129.7 MB",
     "min_android": "10",
     "license": "Apache-2.0",
     "source_code": "https://github.com/GlucoseDAO/glucowatch",
@@ -4891,6 +5111,8 @@
       "android.permission.VIBRATE",
       "android.permission.health.READ_HEART_RATE",
       "android.permission.health.READ_STEPS",
+      "android.permission.health.READ_HEART_RATE_VARIABILITY",
+      "android.permission.health.READ_RESTING_HEART_RATE",
       "android.permission.health.READ_HEALTH_DATA_IN_BACKGROUND",
       "android.permission.REQUEST_INSTALL_PACKAGES",
       "android.permission.CHANGE_WIFI_MULTICAST_STATE",
@@ -4916,12 +5138,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/GlucoseDAO/glucowatch/releases/download/v0.1.38/glucowatch-phone-full-0.1.38.apk",
-      "checksum_sha256": "d5318bd732ffaed6c4c4c9d4886989c3191632db412511b6e180276e96e3e699",
-      "updated": "2026-12-14"
+      "url": "https://github.com/GlucoseDAO/glucowatch/releases/download/v0.1.42/glucowatch-phone-full-0.1.42.apk",
+      "checksum_sha256": "51b046b42dab53277eba4e69027675f40fd7cd0d043ebd596b9465087e8428f9",
+      "updated": "2026-12-16"
     },
-    "added_at": "2026-12-14T22:02:43.000Z",
-    "updated": "2026-12-14T22:02:43.000Z"
+    "added_at": "2026-12-16T14:27:27.000Z",
+    "updated": "2026-12-16T14:27:27.000Z"
   },
   {
     "slug": "opentracks",
@@ -4988,8 +5210,8 @@
     "package_id": "com.futsch1.medtimer",
     "category": "HEALTH_AND_FITNESS",
     "developer": "Futsch1",
-    "version": "1.26.9",
-    "size": "13.6 MB",
+    "version": "1.26.11",
+    "size": "13.5 MB",
     "min_android": "9",
     "license": "MIT",
     "source_code": "https://github.com/Futsch1/medTimer",
@@ -5031,12 +5253,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/Futsch1/medTimer/releases/download/v1.26.9/MedTimer-full-release-signed.apk",
-      "checksum_sha256": "b513eb5a5428264c1233268a404340fca50f8d150cf461ca3ed885e436b625c2",
-      "updated": "2026-12-14"
+      "url": "https://github.com/Futsch1/medTimer/releases/download/v1.26.11/MedTimer-full-release-signed.apk",
+      "checksum_sha256": "56f43cc5578af6af1d4870c6965271a61a06cf84f8800846060f24d14eb6adbf",
+      "updated": "2026-12-19"
     },
-    "added_at": "2026-12-14T20:48:31.000Z",
-    "updated": "2026-12-14T20:48:31.000Z"
+    "added_at": "2026-12-19T10:07:42.000Z",
+    "updated": "2026-12-19T10:07:42.000Z"
   },
   {
     "slug": "table-habit",
@@ -5252,6 +5474,72 @@
     "updated": "2026-12-14T04:29:26.000Z"
   },
   {
+    "slug": "glucodatahandler-2",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "de.michelinside.glucodatahandler.second",
+    "category": "HEALTH_AND_FITNESS",
+    "developer": "pachi81",
+    "version": "2.5.1_SECOND",
+    "size": "10.6 MB",
+    "min_android": "8.0",
+    "license": "MIT",
+    "source_code": "https://github.com/pachi81/GlucoDataHandler",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+      "android.permission.SET_WALLPAPER",
+      "android.permission.WAKE_LOCK",
+      "android.permission.VIBRATE",
+      "android.permission.SCHEDULE_EXACT_ALARM",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.ACTION_MANAGE_OVERLAY_PERMISSION",
+      "android.permission.INTERNET",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+      "android.permission.USE_FULL_SCREEN_INTENT",
+      "android.permission.DISABLE_KEYGUARD",
+      "android.permission.ACCESS_NOTIFICATION_POLICY",
+      "android.permission.MODIFY_AUDIO_SETTINGS",
+      "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+      "com.eveningoutpost.dexdrip.permissions.RECEIVE_BG_ESTIMATE",
+      "com.dexcom.cgm.EXTERNAL_PERMISSION",
+      "android.permission.health.WRITE_BLOOD_GLUCOSE",
+      "de.michelinside.glucodatahandler.second.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "translations": {
+      "ru": {
+        "name": "GlucoDataHandler",
+        "summary": "GDH receives data from various sources and visualizes it clearly on your Android smartphone, smartwatch (Wear OS, Miband, and Amazfit) and in your car (Android Auto)."
+      },
+      "en": {
+        "name": "GlucoDataHandler",
+        "summary": "GDH receives data from various sources and visualizes it clearly on your Android smartphone, smartwatch (Wear OS, Miband, and Amazfit) and in your car (Android Auto)."
+      },
+      "tr": {
+        "name": "GlucoDataHandler",
+        "summary": "GDH receives data from various sources and visualizes it clearly on your Android smartphone, smartwatch (Wear OS, Miband, and Amazfit) and in your car (Android Auto)."
+      },
+      "uz": {
+        "name": "GlucoDataHandler",
+        "summary": "GDH receives data from various sources and visualizes it clearly on your Android smartphone, smartwatch (Wear OS, Miband, and Amazfit) and in your car (Android Auto)."
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/pachi81/GlucoDataHandler/releases/download/2.5.1/GlucoDataHandler_2.5.1_SECOND.apk",
+      "checksum_sha256": "a0b91a9f5358d4c4bddf1a8eabae5201b1c6530415a83646051d1ebcd2932a78",
+      "updated": "2026-12-16"
+    },
+    "added_at": "2026-12-16T06:44:53.000Z",
+    "updated": "2026-12-16T06:44:53.000Z"
+  },
+  {
     "slug": "glyph-charge",
     "custom": true,
     "source": "github",
@@ -5310,8 +5598,8 @@
     "package_id": "com.callcraftstudio.anything",
     "category": "TOOLS",
     "developer": "shamrat05",
-    "version": "1.0.7",
-    "size": "16.7 MB",
+    "version": "1.0.9",
+    "size": "18.2 MB",
     "min_android": "8.0",
     "license": "MIT",
     "source_code": "https://github.com/shamrat05/anything",
@@ -5353,12 +5641,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/shamrat05/anything/releases/download/v1.0.7-build.12/anything-with-sms.apk",
-      "checksum_sha256": "1b1153916657c6d2da315236f644ab866a59770353479ecb092aed82b4dda52d",
-      "updated": "2026-12-14"
+      "url": "https://github.com/shamrat05/anything/releases/download/v1.0.9-build.14/anything-with-sms.apk",
+      "checksum_sha256": "88e1f24ae58249e194d96176dbb5bd5b1c47ca6fa2398ae513db4ddacb6cd2b1",
+      "updated": "2026-12-16"
     },
-    "added_at": "2026-12-14T18:02:42.000Z",
-    "updated": "2026-12-14T18:02:42.000Z"
+    "added_at": "2026-12-16T07:16:11.000Z",
+    "updated": "2026-12-16T07:16:11.000Z"
   },
   {
     "slug": "iteration-launcher",
@@ -5368,7 +5656,7 @@
     "package_id": "com.liferlighdow.iteration",
     "category": "TOOLS",
     "developer": "LiferLighdow",
-    "version": "6.7.4",
+    "version": "7.0.0",
     "size": "5.6 MB",
     "min_android": "6.0",
     "license": "MIT",
@@ -5419,12 +5707,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/LiferLighdow/Iteration/releases/download/v6.7.4/Iteration-v6.7.4-universal.apk",
-      "checksum_sha256": "c677198972cf8d994c08a1751102ae1ee0422a5fcc98b7b476bc24c0e5d91a89",
-      "updated": "2026-12-06"
+      "url": "https://github.com/LiferLighdow/Iteration/releases/download/v7.0.0/Iteration-v7.0.0-universal.apk",
+      "checksum_sha256": "c98169df12be0aa728a7dba49ab2b9743d2ad94847a4e236d59ab0f88ea76670",
+      "updated": "2026-12-20"
     },
-    "added_at": "2026-12-06T13:35:33.000Z",
-    "updated": "2026-12-06T13:35:33.000Z"
+    "added_at": "2026-12-20T11:15:18.000Z",
+    "updated": "2026-12-20T11:15:18.000Z"
   },
   {
     "slug": "monocons",
@@ -5635,57 +5923,6 @@
     "updated": "2026-11-24T00:37:55.000Z"
   },
   {
-    "slug": "gol-screensaver",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "me.haroldmartin.golwallpaper",
-    "category": "PERSONALIZATION",
-    "developer": "hbmartin",
-    "version": "1.2",
-    "size": "2.8 MB",
-    "min_android": "10",
-    "license": "MIT",
-    "source_code": "https://github.com/hbmartin/onyx-boox-screensaver-gol",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.SET_WALLPAPER",
-      "android.permission.READ_CALENDAR",
-      "android.permission.WAKE_LOCK",
-      "android.permission.ACCESS_NETWORK_STATE",
-      "android.permission.RECEIVE_BOOT_COMPLETED",
-      "android.permission.FOREGROUND_SERVICE",
-      "me.haroldmartin.golwallpaper.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-    ],
-    "translations": {
-      "ru": {
-        "name": "GoL Screensaver",
-        "summary": "Conway's Game of Life screensaver for Onyx Boox Android devices"
-      },
-      "en": {
-        "name": "GoL Screensaver",
-        "summary": "Conway's Game of Life screensaver for Onyx Boox Android devices"
-      },
-      "tr": {
-        "name": "GoL Screensaver",
-        "summary": "Conway's Game of Life screensaver for Onyx Boox Android devices"
-      },
-      "uz": {
-        "name": "GoL Screensaver",
-        "summary": "Conway's Game of Life screensaver for Onyx Boox Android devices"
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/hbmartin/onyx-boox-screensaver-gol/releases/download/v1.2/app-release-unsigned-signed.apk",
-      "checksum_sha256": "3b1930f150452c16de30d95922d0e785dae74568a92c69b71cb52e0b636d4161",
-      "updated": "2026-07-12"
-    },
-    "added_at": "2026-07-12T21:29:29.000Z",
-    "updated": "2026-07-12T21:29:29.000Z"
-  },
-  {
     "slug": "lawnicons",
     "custom": true,
     "source": "github",
@@ -5835,6 +6072,51 @@
     },
     "added_at": "2026-11-12T12:57:04.000Z",
     "updated": "2026-11-12T12:57:04.000Z"
+  },
+  {
+    "slug": "mincal-widget",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "cat.mvmike.minimalcalendarwidget",
+    "category": "PERSONALIZATION",
+    "developer": "mvmike",
+    "version": "2.25.0",
+    "size": "1.3 MB",
+    "min_android": "8.0",
+    "license": "BSD-3-Clause",
+    "source_code": "https://github.com/mvmike/min-cal-widget",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.READ_CALENDAR"
+    ],
+    "translations": {
+      "ru": {
+        "name": "MinCal Widget",
+        "summary": "Minimal calendar widget"
+      },
+      "en": {
+        "name": "MinCal Widget",
+        "summary": "Minimal calendar widget"
+      },
+      "tr": {
+        "name": "MinCal Widget",
+        "summary": "Minimal calendar widget"
+      },
+      "uz": {
+        "name": "MinCal Widget",
+        "summary": "Minimal calendar widget"
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/mvmike/min-cal-widget/releases/download/v2.25.0/min-cal-widget-v2.25.0.apk",
+      "checksum_sha256": "a2918fe8bfc8e6fd7237c73f4983fb70b783fd1ad715994ceb9efe7a5b96ed0e",
+      "updated": "2026-12-20"
+    },
+    "added_at": "2026-12-20T20:31:41.000Z",
+    "updated": "2026-12-20T20:31:41.000Z"
   },
   {
     "slug": "minimo-launcher",
@@ -6096,51 +6378,6 @@
     "updated": "2025-08-09T06:36:25.000Z"
   },
   {
-    "slug": "mincal-widget",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "cat.mvmike.minimalcalendarwidget",
-    "category": "PRODUCTIVITY",
-    "developer": "mvmike",
-    "version": "2.23.0",
-    "size": "1.3 MB",
-    "min_android": "8.0",
-    "license": "BSD-3-Clause",
-    "source_code": "https://github.com/mvmike/min-cal-widget",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [
-      "android.permission.READ_CALENDAR"
-    ],
-    "translations": {
-      "ru": {
-        "name": "MinCal Widget",
-        "summary": "Minimal calendar widget"
-      },
-      "en": {
-        "name": "MinCal Widget",
-        "summary": "Minimal calendar widget"
-      },
-      "tr": {
-        "name": "MinCal Widget",
-        "summary": "Minimal calendar widget"
-      },
-      "uz": {
-        "name": "MinCal Widget",
-        "summary": "Minimal calendar widget"
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/mvmike/min-cal-widget/releases/download/v2.23.0/min-cal-widget-v2.23.0.apk",
-      "checksum_sha256": "e80bd747a96f8b5ae1535bb9d1e5c1458d67ea9771d7160c029faf8d251ff8f2",
-      "updated": "2026-11-13"
-    },
-    "added_at": "2026-11-13T23:10:56.000Z",
-    "updated": "2026-11-13T23:10:56.000Z"
-  },
-  {
     "slug": "plees-tracker",
     "custom": true,
     "source": "github",
@@ -6247,6 +6484,56 @@
     "updated": "2026-10-28T00:16:28.000Z"
   },
   {
+    "slug": "pdf-toolkit",
+    "custom": true,
+    "source": "github",
+    "open_source": true,
+    "package_id": "com.yourname.pdftoolkit",
+    "category": "PRODUCTIVITY",
+    "developer": "Karna14314",
+    "version": "1.3.229",
+    "size": "54.4 MB",
+    "min_android": "8.0",
+    "license": "Apache-2.0",
+    "source_code": "https://github.com/Karna14314/Pdf_Tools",
+    "icon_url": "",
+    "screenshots": [],
+    "permissions": [
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.CAMERA",
+      "com.yourname.pdftoolkit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.INTERNET"
+    ],
+    "translations": {
+      "ru": {
+        "name": "PDF Toolkit",
+        "summary": "Privacy-first, offline PDF editor for Android. Merge, split, compress, convert and annotate PDFs — 100% on-device, no internet required."
+      },
+      "en": {
+        "name": "PDF Toolkit",
+        "summary": "Privacy-first, offline PDF editor for Android. Merge, split, compress, convert and annotate PDFs — 100% on-device, no internet required."
+      },
+      "tr": {
+        "name": "PDF Toolkit",
+        "summary": "Privacy-first, offline PDF editor for Android. Merge, split, compress, convert and annotate PDFs — 100% on-device, no internet required."
+      },
+      "uz": {
+        "name": "PDF Toolkit",
+        "summary": "Privacy-first, offline PDF editor for Android. Merge, split, compress, convert and annotate PDFs — 100% on-device, no internet required."
+      }
+    },
+    "download": {
+      "type": "direct",
+      "url": "https://github.com/Karna14314/Pdf_Tools/releases/download/v1.3.229/pdftoolkit-playstore-v1.3.229.apk",
+      "checksum_sha256": "eb17c96eee82e5a9f376505b47cc64b0cc2cd34b76d663ba74f40932fb3f05c7",
+      "updated": "2026-12-11"
+    },
+    "added_at": "2026-12-11T05:07:12.000Z",
+    "updated": "2026-12-11T05:07:12.000Z"
+  },
+  {
     "slug": "swiftslate",
     "custom": true,
     "source": "github",
@@ -6306,8 +6593,8 @@
     "package_id": "com.pyu.koremd",
     "category": "PRODUCTIVITY",
     "developer": "PYU224",
-    "version": "1.1.11",
-    "size": "5.6 MB",
+    "version": "1.1.12",
+    "size": "5.3 MB",
     "min_android": "6.0",
     "license": "MIT",
     "source_code": "https://github.com/PYU224/koremd",
@@ -6322,9 +6609,6 @@
       "android.permission.ACCESS_FINE_LOCATION",
       "android.permission.ACCESS_COARSE_LOCATION",
       "android.permission.NEARBY_WIFI_DEVICES",
-      "android.permission.READ_MEDIA_IMAGES",
-      "android.permission.READ_EXTERNAL_STORAGE",
-      "android.permission.WRITE_EXTERNAL_STORAGE",
       "android.permission.VIBRATE",
       "com.pyu.koremd.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
     ],
@@ -6348,12 +6632,12 @@
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/PYU224/koremd/releases/download/v1.1.11/koremd-v1.1.11.apk",
-      "checksum_sha256": "db2a28bf74b64cff5f49bdbf87cc727dc5028c2329966c2fe792e57a47761688",
-      "updated": "2026-10-03"
+      "url": "https://github.com/PYU224/koremd/releases/download/v1.1.12/koremd-v1.1.12.apk",
+      "checksum_sha256": "84bd327e48d0a0ba900a8e3098deae57c166cbfc9867544ff338c357cf4a111e",
+      "updated": "2026-12-17"
     },
-    "added_at": "2026-10-03T22:19:18.000Z",
-    "updated": "2026-10-03T22:19:18.000Z"
+    "added_at": "2026-12-17T21:58:34.000Z",
+    "updated": "2026-12-17T21:58:34.000Z"
   },
   {
     "slug": "simple-keyboard",
@@ -6363,8 +6647,8 @@
     "package_id": "rkr.simplekeyboard.inputmethod",
     "category": "PRODUCTIVITY",
     "developer": "rkkr",
-    "version": "6.9",
-    "size": "614 KB",
+    "version": "6.10",
+    "size": "615 KB",
     "min_android": "7.0",
     "license": "Apache-2.0",
     "source_code": "https://github.com/rkkr/simple-keyboard",
@@ -6376,29 +6660,29 @@
     "translations": {
       "ru": {
         "name": "Simple Keyboard",
-        "summary": "«Simple Keyboard» — приложение категории «Продуктивность» от разработчика rkkr. Размер загрузки — около 614 KB."
+        "summary": "«Simple Keyboard» — приложение категории «Продуктивность» от разработчика rkkr. Размер загрузки — около 615 KB."
       },
       "en": {
         "name": "Simple Keyboard",
-        "summary": "In the Productivity section: Simple Keyboard, by rkkr. The download weighs about 614 KB."
+        "summary": "In the Productivity section: Simple Keyboard, by rkkr. The download weighs about 615 KB."
       },
       "tr": {
         "name": "Simple Keyboard",
-        "summary": "Katalogda yer alan Üretkenlik kategorisinde bir Android uygulaması: Simple Keyboard. Geliştirici: rkkr. Dosya boyutu 614 KB civarında."
+        "summary": "Katalogda yer alan Üretkenlik kategorisinde bir Android uygulaması: Simple Keyboard. Geliştirici: rkkr. Dosya boyutu 615 KB civarında."
       },
       "uz": {
         "name": "Simple Keyboard",
-        "summary": "Ilova: Simple Keyboard, Samaradorlik turkumidagi Android ilovasi. Nashriyotchi: rkkr. Fayl hajmi 614 KB atrofida."
+        "summary": "Ilova: Simple Keyboard, Samaradorlik turkumidagi Android ilovasi. Nashriyotchi: rkkr. Fayl hajmi 615 KB atrofida."
       }
     },
     "download": {
       "type": "direct",
-      "url": "https://github.com/rkkr/simple-keyboard/releases/download/150/app-release.apk",
-      "checksum_sha256": "259e9b76be69fb6200342e5d9fdf854cc75a81bf3995c96496849d6ccd15a071",
-      "updated": "2026-12-06"
+      "url": "https://github.com/rkkr/simple-keyboard/releases/download/151/app-release.apk",
+      "checksum_sha256": "b997e3bae5f93dce90337b8d45f102764cebb0e2dc1b4cd09b96e033f14dd7d2",
+      "updated": "2026-12-20"
     },
-    "added_at": "2026-12-06T17:02:02.000Z",
-    "updated": "2026-12-06T17:02:02.000Z"
+    "added_at": "2026-12-20T05:13:58.000Z",
+    "updated": "2026-12-20T05:13:58.000Z"
   },
   {
     "slug": "disableaudiofocus",
@@ -6859,48 +7143,5 @@
     },
     "added_at": "2026-05-26T22:12:21.000Z",
     "updated": "2026-05-26T22:12:21.000Z"
-  },
-  {
-    "slug": "automatic-advanced-settings-expander",
-    "custom": true,
-    "source": "github",
-    "open_source": true,
-    "package_id": "de.binarynoise.AutomaticAdvancedSettingsExpander",
-    "category": "TOOLS",
-    "developer": "binarynoise",
-    "version": "1.0",
-    "size": "21 KB",
-    "min_android": "API 16",
-    "license": "EUPL-1.2",
-    "source_code": "https://github.com/binarynoise/AutomaticAdvancedSettingsExpander",
-    "icon_url": "",
-    "screenshots": [],
-    "permissions": [],
-    "translations": {
-      "ru": {
-        "name": "Automatic Advanced Settings Expander",
-        "summary": "Automatically expands the advanced settings in the Settings app"
-      },
-      "en": {
-        "name": "Automatic Advanced Settings Expander",
-        "summary": "Automatically expands the advanced settings in the Settings app"
-      },
-      "tr": {
-        "name": "Automatic Advanced Settings Expander",
-        "summary": "Automatically expands the advanced settings in the Settings app"
-      },
-      "uz": {
-        "name": "Automatic Advanced Settings Expander",
-        "summary": "Automatically expands the advanced settings in the Settings app"
-      }
-    },
-    "download": {
-      "type": "direct",
-      "url": "https://github.com/binarynoise/AutomaticAdvancedSettingsExpander/releases/download/v1.0.0/app-release.apk",
-      "checksum_sha256": "4ef0f67de0c444481e913b9383cb5cdb9c7a3b3ffc75689b6212866e03ee1fa5",
-      "updated": "2022-02-26"
-    },
-    "added_at": "2022-02-26T20:13:48.000Z",
-    "updated": "2022-02-26T20:13:48.000Z"
   }
 ]
