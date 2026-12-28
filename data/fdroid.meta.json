@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T11:36:09.633Z",
+  "generated_at": "2026-12-28T12:49:00.971Z",
   "source": "fdroid-import.js",
   "repos": [
     "https://f-droid.org/repo",
     "https://apt.izzysoft.de/fdroid/repo"
   ],
-  "index_packages": 6556,
-  "redistributable": 6060,
+  "index_packages": 6590,
+  "redistributable": 6094,
   "skipped": 14,
-  "cross_source_skipped": 100,
-  "count": 5960
+  "cross_source_skipped": 98,
+  "count": 5996
 }
