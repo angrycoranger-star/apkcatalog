@@ -175,24 +175,24 @@
     "name": "Rethink: DNS + Firewall"
   },
   {
-    "repo": "zaneschepke/wgtunnel",
-    "category": "TOOLS",
-    "name": "WG Tunnel"
-  },
-  {
     "repo": "home-assistant/android",
     "category": "TOOLS",
     "name": "Home Assistant"
   },
   {
-    "repo": "mastodon/mastodon-android",
+    "repo": "zaneschepke/wgtunnel",
     "category": "TOOLS",
-    "name": "Mastodon"
+    "name": "WG Tunnel"
   },
   {
     "repo": "meshtastic/Meshtastic-Android",
     "category": "TOOLS",
     "name": "Meshtastic"
+  },
+  {
+    "repo": "mastodon/mastodon-android",
+    "category": "TOOLS",
+    "name": "Mastodon"
   },
   {
     "repo": "Windscribe/Android-App",
@@ -230,49 +230,64 @@
     "name": "droidVNC-NG"
   },
   {
-    "repo": "ah410/keel",
+    "repo": "GlassOnTin/opendsp-4x4",
     "category": "TOOLS",
-    "name": "Keel"
+    "name": "openDSP-4x4"
   },
   {
-    "repo": "devkamiki/hostlookup",
+    "repo": "egdels/SambaLite",
     "category": "TOOLS",
-    "name": "HostLookup"
+    "name": "SambaLite"
   },
   {
-    "repo": "BARGHEST-ngo/MESH",
+    "repo": "valnesfjord/tg-ws-proxy-rs",
     "category": "TOOLS",
-    "name": "MESH"
+    "name": "TG WS Proxy"
   },
   {
-    "repo": "iiordanov/remote-desktop-clients",
+    "repo": "getknit/knit",
     "category": "TOOLS",
-    "name": "bVNC Free"
+    "name": "Knit"
   },
   {
-    "repo": "mlm-games/mages",
+    "repo": "christianrowlands/android-network-survey",
     "category": "TOOLS",
-    "name": "Mages"
+    "name": "Network Survey"
   },
   {
-    "repo": "mjaakko/NeoStumbler",
+    "repo": "anchor-software-org/anchor",
     "category": "TOOLS",
-    "name": "NeoStumbler"
+    "name": "Anchor"
   },
   {
-    "repo": "Moustachauve/WLED-Native-Android",
+    "repo": "frimtec/secure-sms-proxy",
     "category": "TOOLS",
-    "name": "WLED Native"
+    "name": "S2MSP"
   },
   {
-    "repo": "probecat/airplane-scheduler-app",
+    "repo": "strongswan/strongswan",
     "category": "TOOLS",
-    "name": "Airplane Scheduler"
+    "name": "strongSwan VPN Client"
   },
   {
-    "repo": "nymtech/nym-vpn-client",
+    "repo": "pacien/tincapp",
     "category": "TOOLS",
-    "name": "NymVPN"
+    "name": "Tinc App"
+  },
+  {
+    "repo": "AsteroidOS/AsteroidOSSync",
+    "category": "TOOLS",
+    "name": "AsteroidOS Sync"
+  },
+  {
+    "repo": "mouse233/localsend-kotlin",
+    "category": "TOOLS",
+    "name": "LocalSend Kotlin"
+  },
+  {
+    "repo": "evcc-io/app",
+    "category": "TOOLS",
+    "name": "evcc - solar charging"
   },
   {
     "repo": "wmww/tawc",
@@ -480,14 +495,14 @@
     "name": "Shader Editor"
   },
   {
-    "repo": "maxistar/TextPad",
-    "category": "TOOLS",
-    "name": "SimpleTextEditor"
-  },
-  {
     "repo": "shubham0204/SmolChat-Android",
     "category": "TOOLS",
     "name": "SmolChat"
+  },
+  {
+    "repo": "maxistar/TextPad",
+    "category": "TOOLS",
+    "name": "SimpleTextEditor"
   },
   {
     "repo": "catpuppyapp/PuppyGit",
@@ -505,6 +520,31 @@
     "name": "BinEd - Binary/Hex Editor"
   },
   {
+    "repo": "CarGuo/gsy_github_app_flutter",
+    "category": "TOOLS",
+    "name": "GSYGithubAppFlutter"
+  },
+  {
+    "repo": "freeCodeCamp/mobile",
+    "category": "TOOLS",
+    "name": "freeCodeCamp"
+  },
+  {
+    "repo": "autodiag2/ELM327SimAndroid",
+    "category": "TOOLS",
+    "name": "ELM327 Emulator"
+  },
+  {
+    "repo": "louie-velarde/DevQS",
+    "category": "TOOLS",
+    "name": "DevQS"
+  },
+  {
+    "repo": "amake/orgro",
+    "category": "TOOLS",
+    "name": "Orgro"
+  },
+  {
     "repo": "mvbasov/OMN-Go",
     "category": "TOOLS",
     "name": "OMN-Go"
@@ -513,21 +553,6 @@
     "repo": "DevGitPit/supertonic-android",
     "category": "TOOLS",
     "name": "Supertonic TTS"
-  },
-  {
-    "repo": "CarGuo/gsy_github_app_flutter",
-    "category": "TOOLS",
-    "name": "GSYGithubAppFlutter"
-  },
-  {
-    "repo": "Grigoriym/TaigaMobileNova",
-    "category": "TOOLS",
-    "name": "Taiga Mobile Nova"
-  },
-  {
-    "repo": "Keidan/HexViewer",
-    "category": "TOOLS",
-    "name": "HexViewer"
   },
   {
     "repo": "mattipunkt/schmackofatz",
@@ -715,6 +740,11 @@
     "name": "idTech4A++"
   },
   {
+    "repo": "hrydgard/ppsspp",
+    "category": "GAME_ARCADE",
+    "name": "PPSSPP"
+  },
+  {
     "repo": "meikpiep/gauguin",
     "category": "GAME_ARCADE",
     "name": "Gauguin"
@@ -745,11 +775,6 @@
     "name": "Tessel - A tile game"
   },
   {
-    "repo": "calcitem/Sanmill",
-    "category": "GAME_ARCADE",
-    "name": "Mill"
-  },
-  {
     "repo": "divVerent/aaaaxy",
     "category": "GAME_ARCADE",
     "name": "AAAAXY"
@@ -763,6 +788,21 @@
     "repo": "jazzm0/tactic-master",
     "category": "GAME_ARCADE",
     "name": "TacticMaster"
+  },
+  {
+    "repo": "brandonp2412/BlockDrop",
+    "category": "GAME_ARCADE",
+    "name": "BlockDrop"
+  },
+  {
+    "repo": "ruffle-rs/ruffle-android",
+    "category": "GAME_ARCADE",
+    "name": "Ruffle"
+  },
+  {
+    "repo": "andstatus/game2048",
+    "category": "GAME_ARCADE",
+    "name": "2048 Open Fun Game"
   },
   {
     "repo": "jameshnsears/Chance",
@@ -785,44 +825,9 @@
     "name": "DOOM & Wolf RPG"
   },
   {
-    "repo": "ruffle-rs/ruffle-android",
-    "category": "GAME_ARCADE",
-    "name": "Ruffle"
-  },
-  {
-    "repo": "shlomif/PySolFC",
-    "category": "GAME_ARCADE",
-    "name": "PySolFC"
-  },
-  {
-    "repo": "crawl/crawl",
-    "category": "GAME_ARCADE",
-    "name": "Dungeon Crawl Stone Soup"
-  },
-  {
-    "repo": "mimoguz/tripeaks_neue",
-    "category": "GAME_ARCADE",
-    "name": "TriPeaks NEUE"
-  },
-  {
-    "repo": "Anuken/Mindustry",
-    "category": "GAME_ARCADE",
-    "name": "Mindustry"
-  },
-  {
-    "repo": "shlusiak/Freebloks-Android",
-    "category": "GAME_ARCADE",
-    "name": "Freebloks"
-  },
-  {
-    "repo": "MOROway/moroway-app-oc",
-    "category": "GAME_ARCADE",
-    "name": "MOROway App"
-  },
-  {
-    "repo": "marv42/EbtNewNote",
-    "category": "GAME_ARCADE",
-    "name": "EBT New Note"
+    "repo": "eszdman/PhotonCamera",
+    "category": "ART_AND_DESIGN",
+    "name": "PhotonCamera"
   },
   {
     "repo": "artcraft-android/lightcraft-android",
@@ -965,11 +970,6 @@
     "name": "Tessella"
   },
   {
-    "repo": "gri38/phylacteres",
-    "category": "ART_AND_DESIGN",
-    "name": "Phylactères"
-  },
-  {
     "repo": "Notsfsssf/pixez-flutter",
     "category": "ART_AND_DESIGN",
     "name": "PixEz"
@@ -985,6 +985,11 @@
     "name": "Aves Libre"
   },
   {
+    "repo": "T8RIN/ImageToolbox",
+    "category": "ART_AND_DESIGN",
+    "name": "Image Toolbox"
+  },
+  {
     "repo": "KieronQuinn/Smartspacer",
     "category": "ART_AND_DESIGN",
     "name": "Smartspacer"
@@ -993,11 +998,6 @@
     "repo": "IacobIonut01/Gallery",
     "category": "ART_AND_DESIGN",
     "name": "Gallery"
-  },
-  {
-    "repo": "T8RIN/ImageToolbox",
-    "category": "ART_AND_DESIGN",
-    "name": "Image Toolbox"
   },
   {
     "repo": "egdels/makeacopy",
@@ -1065,9 +1065,29 @@
     "name": "Frame Extractor"
   },
   {
-    "repo": "vauvenal5/yaga",
+    "repo": "michael-betz/OpenVine",
     "category": "ART_AND_DESIGN",
-    "name": "Nextcloud Yaga"
+    "name": "OpenVine"
+  },
+  {
+    "repo": "Denis201-Git/TGSpyglass",
+    "category": "TOOLS",
+    "name": "TG Spyglass"
+  },
+  {
+    "repo": "tzii/ThystTV",
+    "category": "TOOLS",
+    "name": "ThystTV"
+  },
+  {
+    "repo": "plhery/peek-delivery-tracker",
+    "category": "TOOLS",
+    "name": "Peek"
+  },
+  {
+    "repo": "brandonp2412/Kite",
+    "category": "TOOLS",
+    "name": "Kite"
   },
   {
     "repo": "ma5ter/smsmatrix2",
@@ -1160,26 +1180,6 @@
     "name": "Brevier"
   },
   {
-    "repo": "aiya000/Webby-Images-Downloader",
-    "category": "TOOLS",
-    "name": "Webby Images Downloader"
-  },
-  {
-    "repo": "Monkopedia/rouse-context",
-    "category": "TOOLS",
-    "name": "Rouse Context"
-  },
-  {
-    "repo": "osrswiki/osrswiki-android",
-    "category": "TOOLS",
-    "name": "OSRS Wiki"
-  },
-  {
-    "repo": "Nemu-x/ClashFest",
-    "category": "TOOLS",
-    "name": "ClashFest"
-  },
-  {
     "repo": "TeamNewPipe/NewPipe",
     "category": "TOOLS",
     "name": "NewPipe"
@@ -1245,19 +1245,39 @@
     "name": "Orbot"
   },
   {
-    "repo": "tutao/tutanota",
+    "repo": "element-hq/element-android",
     "category": "TOOLS",
-    "name": "Tuta Mail"
+    "name": "Element - Secure Messenger"
   },
   {
-    "repo": "Volksverpetzer/vvp_app",
+    "repo": "andrewpozdnakov7-jpg/Dashchan_2",
     "category": "TOOLS",
-    "name": "Volksverpetzer"
+    "name": "Slooop"
+  },
+  {
+    "repo": "forgesworn/cambium",
+    "category": "TOOLS",
+    "name": "Cambium"
+  },
+  {
+    "repo": "SibtainOcn/Hazel",
+    "category": "TOOLS",
+    "name": "Hazel"
   },
   {
     "repo": "GlassOnTin/Haven",
     "category": "TOOLS",
     "name": "Haven SSH Client"
+  },
+  {
+    "repo": "ConcealNetwork/conceal-wallet-cordova",
+    "category": "TOOLS",
+    "name": "Conceal Mobile"
+  },
+  {
+    "repo": "nonbili/Nora",
+    "category": "TOOLS",
+    "name": "Nora"
   },
   {
     "repo": "stardomains3/oxproxion",
@@ -1270,9 +1290,39 @@
     "name": "Rush"
   },
   {
-    "repo": "M66B/FairEmail",
+    "repo": "Materialious/Materialious",
     "category": "TOOLS",
-    "name": "FairEmail"
+    "name": "Materialious"
+  },
+  {
+    "repo": "ya27hw/equran_app",
+    "category": "TOOLS",
+    "name": "eQuran"
+  },
+  {
+    "repo": "Docile-Alligator/Infinity-For-Reddit",
+    "category": "TOOLS",
+    "name": "Infinity for Reddit"
+  },
+  {
+    "repo": "SaeedDev94/Xray",
+    "category": "TOOLS",
+    "name": "Xray"
+  },
+  {
+    "repo": "thunder-app/thunder",
+    "category": "TOOLS",
+    "name": "Thunder for Lemmy"
+  },
+  {
+    "repo": "darkmoonight/Rain",
+    "category": "TOOLS",
+    "name": "Rain"
+  },
+  {
+    "repo": "plateaukao/einkbro",
+    "category": "TOOLS",
+    "name": "EinkBro"
   },
   {
     "repo": "juha-h/baresip-studio",
@@ -1280,59 +1330,9 @@
     "name": "baresip+"
   },
   {
-    "repo": "mattermost/mattermost-mobile",
+    "repo": "Livinglist/Hacki",
     "category": "TOOLS",
-    "name": "Mattermost Beta"
-  },
-  {
-    "repo": "andrewpozdnakov7-jpg/Dashchan_2",
-    "category": "TOOLS",
-    "name": "Slooop"
-  },
-  {
-    "repo": "bluesky-social/social-app",
-    "category": "TOOLS",
-    "name": "Bluesky"
-  },
-  {
-    "repo": "Chiu-xaH/HFUT-Schedule",
-    "category": "TOOLS",
-    "name": "聚在工大"
-  },
-  {
-    "repo": "jocmp/capyreader",
-    "category": "TOOLS",
-    "name": "Capy Reader"
-  },
-  {
-    "repo": "xchacha20-poly1305/husi",
-    "category": "TOOLS",
-    "name": "husi"
-  },
-  {
-    "repo": "SagerNet/sing-box",
-    "category": "TOOLS",
-    "name": "sing-box"
-  },
-  {
-    "repo": "BenderBlog/traintime_pda",
-    "category": "TOOLS",
-    "name": "Traintime PDA"
-  },
-  {
-    "repo": "session-foundation/session-android",
-    "category": "TOOLS",
-    "name": "Session"
-  },
-  {
-    "repo": "wikimedia/apps-android-wikipedia",
-    "category": "TOOLS",
-    "name": "Wikipedia"
-  },
-  {
-    "repo": "floccusaddon/floccus",
-    "category": "TOOLS",
-    "name": "floccus bookmark sync"
+    "name": "Hacki for Hacker News"
   },
   {
     "repo": "codytseng/psstpsst",
@@ -1435,14 +1435,14 @@
     "name": "Night Drop"
   },
   {
-    "repo": "sverrejb/bru",
-    "category": "COMMUNICATION",
-    "name": "Bru"
-  },
-  {
     "repo": "signalapp/Signal-Android",
     "category": "COMMUNICATION",
     "name": "Signal"
+  },
+  {
+    "repo": "session-foundation/session-android",
+    "category": "COMMUNICATION",
+    "name": "Session"
   },
   {
     "repo": "permissionlesstech/bitchat-android",
@@ -1475,6 +1475,16 @@
     "name": "Interstellar"
   },
   {
+    "repo": "mlm-games/mages",
+    "category": "COMMUNICATION",
+    "name": "Mages"
+  },
+  {
+    "repo": "trevarj/motd",
+    "category": "COMMUNICATION",
+    "name": "motd"
+  },
+  {
     "repo": "zerionproject/Zerion",
     "category": "COMMUNICATION",
     "name": "Zerion"
@@ -1483,11 +1493,6 @@
     "repo": "LiveFastEatTrashRaccoon/RaccoonForFriendica",
     "category": "COMMUNICATION",
     "name": "Raccoon for Friendica"
-  },
-  {
-    "repo": "trevarj/motd",
-    "category": "COMMUNICATION",
-    "name": "motd"
   },
   {
     "repo": "aicodix/rattlegram",
@@ -1500,19 +1505,9 @@
     "name": "Clerotri"
   },
   {
-    "repo": "getknit/knit",
-    "category": "COMMUNICATION",
-    "name": "Knit"
-  },
-  {
     "repo": "TryQuiet/quiet",
     "category": "COMMUNICATION",
     "name": "Quiet"
-  },
-  {
-    "repo": "frimtec/secure-sms-proxy",
-    "category": "COMMUNICATION",
-    "name": "S2MSP"
   },
   {
     "repo": "AmanoTeam/Goregram",
@@ -1525,24 +1520,14 @@
     "name": "swob"
   },
   {
+    "repo": "axichat/axichat",
+    "category": "COMMUNICATION",
+    "name": "Axichat"
+  },
+  {
     "repo": "swisslite/Kryptos",
     "category": "COMMUNICATION",
     "name": "Kryptos"
-  },
-  {
-    "repo": "xRahul/GroupingMessages",
-    "category": "COMMUNICATION",
-    "name": "Grouping Messages"
-  },
-  {
-    "repo": "forkgram/forkgram-classic",
-    "category": "COMMUNICATION",
-    "name": "Forkgram Classic"
-  },
-  {
-    "repo": "TempTalkOrg/TempTalk-Android",
-    "category": "COMMUNICATION",
-    "name": "Yelling"
   },
   {
     "repo": "helcel-net/cowspent",
@@ -1645,11 +1630,6 @@
     "name": "Poker Tracker"
   },
   {
-    "repo": "ConcealNetwork/conceal-wallet-cordova",
-    "category": "FINANCE",
-    "name": "Conceal Mobile"
-  },
-  {
     "repo": "sarim2000/pennywiseai-tracker",
     "category": "FINANCE",
     "name": "PennyWise AI"
@@ -1725,6 +1705,11 @@
     "name": "KitchenOwl"
   },
   {
+    "repo": "standardsats/valet",
+    "category": "FINANCE",
+    "name": "Valet"
+  },
+  {
     "repo": "DennisBauer/RecurringExpenseTracker",
     "category": "FINANCE",
     "name": "Recurring Expense Tracker"
@@ -1765,14 +1750,14 @@
     "name": "P.CASH"
   },
   {
-    "repo": "GeorgeYT9769/cardabase-app",
-    "category": "FINANCE",
-    "name": "Cardabase"
-  },
-  {
     "repo": "sidhant947/Wallet",
     "category": "FINANCE",
     "name": "Wallet"
+  },
+  {
+    "repo": "GeorgeYT9769/cardabase-app",
+    "category": "FINANCE",
+    "name": "Cardabase"
   },
   {
     "repo": "michaelWuensch/BitBanana",
@@ -1780,14 +1765,19 @@
     "name": "BitBanana"
   },
   {
-    "repo": "aisleron/aisleron",
+    "repo": "BoldBitcoinWallet/BoldWallet",
     "category": "FINANCE",
-    "name": "Aisleron Shopping List"
+    "name": "Bold Bitcoin Wallet"
   },
   {
-    "repo": "afaneca/myfin-android",
+    "repo": "brandonp2412/MarketMonk",
     "category": "FINANCE",
-    "name": "MyFin"
+    "name": "MarketMonk"
+  },
+  {
+    "repo": "juanro49/autu-mandu",
+    "category": "FINANCE",
+    "name": "Autu Mandu"
   },
   {
     "repo": "HashEngineeringSolutions/dash-wallet",
@@ -1795,14 +1785,19 @@
     "name": "Dash Wallet"
   },
   {
-    "repo": "CoinTrend/CoinTrend",
-    "category": "FINANCE",
-    "name": "CoinTrend: Crypto Price Tracker"
-  },
-  {
     "repo": "Team-Ladefuchs/ladefuchs-android",
     "category": "FINANCE",
     "name": "Ladefuchs"
+  },
+  {
+    "repo": "ergoplatform/ergo-wallet-app",
+    "category": "FINANCE",
+    "name": "Ergo Wallet"
+  },
+  {
+    "repo": "Pixelrick420/Papyrus",
+    "category": "PRODUCTIVITY",
+    "name": "Papyrus"
   },
   {
     "repo": "abhinaykuma/aerofiles",
@@ -1980,6 +1975,16 @@
     "name": "Customer Database"
   },
   {
+    "repo": "ueen/antpod",
+    "category": "VIDEO_PLAYERS",
+    "name": "AntPod"
+  },
+  {
+    "repo": "odetunes/android",
+    "category": "VIDEO_PLAYERS",
+    "name": "Ode Tunes"
+  },
+  {
     "repo": "funmusicplace/mirlo-mobile",
     "category": "VIDEO_PLAYERS",
     "name": "Mirlo"
@@ -2048,21 +2053,6 @@
     "repo": "tima22814/RetroMusic",
     "category": "VIDEO_PLAYERS",
     "name": "Retro Music"
-  },
-  {
-    "repo": "pfavr/YoutubeSeekBackwards",
-    "category": "VIDEO_PLAYERS",
-    "name": "Headset Rewind"
-  },
-  {
-    "repo": "johnneerdael/ProjectM-TV",
-    "category": "VIDEO_PLAYERS",
-    "name": "ProjectM TV"
-  },
-  {
-    "repo": "johnneerdael/ProjectM-Android",
-    "category": "VIDEO_PLAYERS",
-    "name": "ProjectM Android"
   },
   {
     "repo": "mihonapp/mihon",
@@ -2135,34 +2125,39 @@
     "name": "vivi"
   },
   {
-    "repo": "BigWebstas/PebbleRecorder",
+    "repo": "RajnishOne/linklift",
     "category": "VIDEO_PLAYERS",
-    "name": "PebbleRecorder"
+    "name": "LinkLift"
   },
   {
-    "repo": "LUC4N3X/Levyra-deepsound",
+    "repo": "Laert-Android/Privacy-QR-And-Barcode-Scanner",
     "category": "VIDEO_PLAYERS",
-    "name": "Levyra"
+    "name": "Privacy QR And Barcode Scanner"
   },
   {
-    "repo": "RisorseArtificiali/anti-vocale",
+    "repo": "steel101/music-player-",
     "category": "VIDEO_PLAYERS",
-    "name": "Anti-Vocale"
+    "name": "music player auto"
   },
   {
-    "repo": "likhithpraveenk/storii",
+    "repo": "yepgoryo/CaptureCap",
     "category": "VIDEO_PLAYERS",
-    "name": "Storii - audiobookshelf client"
+    "name": "CaptureCap"
   },
   {
-    "repo": "mardous/BoomingMusic",
+    "repo": "thrillfall/OeffiSounds",
     "category": "VIDEO_PLAYERS",
-    "name": "BoomingMusic"
+    "name": "Öffi Sounds"
   },
   {
-    "repo": "samyak2403/Simple-Tube",
+    "repo": "fast4x/RiPlay",
     "category": "VIDEO_PLAYERS",
-    "name": "Simple Tube"
+    "name": "RiPlay"
+  },
+  {
+    "repo": "paroj/DSub2000",
+    "category": "VIDEO_PLAYERS",
+    "name": "DSub2000"
   },
   {
     "repo": "GrakovNe/lissen-android",
@@ -2170,19 +2165,29 @@
     "name": "Lissen: Audiobookshelf client"
   },
   {
-    "repo": "markusfisch/BinaryEye",
+    "repo": "fibelatti/photo-widget",
     "category": "VIDEO_PLAYERS",
-    "name": "Binary Eye"
+    "name": "Material Photo Widget"
   },
   {
-    "repo": "ItzSkyeYT/InterTune",
+    "repo": "More-Than-Solitaire/Tabs-Lite",
     "category": "VIDEO_PLAYERS",
-    "name": "InterTune"
+    "name": "Tabs Lite"
   },
   {
-    "repo": "wizdom13/WizeStream",
+    "repo": "rRemix/APlayer",
     "category": "VIDEO_PLAYERS",
-    "name": "WizeStream"
+    "name": "APlayer"
+  },
+  {
+    "repo": "damianofalcioni/ViBRo-Navigator",
+    "category": "MAPS_AND_NAVIGATION",
+    "name": "ViBRo Navigator"
+  },
+  {
+    "repo": "Bartixxx32/Parked",
+    "category": "MAPS_AND_NAVIGATION",
+    "name": "Parked"
   },
   {
     "repo": "GlassOnTin/megalith-lidar",
@@ -2290,11 +2295,6 @@
     "name": "Loc"
   },
   {
-    "repo": "thefraggle/mapflip",
-    "category": "MAPS_AND_NAVIGATION",
-    "name": "MapFlip - Apple to Google"
-  },
-  {
     "repo": "organicmaps/organicmaps",
     "category": "MAPS_AND_NAVIGATION",
     "name": "Organic Maps"
@@ -2340,6 +2340,11 @@
     "name": "GPSLogger"
   },
   {
+    "repo": "cgeo/cgeo",
+    "category": "MAPS_AND_NAVIGATION",
+    "name": "c:geo"
+  },
+  {
     "repo": "Pygmalion69/OpenTopoMapViewer",
     "category": "MAPS_AND_NAVIGATION",
     "name": "OpenTopoMap Viewer"
@@ -2348,16 +2353,6 @@
     "repo": "ev-map/EVMap",
     "category": "MAPS_AND_NAVIGATION",
     "name": "EVMap - EV chargers"
-  },
-  {
-    "repo": "cgeo/cgeo",
-    "category": "MAPS_AND_NAVIGATION",
-    "name": "c:geo"
-  },
-  {
-    "repo": "woheller69/maps",
-    "category": "MAPS_AND_NAVIGATION",
-    "name": "GMaps WV"
   },
   {
     "repo": "Helium314/SCEE",
@@ -2385,24 +2380,14 @@
     "name": "OwnTracks"
   },
   {
-    "repo": "dietrichmax/colota",
+    "repo": "d4rken/airplanes-live-app",
     "category": "MAPS_AND_NAVIGATION",
-    "name": "Colota - GPS Location Tracker"
+    "name": "airplanes.live"
   },
   {
-    "repo": "eliasbuenosdias/GeoGas",
+    "repo": "thefraggle/mapflip",
     "category": "MAPS_AND_NAVIGATION",
-    "name": "GeoGas"
-  },
-  {
-    "repo": "ykasidit/bluetooth_gnss",
-    "category": "MAPS_AND_NAVIGATION",
-    "name": "Bluetooth GNSS"
-  },
-  {
-    "repo": "trailence/trailence-front",
-    "category": "MAPS_AND_NAVIGATION",
-    "name": "Trailence"
+    "name": "MapFlip - Apple to Google"
   },
   {
     "repo": "fearmikey/Garage",
@@ -2410,29 +2395,24 @@
     "name": "Garage"
   },
   {
-    "repo": "zaifears/locreminder",
+    "repo": "higorslva/biketrackd",
     "category": "MAPS_AND_NAVIGATION",
-    "name": "LocReminder"
+    "name": "BikeTrackd"
   },
   {
-    "repo": "XCSoar/XCSoar",
+    "repo": "c3nav/c3nav-android",
     "category": "MAPS_AND_NAVIGATION",
-    "name": "XCSoar"
+    "name": "c3nav"
   },
   {
-    "repo": "optio/PebbleNTN",
+    "repo": "zood/george",
     "category": "MAPS_AND_NAVIGATION",
-    "name": "PebbleNTN"
+    "name": "Zood Location"
   },
   {
-    "repo": "vokimon/carburoid",
+    "repo": "Traewelldroid/traewelldroid",
     "category": "MAPS_AND_NAVIGATION",
-    "name": "Carburoid"
-  },
-  {
-    "repo": "xyz-relativity/ClimbTheWorld-Android",
-    "category": "MAPS_AND_NAVIGATION",
-    "name": "Climb The World"
+    "name": "Träwelldroid"
   },
   {
     "repo": "sosauce/Cinnamon",
@@ -2520,6 +2500,11 @@
     "name": "Clear SMS"
   },
   {
+    "repo": "sverrejb/bru",
+    "category": "COMMUNICATION",
+    "name": "Bru"
+  },
+  {
     "repo": "Dhangofa/NetToggle",
     "category": "COMMUNICATION",
     "name": "NetToggle"
@@ -2533,11 +2518,6 @@
     "repo": "phonepvr/friends",
     "category": "COMMUNICATION",
     "name": "Bondwidth"
-  },
-  {
-    "repo": "element-hq/element-android",
-    "category": "COMMUNICATION",
-    "name": "Element - Secure Messenger"
   },
   {
     "repo": "FossifyOrg/Messages",
@@ -2580,14 +2560,14 @@
     "name": "Koler"
   },
   {
-    "repo": "SchildiChat/SchildiChat-android",
-    "category": "COMMUNICATION",
-    "name": "SchildiChat"
-  },
-  {
     "repo": "nicorac/bcr-gui",
     "category": "COMMUNICATION",
     "name": "BCR-GUI"
+  },
+  {
+    "repo": "SchildiChat/SchildiChat-android",
+    "category": "COMMUNICATION",
+    "name": "SchildiChat"
   },
   {
     "repo": "danascape/Messages",
@@ -2595,14 +2575,9 @@
     "name": "Messages"
   },
   {
-    "repo": "adamff-dev/spam-call-blocker-app",
+    "repo": "DresOperatingSystems/DresSecureComms",
     "category": "COMMUNICATION",
-    "name": "Spam Call Blocker"
-  },
-  {
-    "repo": "SMS2Email/SMS2Email",
-    "category": "COMMUNICATION",
-    "name": "SMS2Email"
+    "name": "DresSecureComms"
   },
   {
     "repo": "shareven/parcel",
@@ -2610,9 +2585,24 @@
     "name": "Parcel - Pickup code"
   },
   {
+    "repo": "keepalivedev/KeepAlive",
+    "category": "COMMUNICATION",
+    "name": "Keep Alive"
+  },
+  {
     "repo": "JackRushante/SOSRing",
     "category": "COMMUNICATION",
     "name": "SOS Ring"
+  },
+  {
+    "repo": "SMS2Email/SMS2Email",
+    "category": "COMMUNICATION",
+    "name": "SMS2Email"
+  },
+  {
+    "repo": "kotchwane/Arkitekturo",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "Arkitekturo – Viollet-le-Duc"
   },
   {
     "repo": "HuzaifaKhalid1311/DropSauce",
@@ -2695,6 +2685,11 @@
     "name": "Bona vortaro"
   },
   {
+    "repo": "osrswiki/osrswiki-android",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "OSRS Wiki"
+  },
+  {
     "repo": "Nyancat-Labs/whisper_feed",
     "category": "BOOKS_AND_REFERENCE",
     "name": "Whisper: RSS Reader"
@@ -2723,16 +2718,6 @@
     "repo": "Tulis12/ReadBear",
     "category": "BOOKS_AND_REFERENCE",
     "name": "ReadBear"
-  },
-  {
-    "repo": "saad-ibra/gray-matter",
-    "category": "BOOKS_AND_REFERENCE",
-    "name": "Relatrix"
-  },
-  {
-    "repo": "roufsyed/FreeView",
-    "category": "BOOKS_AND_REFERENCE",
-    "name": "FreeView"
   },
   {
     "repo": "foobnix/LibreraReader",
@@ -2765,11 +2750,6 @@
     "name": "Linux Command Library"
   },
   {
-    "repo": "Docile-Alligator/Infinity-For-Reddit",
-    "category": "BOOKS_AND_REFERENCE",
-    "name": "Infinity for Reddit"
-  },
-  {
     "repo": "readest/readest",
     "category": "BOOKS_AND_REFERENCE",
     "name": "Readest"
@@ -2795,6 +2775,16 @@
     "name": "AndBible: Bible Study"
   },
   {
+    "repo": "floccusaddon/floccus",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "floccus bookmark sync"
+  },
+  {
+    "repo": "jocmp/capyreader",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "Capy Reader"
+  },
+  {
     "repo": "SeineEloquenz/fosswallet",
     "category": "BOOKS_AND_REFERENCE",
     "name": "FossWallet"
@@ -2815,29 +2805,64 @@
     "name": "NGA客户端开源版"
   },
   {
-    "repo": "itkach/aard2-android",
-    "category": "BOOKS_AND_REFERENCE",
-    "name": "Aard 2"
-  },
-  {
-    "repo": "Swappppy/Openshelf",
-    "category": "BOOKS_AND_REFERENCE",
-    "name": "Openshelf"
-  },
-  {
-    "repo": "doen1el/calibre-web-companion",
-    "category": "BOOKS_AND_REFERENCE",
-    "name": "Calibre-Web-Companion"
-  },
-  {
     "repo": "chmouel/liseur",
     "category": "BOOKS_AND_REFERENCE",
     "name": "Liseur"
   },
   {
+    "repo": "wceng/SuFei",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "Su Fei"
+  },
+  {
+    "repo": "kiwix/kiwix-android",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "Kiwix"
+  },
+  {
+    "repo": "jameshnsears/QuoteUnquote",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "Quote Unquote"
+  },
+  {
+    "repo": "yukuku/androidbible",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "Quick Bible"
+  },
+  {
+    "repo": "saad-ibra/gray-matter",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "Relatrix"
+  },
+  {
     "repo": "pilcrowmd/pilcrow",
     "category": "BOOKS_AND_REFERENCE",
     "name": "Markdown Reader — PilcrowMD"
+  },
+  {
+    "repo": "Volksverpetzer/vvp_app",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "Volksverpetzer"
+  },
+  {
+    "repo": "Abez-B/thirukkural-daily-widget-",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "Thirukkural Daily Widget"
+  },
+  {
+    "repo": "ThothDroid/Egyptian_Writer",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "Egyptian Writer"
+  },
+  {
+    "repo": "rh-id/a-news-provider",
+    "category": "BOOKS_AND_REFERENCE",
+    "name": "News Provider"
+  },
+  {
+    "repo": "ismo-lab/barakah",
+    "category": "LIFESTYLE",
+    "name": "Barakah"
   },
   {
     "repo": "MAymanKH/HadithSearcher",
@@ -2955,11 +2980,6 @@
     "name": "QuranApp"
   },
   {
-    "repo": "yukuku/androidbible",
-    "category": "LIFESTYLE",
-    "name": "Quick Bible"
-  },
-  {
     "repo": "quran/quran_android",
     "category": "LIFESTYLE",
     "name": "Quran"
@@ -2968,6 +2988,16 @@
     "repo": "Five-Prayers/five-prayers-android",
     "category": "LIFESTYLE",
     "name": "Five Prayers"
+  },
+  {
+    "repo": "IgnacioLD/glosso",
+    "category": "EDUCATION",
+    "name": "Glosso"
+  },
+  {
+    "repo": "RogerioDoCarmo/morse_app",
+    "category": "EDUCATION",
+    "name": "OmniMorse"
   },
   {
     "repo": "data-poems/orrery",
@@ -3050,21 +3080,6 @@
     "name": "SubRead Overlay"
   },
   {
-    "repo": "DistintiveLab/wlvapp",
-    "category": "EDUCATION",
-    "name": "WLVD"
-  },
-  {
-    "repo": "RuslanLit/Tutor_Language",
-    "category": "EDUCATION",
-    "name": "Tutor Language"
-  },
-  {
-    "repo": "tecogonaz0439/TCSameuraDamMonitor-android",
-    "category": "EDUCATION",
-    "name": "Sameura Dam Monitor"
-  },
-  {
     "repo": "logseq/logseq",
     "category": "EDUCATION",
     "name": "Logseq"
@@ -3085,6 +3100,11 @@
     "name": "Converter NOW: Unit Converter"
   },
   {
+    "repo": "Yet-Zio/yetCalc",
+    "category": "EDUCATION",
+    "name": "yetCalc"
+  },
+  {
     "repo": "celestiamobile/AndroidCelestia",
     "category": "EDUCATION",
     "name": "Celestia"
@@ -3098,6 +3118,11 @@
     "repo": "rdoeffinger/Dictionary",
     "category": "EDUCATION",
     "name": "QuickDic"
+  },
+  {
+    "repo": "itkach/aard2-android",
+    "category": "EDUCATION",
+    "name": "Aard 2"
   },
   {
     "repo": "woheller69/whoBIRD",
@@ -3125,29 +3150,14 @@
     "name": "Privacium"
   },
   {
-    "repo": "rt-bishop/Look4Sat",
-    "category": "EDUCATION",
-    "name": "Look4Sat: Satellite tracker"
-  },
-  {
     "repo": "LeoColman/Petals",
     "category": "EDUCATION",
     "name": "Petals"
   },
   {
-    "repo": "MOIMOB/drinkable",
+    "repo": "rt-bishop/Look4Sat",
     "category": "EDUCATION",
-    "name": "Drinkable"
-  },
-  {
-    "repo": "Limekana/StudyDesk",
-    "category": "EDUCATION",
-    "name": "StudyDesk"
-  },
-  {
-    "repo": "PhoebeSoftware/xrooster",
-    "category": "EDUCATION",
-    "name": "xrooster"
+    "name": "Look4Sat: Satellite tracker"
   },
   {
     "repo": "CardiJey/schulrechner",
@@ -3155,9 +3165,9 @@
     "name": "Schulrechner"
   },
   {
-    "repo": "richsmith/sexytopo",
+    "repo": "codelif/jportal-android",
     "category": "EDUCATION",
-    "name": "SexyTopo"
+    "name": "JPortal"
   },
   {
     "repo": "dtgibson/snowraven",
@@ -3165,29 +3175,39 @@
     "name": "SnowRaven"
   },
   {
-    "repo": "buerlino/APODroid",
-    "category": "EDUCATION",
-    "name": "APODroid"
-  },
-  {
     "repo": "john-athan/nonius",
     "category": "EDUCATION",
     "name": "Nonius"
   },
   {
-    "repo": "tigerduck-app/tigerduck-app-android",
+    "repo": "Vladyslav-Soldatenko/ProcrastiLearn",
     "category": "EDUCATION",
-    "name": "TigerDuck"
+    "name": "ProcrastiLearn"
   },
   {
-    "repo": "MieuxVoter/majority-judgment-offline-urn-android",
+    "repo": "Limekana/StudyDesk",
     "category": "EDUCATION",
-    "name": "Urn"
+    "name": "StudyDesk"
   },
   {
-    "repo": "Kwasow/Musekit",
+    "repo": "fossasia/pslab-android",
     "category": "EDUCATION",
-    "name": "Musekit"
+    "name": "PSLab Android App"
+  },
+  {
+    "repo": "SimonSchubert/Braincup",
+    "category": "EDUCATION",
+    "name": "Braincup"
+  },
+  {
+    "repo": "Joinsider/dhbw",
+    "category": "EDUCATION",
+    "name": "DHBW Horb Student App"
+  },
+  {
+    "repo": "javimentallab/DeadManShot",
+    "category": "TOOLS",
+    "name": "DeadManShot"
   },
   {
     "repo": "sunging/MangoSSH",
@@ -3355,49 +3375,49 @@
     "name": "Standard Notes"
   },
   {
-    "repo": "fthomys/tokn",
+    "repo": "confidenseuide/ProtectedWorkProfile",
     "category": "TOOLS",
-    "name": "Tokn - MFA / 2FA authenticator"
+    "name": "ProtectedWorkProfile"
+  },
+  {
+    "repo": "confidenseuide/HiddenProtectedWorkProfile",
+    "category": "TOOLS",
+    "name": "HiddenProtectedWorkProfile"
+  },
+  {
+    "repo": "lanedirt/AliasVault",
+    "category": "TOOLS",
+    "name": "AliasVault"
+  },
+  {
+    "repo": "full-disclosure/android-luks",
+    "category": "TOOLS",
+    "name": "Android LUKS"
+  },
+  {
+    "repo": "pofesk0/DuressUltimate",
+    "category": "TOOLS",
+    "name": "DuressUltimate"
+  },
+  {
+    "repo": "adikul1023/SecureScreen",
+    "category": "TOOLS",
+    "name": "SecureScreen"
+  },
+  {
+    "repo": "pofesk0/DuressKeyboardLite",
+    "category": "TOOLS",
+    "name": "DuressKeyboardLite"
+  },
+  {
+    "repo": "hegocre/NextcloudPasswords",
+    "category": "TOOLS",
+    "name": "Nextcloud Passwords"
   },
   {
     "repo": "OksigeniaSL/oksigenia-sos",
     "category": "TOOLS",
     "name": "Oksigenia SOS"
-  },
-  {
-    "repo": "moylali/OTGMaster",
-    "category": "TOOLS",
-    "name": "OTG Master"
-  },
-  {
-    "repo": "ivpn/android-app",
-    "category": "TOOLS",
-    "name": "IVPN - Secure VPN for Privacy"
-  },
-  {
-    "repo": "ProfessorQuantumUniverse/Veto",
-    "category": "TOOLS",
-    "name": "Veto"
-  },
-  {
-    "repo": "RoundSalmon4/AppVerifierBG",
-    "category": "TOOLS",
-    "name": "AppVerifier BG"
-  },
-  {
-    "repo": "greenart7c3/Citrine",
-    "category": "TOOLS",
-    "name": "Citrine"
-  },
-  {
-    "repo": "greenart7c3/Amber",
-    "category": "TOOLS",
-    "name": "Amber"
-  },
-  {
-    "repo": "SaeedDev94/Xray",
-    "category": "TOOLS",
-    "name": "Xray"
   },
   {
     "repo": "anders81fin/nullplate",
@@ -3545,11 +3565,6 @@
     "name": "FOSS Warn"
   },
   {
-    "repo": "maksimowiczm/FoodYou",
-    "category": "HEALTH_AND_FITNESS",
-    "name": "Food You"
-  },
-  {
     "repo": "lneugebauer/nextcloud-cookbook",
     "category": "HEALTH_AND_FITNESS",
     "name": "Nextcloud Cookbook"
@@ -3570,14 +3585,14 @@
     "name": "FitBook"
   },
   {
-    "repo": "davidhealey/waistline",
-    "category": "HEALTH_AND_FITNESS",
-    "name": "Waistline"
-  },
-  {
     "repo": "pachi81/GlucoDataHandler",
     "category": "HEALTH_AND_FITNESS",
     "name": "GlucoDataHandler"
+  },
+  {
+    "repo": "davidhealey/waistline",
+    "category": "HEALTH_AND_FITNESS",
+    "name": "Waistline"
   },
   {
     "repo": "1372Slash/Zenith",
@@ -3590,19 +3605,24 @@
     "name": "DetoxDroid: Digital Detoxing as Your New Default"
   },
   {
-    "repo": "mburgosfr-star/kelani-sbd-tracker",
+    "repo": "derdilla/blood-pressure-monitor-fl",
     "category": "HEALTH_AND_FITNESS",
-    "name": "Kelani SBD Tracker"
+    "name": "blood pressure monitor"
   },
   {
-    "repo": "martinhammer/tickdroid",
+    "repo": "LensHRV/lenshrv-app",
     "category": "HEALTH_AND_FITNESS",
-    "name": "Tickdroid"
+    "name": "Lens HRV"
   },
   {
-    "repo": "pintargasper/SmokingTracker",
+    "repo": "mariinkys/OpenPillReminder",
     "category": "HEALTH_AND_FITNESS",
-    "name": "Smoking Tracker"
+    "name": "OpenPillReminder: Birth Control Pill Tracker"
+  },
+  {
+    "repo": "Guiforge/bati",
+    "category": "HEALTH_AND_FITNESS",
+    "name": "Bati: Fitness RPG"
   },
   {
     "repo": "Limekana/limelog",
@@ -3610,19 +3630,39 @@
     "name": "LimeLog"
   },
   {
-    "repo": "1260er/ScaleLauncher",
+    "repo": "aimok04/kitshn",
     "category": "HEALTH_AND_FITNESS",
-    "name": "ScaleLauncher"
+    "name": "kitshn (for Tandoor)"
   },
   {
-    "repo": "rh-id/a-medic-log",
+    "repo": "JohnLines/mediclog",
     "category": "HEALTH_AND_FITNESS",
-    "name": "Medic Log"
+    "name": "MedicLog"
   },
   {
-    "repo": "Baltasarq/nadamillas",
+    "repo": "yacgroup/yacguide",
     "category": "HEALTH_AND_FITNESS",
-    "name": "NadaMillas"
+    "name": "YacGuide Dev"
+  },
+  {
+    "repo": "om1cael/Hidroly",
+    "category": "HEALTH_AND_FITNESS",
+    "name": "Hidroly"
+  },
+  {
+    "repo": "lukeslp/localtype-android",
+    "category": "TOOLS",
+    "name": "LocalType"
+  },
+  {
+    "repo": "gaferneira/notificapp",
+    "category": "TOOLS",
+    "name": "Notificapp"
+  },
+  {
+    "repo": "vitas/beaconloc",
+    "category": "TOOLS",
+    "name": "Beacon Locator"
   },
   {
     "repo": "zoff99/cpuspy",
@@ -3683,16 +3723,6 @@
     "repo": "shamrat05/anything",
     "category": "TOOLS",
     "name": "Anything"
-  },
-  {
-    "repo": "LiferLighdow/Iteration",
-    "category": "TOOLS",
-    "name": "Iteration Launcher"
-  },
-  {
-    "repo": "udhaykumarbala/cleanyourtv-app",
-    "category": "TOOLS",
-    "name": "Clean Your TV"
   },
   {
     "repo": "topjohnwu/Magisk",
@@ -3775,19 +3805,34 @@
     "name": "Core Patch"
   },
   {
-    "repo": "rdevz-ph/FPS-Meter-Android",
+    "repo": "LiferLighdow/Iteration",
     "category": "TOOLS",
-    "name": "FPS Meter"
+    "name": "Iteration Launcher"
   },
   {
-    "repo": "ontola/searchlauncher",
+    "repo": "krishnanunnir/vulcan-launcher",
     "category": "TOOLS",
-    "name": "SearchLauncher"
+    "name": "Vulcan"
   },
   {
-    "repo": "bikram-agarwal/ObtainX",
+    "repo": "rubidus-api/retekey_apk",
     "category": "TOOLS",
-    "name": "ObtainX"
+    "name": "ReteKey"
+  },
+  {
+    "repo": "DavidNeurieder/ActivityTrace",
+    "category": "TOOLS",
+    "name": "Activity Trace"
+  },
+  {
+    "repo": "GPLaider/Ventoid",
+    "category": "TOOLS",
+    "name": "Ventoid"
+  },
+  {
+    "repo": "sarangem/zenwell",
+    "category": "TOOLS",
+    "name": "Zenwell: Stop doomscrolling"
   },
   {
     "repo": "tswistak/Battery-Monitor",
@@ -3795,44 +3840,19 @@
     "name": "Battery Monitor"
   },
   {
-    "repo": "hddq/restoid",
+    "repo": "teja2495/quick-search",
     "category": "TOOLS",
-    "name": "Restoid"
+    "name": "Quick Search"
   },
   {
-    "repo": "hxreborn/discover-ads-filter",
+    "repo": "pass-with-high-score/universal-installer",
     "category": "TOOLS",
-    "name": "Discover Ads Filter"
+    "name": "Universal Installer"
   },
   {
-    "repo": "DavidVentura/motion-sickness-app",
+    "repo": "rajmani7584/Payload-Dumper-Android",
     "category": "TOOLS",
-    "name": "Vehicle Motion Cues"
-  },
-  {
-    "repo": "LeanBitLab/LeanType",
-    "category": "TOOLS",
-    "name": "LeanType"
-  },
-  {
-    "repo": "corphish/TextTools",
-    "category": "TOOLS",
-    "name": "Text Tools"
-  },
-  {
-    "repo": "solkin/appteka-android",
-    "category": "TOOLS",
-    "name": "Appteka"
-  },
-  {
-    "repo": "hiroshiyui/GuilelessBopomofo",
-    "category": "TOOLS",
-    "name": "Guileless Bopomofo Keyboard"
-  },
-  {
-    "repo": "jonathanklee/Sapio",
-    "category": "TOOLS",
-    "name": "Sapio"
+    "name": "Payload Dumper Android"
   },
   {
     "repo": "kush-chou/matrixrain",
@@ -4185,14 +4205,14 @@
     "name": "timeto.me"
   },
   {
-    "repo": "you-apps/ClockYou",
-    "category": "PRODUCTIVITY",
-    "name": "Clock You"
-  },
-  {
     "repo": "izivkov/CasioGShockSmartSync",
     "category": "PRODUCTIVITY",
     "name": "Casio G-Shock Smart Sync"
+  },
+  {
+    "repo": "you-apps/ClockYou",
+    "category": "PRODUCTIVITY",
+    "name": "Clock You"
   },
   {
     "repo": "m-i-n-a-r/birday",
@@ -4200,14 +4220,14 @@
     "name": "Birday - Birthday Manager"
   },
   {
-    "repo": "schorschii/FsClock-Android",
-    "category": "PRODUCTIVITY",
-    "name": "Clock Screensaver"
-  },
-  {
     "repo": "vmiklos/plees-tracker",
     "category": "PRODUCTIVITY",
     "name": "plees-tracker"
+  },
+  {
+    "repo": "schorschii/FsClock-Android",
+    "category": "PRODUCTIVITY",
+    "name": "Clock Screensaver"
   },
   {
     "repo": "ncosgray/cuppa_mobile",
@@ -4223,6 +4243,16 @@
     "repo": "vishal2376/snaptick",
     "category": "PRODUCTIVITY",
     "name": "Snaptick"
+  },
+  {
+    "repo": "EricZeller/flutter-world-clock-v2",
+    "category": "PRODUCTIVITY",
+    "name": "World Clock v2"
+  },
+  {
+    "repo": "rh-id/a-personal-stuff",
+    "category": "PRODUCTIVITY",
+    "name": "Personal Stuff"
   },
   {
     "repo": "rozPierog/Cofi",
@@ -4248,6 +4278,16 @@
     "repo": "jenspfahl/BDT",
     "category": "PRODUCTIVITY",
     "name": "Break.Down.Timer"
+  },
+  {
+    "repo": "engender-app/engender",
+    "category": "PRODUCTIVITY",
+    "name": "engender: transition journal"
+  },
+  {
+    "repo": "tempestian/Mewori",
+    "category": "PRODUCTIVITY",
+    "name": "Mewori"
   },
   {
     "repo": "vdavid/signboard",
@@ -4365,16 +4405,6 @@
     "name": "Tuisku"
   },
   {
-    "repo": "Musheer360/SwiftSlate",
-    "category": "PRODUCTIVITY",
-    "name": "SwiftSlate"
-  },
-  {
-    "repo": "PYU224/koremd",
-    "category": "PRODUCTIVITY",
-    "name": "KoreMD (Really)?"
-  },
-  {
     "repo": "rkkr/simple-keyboard",
     "category": "PRODUCTIVITY",
     "name": "Simple Keyboard"
@@ -4460,34 +4490,19 @@
     "name": "neutriNote CE"
   },
   {
+    "repo": "chindaronit/Flux",
+    "category": "PRODUCTIVITY",
+    "name": "Flux"
+  },
+  {
     "repo": "ldlywt/IdeaMemo",
     "category": "PRODUCTIVITY",
     "name": "IdeaMemo"
   },
   {
-    "repo": "wardellbagby/lyricistant",
+    "repo": "Musheer360/SwiftSlate",
     "category": "PRODUCTIVITY",
-    "name": "Lyricistant"
-  },
-  {
-    "repo": "catpuppyapp/HahaNote-Release",
-    "category": "PRODUCTIVITY",
-    "name": "HahaNote"
-  },
-  {
-    "repo": "hanjoongcho/aaf-easydiary",
-    "category": "PRODUCTIVITY",
-    "name": "Easy Diary"
-  },
-  {
-    "repo": "inventory69/simple-notes-sync",
-    "category": "PRODUCTIVITY",
-    "name": "Simple Notes Sync"
-  },
-  {
-    "repo": "shardulvs/xnotes-android",
-    "category": "PRODUCTIVITY",
-    "name": "xnotes"
+    "name": "SwiftSlate"
   },
   {
     "repo": "jeiel85/markleaf-android",
@@ -4495,24 +4510,29 @@
     "name": "Markleaf"
   },
   {
-    "repo": "itdolan31/crystalpad",
+    "repo": "alpha-liu-01/SpeedyNote",
     "category": "PRODUCTIVITY",
-    "name": "Crystalpad"
+    "name": "SpeedyNote"
   },
   {
-    "repo": "SankethBK/diaryvault",
+    "repo": "hiroshiyui/GuilelessBopomofo",
     "category": "PRODUCTIVITY",
-    "name": "Diary Vault"
+    "name": "Guileless Bopomofo Keyboard"
   },
   {
-    "repo": "martinstoeckli/SilentNotes",
+    "repo": "Fandroid745/Open-notes",
     "category": "PRODUCTIVITY",
-    "name": "SilentNotes"
+    "name": "Open Notes"
   },
   {
-    "repo": "sunilpaulmathew/sNotz",
+    "repo": "handewo/neon",
     "category": "PRODUCTIVITY",
-    "name": "sNotz"
+    "name": "Neon"
+  },
+  {
+    "repo": "hanjoongcho/aaf-easydiary",
+    "category": "PRODUCTIVITY",
+    "name": "Easy Diary"
   },
   {
     "repo": "hxreborn/punch-hole-download-progress",
